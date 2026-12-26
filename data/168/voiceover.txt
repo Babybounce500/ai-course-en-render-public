@@ -1,0 +1,59 @@
+[Folie 1]
+Welcome to module 168. It is a handbook built from the official Anthropic cookbook, which is a collection of working examples for Claude. We take seven recipes and explain them in our own words. You will see tool use, structured answers, classification, summaries, retrieval, caching and evaluations. You do not need to be a programmer to follow the ideas. Where code appears, it is only a short example.
+
+[Folie 2]
+Each recipe is a small, tested building block. Tool use lets Claude ask your program to run a function, and then Claude uses the result. Structured output gives you answers in a fixed shape that your program can read. Evaluations show whether a change really makes the answer better. Do not try to learn everything at once. Start with one recipe that solves one real task from your own work.
+
+[Folie 3]
+Every recipe follows the same four parts. First, the goal: say in one sentence what the recipe solves. Second, the setup: install the libraries and prepare your access to the service. Third, the core step: find the one call or tool that does the real work. Fourth, the check: test the result on a few examples before you trust it. If you follow this order, you can read any recipe in the cookbook without getting lost.
+
+[Folie 4]
+Recipe one is about a calculator tool. Claude is good at language, but it can make arithmetic mistakes. So you describe a calculator function to Claude. The description has a name, a short explanation and an input schema. When Claude sees a calculation, it asks for the tool and gives the numbers. Your code runs the calculation and sends the result back. Claude then writes the final answer. The exact numbers come from your code, not from the model's memory.
+
+[Folie 5]
+Here is the loop of one tool call in four steps. First, your message goes to Claude together with the list of available tools. Second, Claude answers with the name of one tool and the inputs it wants to use. Third, your code runs the function and returns its output. Fourth, Claude turns that output into a clear answer for the user. The model plans the step, and your code does the exact work. This split is the heart of tool use.
+
+[Folie 6]
+A warning before you copy any code. The calculator recipe uses the function eval to keep the example short. In a demo, that is acceptable. In a real project, it is dangerous, because eval runs any text it receives as code. Someone could send a harmful expression, and your program would run it. Use a small parser instead, or a fixed list of allowed operations. A shortcut in a demo can become a security problem in production, so check every example before you reuse it.
+
+[Folie 7]
+Recipe two is about structured output. The idea is simple. You define the fields you want as the input schema of a tool. Claude then fills those fields and returns the values as arguments. Your program reads the fields directly, without guessing where the answer begins or ends. If you cannot know the field names in advance, you can describe the format in words instead. A schema turns free text into a form with clear fields, and forms are easy to store and check.
+
+[Folie 8]
+The cookbook shows the same pattern for several small tasks. A summary can return a title, topics, a short summary and one counterpoint. Entity extraction returns names, places and organisations, each with a type. Sentiment analysis returns a label such as positive or negative, plus a score. Classification returns one category from a fixed list, with a short reason. Fixed fields make the results easy to store, sort and check. This is often more useful than a long paragraph of text.
+
+[Folie 9]
+Recipe three is about classification, using support tickets as the example. The first step is to write a short definition for each category, including the difficult edge cases. The second step is to add a few labelled examples that show those hard cases. The third step is to ask for a short justification with each label. The fourth step is to compare the labels with answers that you know are correct. Clear category definitions matter more than clever wording in the prompt.
+
+[Folie 10]
+The classification guide shows that accuracy grows step by step. Start with a clear prompt and the list of categories. Then add retrieval, which means fetching similar past tickets and showing them to Claude as examples. Then ask Claude to reason briefly before it chooses a label. Each step can be measured. The most important rule is to change one thing at a time. Then you know exactly which change helped, and which one did not.
+
+[Folie 11]
+Recipe four is about summarisation. The guide focuses on long legal documents, where the key facts are hidden in fine print. Start by saying who will read the summary and why, because that changes what matters. You can also extract metadata, such as dates or parties, in the same step. Very long documents can be split into parts, and each part can be summarised before the parts are combined. Always check key facts against the source, not only the style of the text.
+
+[Folie 12]
+How do you judge a summary? The cookbook uses two approaches. The automatic way uses rules and scores. It is fast and repeats exactly, and it can check for required facts with regular expressions. It also compares the text with a reference, for example with overlap measures. The human way uses a reader who judges clarity and accuracy. Humans catch meaning and tone, but they are slow and expensive to repeat. Combine both: rules for the facts, people for the overall quality.
+
+[Folie 13]
+Recipe five is retrieval augmented generation, often called RAG. The goal is to answer questions from your own documents. First, you split the documents into chunks and store an embedding for each chunk. Second, for each question, you find the chunks that match best. Third, you give those chunks to Claude and ask for an answer based on them. Fourth, you test retrieval and the answer separately. That way you see where a failure starts, and you can fix the right step.
+
+[Folie 14]
+The RAG recipe improves a basic system in three levels. Level one is a simple pipeline with an in-memory store and embeddings. Level two adds summary indexing, which means you index short summaries next to the full text. Level three adds re-ranking, where Claude orders the found chunks by relevance before answering. The guide measures every level with the same questions. Improve one level at a time, and keep the same test set, so that the results stay comparable.
+
+[Folie 15]
+Recipe six is about prompt caching. Many requests start with the same long text, such as a book, a manual or a system prompt. With caching, the first request writes this prefix into a cache. Later requests can read it from the cache, which is usually faster and cheaper. Automatic caching moves the breakpoint forward as a chat grows, so you do not have to manage it by hand. Put the stable text first and the changing question last, so that the cache can be reused.
+
+[Folie 16]
+Here is how the cache grows in a chat over three requests. In request one, the system prompt and the first user message are written to the cache. In request two, the earlier part is read from the cache, and the new turn is written. In request three, everything up to the last turn is read, and the newest turn is written. The notebook prints usage numbers for each call. Check these usage fields in every response, so you can see reads and writes for yourself.
+
+[Folie 17]
+Recipe seven is about evaluations, short evals. An eval is a test for your prompt. It has four parts. The input is the prompt, often filled with a variable from your own data. The output is what the model answers for that input. The golden answer is the answer you consider correct, or a good example. The score is a grade from a grading method, stored for each case. With an eval, your opinion about quality becomes numbers that you can compare over time.
+
+[Folie 18]
+The cookbook describes several ways to grade an eval. Code grading uses exact matches or checks for key phrases. It is fast and reliable, but it works only when the answer is clear. Model grading uses Claude as a grader, with a grader prompt that you write. It can handle tone and free text. Before you rely on a model grader, check it against human grades on a sample. Use code wherever the answer is clear enough for it, because code costs almost nothing to run.
+
+[Folie 19]
+Here are four steps to build your first eval. First, collect a small set of real cases from your daily work. Second, add a correct answer or a clear rule for each case. Third, grade the answers: use code where you can, a model grader where you must, and humans for spot checks. Fourth, repeat the run after each change to your prompt, and compare the scores. Evals are cheap to run again, so run them after every change, not only once.
+
+[Folie 20]
+To sum up, measure first and then change the recipe. Let code do the exact work, and keep the model for decisions. Use fixed fields, so that answers are easy to use in your program. Use evals and caching to see whether a change helps and what it saves. Every recipe in this module ends with a test that you can run again. Pick one of these recipes and apply it to a task from your own work.

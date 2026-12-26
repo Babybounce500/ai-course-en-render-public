@@ -1,0 +1,503 @@
+{
+ "modul": 168,
+ "titel": "Cookbook handbook Claude: seven practical recipes",
+ "theme": "blau",
+ "slides": [
+  {
+   "n": 1,
+   "layout": "titel",
+   "kicker": "Module 168 - Cookbook handbook Claude",
+   "titel": "Cookbook handbook Claude: seven practical recipes",
+   "unter": "Tool use, structured output, classification, summaries, RAG, caching and evals, explained in plain words.",
+   "pills": [
+    "Tool use",
+    "RAG",
+    "Evals"
+   ],
+   "merke": "",
+   "bild": true
+  },
+  {
+   "n": 2,
+   "layout": "statement",
+   "kicker": "Overview",
+   "titel": "Recipes are small, tested building blocks",
+   "items": [
+    {
+     "kopf": "Tool use",
+     "text": "Claude asks your code to run a function and then uses the result."
+    },
+    {
+     "kopf": "Structure",
+     "text": "The answer comes in a fixed shape that your program can read."
+    },
+    {
+     "kopf": "Quality",
+     "text": "Evals show whether a change really makes the answer better."
+    }
+   ],
+   "merke": "Start with one recipe that solves one real task.",
+   "bild": false
+  },
+  {
+   "n": 3,
+   "layout": "schritte",
+   "kicker": "How to read a recipe",
+   "titel": "Every recipe follows the same four parts",
+   "items": [
+    {
+     "kopf": "Goal",
+     "text": "Say in one sentence what the recipe solves."
+    },
+    {
+     "kopf": "Setup",
+     "text": "Install the libraries and prepare your API access."
+    },
+    {
+     "kopf": "Core step",
+     "text": "Find the one call or tool that does the real work."
+    },
+    {
+     "kopf": "Check",
+     "text": "Test the result on examples before you trust it."
+    }
+   ],
+   "merke": "A recipe is only as good as the test you run on it.",
+   "bild": false
+  },
+  {
+   "n": 4,
+   "layout": "kacheln",
+   "kicker": "Recipe 1: Tool use",
+   "titel": "Give Claude a calculator, not a guess",
+   "items": [
+    {
+     "kopf": "The tool",
+     "text": "You describe a function with a name, a short description and an input schema."
+    },
+    {
+     "kopf": "The request",
+     "text": "Claude decides when the tool helps and asks for it with arguments."
+    },
+    {
+     "kopf": "Your code",
+     "text": "Your program runs the calculation and sends the result back."
+    },
+    {
+     "kopf": "The answer",
+     "text": "Claude writes the final reply using that result."
+    }
+   ],
+   "merke": "Exact numbers come from code, not from the model's memory.",
+   "bild": false
+  },
+  {
+   "n": 5,
+   "layout": "schritte",
+   "kicker": "The loop",
+   "titel": "One tool call in four steps",
+   "items": [
+    {
+     "kopf": "Send",
+     "text": "Your message goes to Claude together with the list of tools."
+    },
+    {
+     "kopf": "Request",
+     "text": "Claude answers with the name of one tool and its inputs."
+    },
+    {
+     "kopf": "Run",
+     "text": "Your code executes the function and returns its output."
+    },
+    {
+     "kopf": "Finish",
+     "text": "Claude turns the output into a clear answer for the user."
+    }
+   ],
+   "merke": "The model plans the step; your code does the exact work.",
+   "bild": false
+  },
+  {
+   "n": 6,
+   "layout": "statement",
+   "kicker": "Safety",
+   "titel": "Do not use eval() in real projects",
+   "items": [
+    {
+     "kopf": "Demo only",
+     "text": "The recipe uses eval() to keep the example short."
+    },
+    {
+     "kopf": "Real risk",
+     "text": "eval() runs any text it receives as code."
+    },
+    {
+     "kopf": "Better",
+     "text": "Use a small parser or a fixed list of allowed operations."
+    }
+   ],
+   "merke": "A shortcut in a demo can become a security hole in production.",
+   "bild": false
+  },
+  {
+   "n": 7,
+   "layout": "kacheln",
+   "kicker": "Recipe 2: Structured output",
+   "titel": "Get data in a shape your program can read",
+   "items": [
+    {
+     "kopf": "Tool as form",
+     "text": "Define the fields you want as the input schema of a tool."
+    },
+    {
+     "kopf": "Claude fills it",
+     "text": "Claude returns the values as arguments, not as free text."
+    },
+    {
+     "kopf": "Your code parses",
+     "text": "Your program reads the fields directly, without guessing."
+    },
+    {
+     "kopf": "Unknown keys",
+     "text": "If you cannot know the fields in advance, describe the format in words."
+    }
+   ],
+   "merke": "A schema turns free text into a form with clear fields.",
+   "bild": false
+  },
+  {
+   "n": 8,
+   "layout": "tabelle",
+   "kicker": "Example tasks",
+   "titel": "The same pattern works for many small tasks",
+   "spalten": [
+    "Task",
+    "Fields you could ask for"
+   ],
+   "items": [
+    {
+     "kopf": "Summary",
+     "text": "Title, topics, a short summary and one counterpoint."
+    },
+    {
+     "kopf": "Entities",
+     "text": "Names, places and organisations, each with a type."
+    },
+    {
+     "kopf": "Sentiment",
+     "text": "A label such as positive or negative, plus a score."
+    },
+    {
+     "kopf": "Classification",
+     "text": "One category from a fixed list, plus a short reason."
+    }
+   ],
+   "merke": "Fixed fields make results easy to store, sort and check.",
+   "bild": false
+  },
+  {
+   "n": 9,
+   "layout": "kacheln",
+   "kicker": "Recipe 3: Classification",
+   "titel": "Sort support tickets into clear categories",
+   "items": [
+    {
+     "kopf": "Categories",
+     "text": "Write a short definition for each category, including the edge cases."
+    },
+    {
+     "kopf": "Examples",
+     "text": "Add a few labelled examples that show the hard cases."
+    },
+    {
+     "kopf": "Reasons",
+     "text": "Ask for a short justification, so you can audit each label."
+    },
+    {
+     "kopf": "Measurement",
+     "text": "Compare the labels with a set of answers you know are correct."
+    }
+   ],
+   "merke": "Clear category definitions matter more than clever wording.",
+   "bild": false
+  },
+  {
+   "n": 10,
+   "layout": "statement",
+   "kicker": "Classification",
+   "titel": "Accuracy grows step by step, not in one jump",
+   "items": [
+    {
+     "kopf": "Prompt first",
+     "text": "Start with a clear prompt and the category list."
+    },
+    {
+     "kopf": "Add retrieval",
+     "text": "Fetch similar past tickets and show them to Claude."
+    },
+    {
+     "kopf": "Explain",
+     "text": "Let Claude reason briefly before it picks a label."
+    }
+   ],
+   "merke": "Change one thing at a time, so you know what helped.",
+   "bild": false
+  },
+  {
+   "n": 11,
+   "layout": "kacheln",
+   "kicker": "Recipe 4: Summarisation",
+   "titel": "Summarise long texts without losing the key points",
+   "items": [
+    {
+     "kopf": "Purpose",
+     "text": "Say who will read the summary and why."
+    },
+    {
+     "kopf": "Metadata",
+     "text": "Extract facts such as dates or parties in the same step."
+    },
+    {
+     "kopf": "Long texts",
+     "text": "Split very long documents into parts and summarise each part."
+    },
+    {
+     "kopf": "Review",
+     "text": "Check key facts against the source, not only the style."
+    }
+   ],
+   "merke": "A summary is good when the important facts survive.",
+   "bild": false
+  },
+  {
+   "n": 12,
+   "layout": "vergleich",
+   "kicker": "Checking summaries",
+   "titel": "Two ways to judge a summary",
+   "items": [
+    {
+     "kopf": "Automatic",
+     "text": "Rules and scores run fast and repeat exactly.",
+     "punkte": [
+      "Overlap with a reference text",
+      "Regular expressions for required facts"
+     ]
+    },
+    {
+     "kopf": "Human",
+     "text": "A reader judges clarity and accuracy.",
+     "punkte": [
+      "Catches meaning and tone",
+      "Slow and costly to repeat"
+     ]
+    }
+   ],
+   "merke": "Combine both: rules for facts, people for quality.",
+   "bild": false
+  },
+  {
+   "n": 13,
+   "layout": "kacheln",
+   "kicker": "Recipe 5: RAG",
+   "titel": "Answer from your own documents",
+   "items": [
+    {
+     "kopf": "Index",
+     "text": "Split your documents into chunks and store an embedding for each."
+    },
+    {
+     "kopf": "Retrieve",
+     "text": "For each question, find the chunks that match best."
+    },
+    {
+     "kopf": "Generate",
+     "text": "Give those chunks to Claude and ask for an answer based on them."
+    },
+    {
+     "kopf": "Measure",
+     "text": "Test retrieval and answers separately, so you see where a failure starts."
+    }
+   ],
+   "merke": "Retrieval and generation are two steps; test both.",
+   "bild": false
+  },
+  {
+   "n": 14,
+   "layout": "schritte",
+   "kicker": "RAG levels",
+   "titel": "Three levels from a basic system to a better one",
+   "items": [
+    {
+     "kopf": "Level 1",
+     "text": "A basic pipeline with an in-memory store and embeddings."
+    },
+    {
+     "kopf": "Level 2",
+     "text": "Summary indexing: index short summaries next to the text."
+    },
+    {
+     "kopf": "Level 3",
+     "text": "Re-ranking: Claude orders the found chunks by relevance."
+    },
+    {
+     "kopf": "Evals",
+     "text": "Measure every level with the same questions."
+    }
+   ],
+   "merke": "Improve one level at a time and keep the same test set.",
+   "bild": false
+  },
+  {
+   "n": 15,
+   "layout": "kacheln",
+   "kicker": "Recipe 6: Caching",
+   "titel": "Reuse a long text instead of sending it cold each time",
+   "items": [
+    {
+     "kopf": "Long prefix",
+     "text": "A big, repeated part of the prompt, such as a book or a manual."
+    },
+    {
+     "kopf": "Cache write",
+     "text": "The first request stores this prefix in a cache."
+    },
+    {
+     "kopf": "Cache read",
+     "text": "Later requests reuse it, which is usually faster and cheaper."
+    },
+    {
+     "kopf": "Breakpoint",
+     "text": "Automatic caching moves the breakpoint forward as the chat grows."
+    }
+   ],
+   "merke": "Put the stable text first and the changing question last.",
+   "bild": false
+  },
+  {
+   "n": 16,
+   "layout": "tabelle",
+   "kicker": "Cache in a chat",
+   "titel": "How the cache grows over three requests",
+   "spalten": [
+    "Request",
+    "What happens in the cache"
+   ],
+   "items": [
+    {
+     "kopf": "Request 1",
+     "text": "The system prompt and the first user message are written to the cache."
+    },
+    {
+     "kopf": "Request 2",
+     "text": "The earlier part is read from the cache; the new turn is written."
+    },
+    {
+     "kopf": "Request 3",
+     "text": "Everything up to the last turn is read; the newest turn is written."
+    }
+   ],
+   "merke": "Check the usage fields in each response to see reads and writes.",
+   "bild": false
+  },
+  {
+   "n": 17,
+   "layout": "kacheln",
+   "kicker": "Recipe 7: Evals",
+   "titel": "An eval is a test for your prompt",
+   "items": [
+    {
+     "kopf": "Input",
+     "text": "A prompt, often filled with a variable from your own data."
+    },
+    {
+     "kopf": "Output",
+     "text": "What the model answers for that input."
+    },
+    {
+     "kopf": "Golden answer",
+     "text": "The answer you consider correct, or a good example."
+    },
+    {
+     "kopf": "Score",
+     "text": "A grade from a grading method, stored for each case."
+    }
+   ],
+   "merke": "An eval turns your opinion about quality into numbers.",
+   "bild": false
+  },
+  {
+   "n": 18,
+   "layout": "vergleich",
+   "kicker": "Grading methods",
+   "titel": "Code grading or model grading",
+   "items": [
+    {
+     "kopf": "Code",
+     "text": "Exact match or key phrase checks written in code.",
+     "punkte": [
+      "Fast and reliable",
+      "Works only for clear answers"
+     ]
+    },
+    {
+     "kopf": "Model",
+     "text": "Claude grades an answer with a grader prompt you write.",
+     "punkte": [
+      "Handles tone and free text",
+      "Check it against human grades first"
+     ]
+    }
+   ],
+   "merke": "Use code wherever the answer is clear enough for it.",
+   "bild": false
+  },
+  {
+   "n": 19,
+   "layout": "schritte",
+   "kicker": "Start an eval",
+   "titel": "Build your first eval in four steps",
+   "items": [
+    {
+     "kopf": "Collect",
+     "text": "Write a small set of real cases from your daily work."
+    },
+    {
+     "kopf": "Golden",
+     "text": "Add a correct answer or a clear rule for each case."
+    },
+    {
+     "kopf": "Grade",
+     "text": "Use code where you can, a model grader where you must, and humans for checks."
+    },
+    {
+     "kopf": "Repeat",
+     "text": "Run the eval after each prompt change and compare the scores."
+    }
+   ],
+   "merke": "Run the eval again after every change, not once.",
+   "bild": false
+  },
+  {
+   "n": 20,
+   "layout": "statement",
+   "kicker": "Summary",
+   "titel": "Measure first, then change the recipe",
+   "items": [
+    {
+     "kopf": "Tools",
+     "text": "Let code do exact work and keep the model for decisions."
+    },
+    {
+     "kopf": "Structure",
+     "text": "Fixed fields make answers easy to use in your program."
+    },
+    {
+     "kopf": "Measure",
+     "text": "Evals and caching show whether a change helps and what it saves."
+    }
+   ],
+   "merke": "Every recipe ends with a test you can run again.",
+   "bild": false
+  }
+ ]
+}
