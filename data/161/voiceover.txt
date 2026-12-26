@@ -1,0 +1,59 @@
+[Folie 1]
+In this module you learn to turn text into structured data. Tickets, receipts, and emails are full of information, but you cannot count or filter them as they are. You will learn to classify them and extract their fields, and to check the results before you trust them.
+
+[Folie 2]
+Many work tasks start with text that people must read and sort by hand. A language model can assign a category and pull out fields such as date, amount, or priority. The result is a table that you can filter, count, and check. The goal is a table, not a nicely written paragraph.
+
+[Folie 3]
+There are two related tasks. Classification assigns one label from a fixed list, such as billing, technical, or other. Extraction pulls named fields out of the text, such as an order number, a date, or a total. You can also do both in one step. Start small. One label and three fields are enough for a first version.
+
+[Folie 4]
+Before you write any prompt, define the schema. List each field, its type, and whether it may be empty. Fix the allowed categories and add an other or unknown option. Write two or three example inputs with the correct output. Change the schema only with a new version number, never silently. A schema is a contract between you and the model.
+
+[Folie 5]
+Here is a small schema for support tickets. The category takes one of four values: billing, technical, account, or other. The priority takes low, normal, or high. Allow null for optional fields; priority is required. The customer request is one short sentence. The flag needs human is true when the ticket mentions law, a payment dispute, or safety. Each field needs a rule that a stranger could check.
+
+[Folie 6]
+Ask the model for JSON, and nothing else. A fixed format can be read by a program. JSON is a plain text format for fields and values, readable by programs. Use the field names from your schema, and do not allow extra text around the object. Then parse the answer. If it does not parse, or a field is missing, reject the row. Do not repair it silently, because a silent repair hides the error.
+
+[Folie 7]
+The lab for this module reads sample tickets and validates each answer. The dry run shows the prompt for the first sample ticket, and it needs no key. The validation checks the labels and the required fields for every row. With your own key, a hosted model endpoint (a free tier may be available) fills in the rows. Validate every row, and count the rejected ones.
+
+[Folie 8]
+Compare two designs. A closed list allows only the labels you defined. These results can be counted and compared over time. A free text answer lets the model describe the category in its own words. That varies between runs and is hard to count. For counting, always use a closed list.
+
+[Folie 9]
+What happens when a text fits no label? A model without an unknown option will pick one anyway, and that choice looks sure of itself. Add other or unknown to every closed list. Read every row that lands in other, because it often shows a category that is missing. Allow null for optional fields; priority is required. Do not let the model invent a value for missing data.
+
+[Folie 10]
+To measure quality, label twenty to fifty tickets by hand, without the model. Then run the model on the same tickets and count the matches. Look at each mismatch. Note which label gets confused with which, because that pattern tells you what to fix in the schema or the examples. Your own hand labels are the measuring stick.
+
+[Folie 11]
+An overall percentage tells you how often the label matches. It is quick, but it hides the cause. An error pattern is a list of the mistakes that repeat. It takes more work, but it shows what to fix. Read the mistakes, not only the percentage.
+
+[Folie 12]
+The first pitfall is the invented field. The model adds a field that the schema does not have, or it writes a date that the text never mentions. Reject unknown fields. The lab checks labels and fields. The check that every value appears in the source text you do by hand. A value without a source in the text is a guess, and guesses should not go into your table.
+
+[Folie 13]
+Receipts need extra care. Check that the line items add up to the stated total. Store the currency next to every amount, never a bare number. Use one date format in the output. A receipt that was sent twice should not count twice. A total that does not add up is a signal to check, not a number to correct silently.
+
+[Folie 14]
+Tickets and receipts often contain names, addresses, and bank details. Practice on invented samples only, because a sample with invented names teaches the same skill without any risk. For real data, check whether the tool may process it at all, and remove everything that is not needed before you send it anywhere.
+
+[Folie 15]
+The workflow runs from inbox to table in four steps. First, collect the texts, one per row, each with an ID. Second, run the schema prompt on each text. Third, validate, and reject the rows that fail the rules while keeping the reason. Fourth, review a sample by hand, and then count the labels. The reject list is part of the output.
+
+[Folie 16]
+Your first practice task is to build a schema for your own inbox. Pick one kind of text that you handle every week. Write three labels, an other option, and four fields with clear rules. Run ten examples and note every mismatch. Ten real examples teach you more than a long plan.
+
+[Folie 17]
+Your second practice task: label fifteen examples yourself, without the model. Then run the model on the same fifteen. Write down the matches. For each mismatch, decide who is right and why. Sometimes the model is right, and your label needs a rule.
+
+[Folie 18]
+The second pitfall is the silent schema change. You add a label to the prompt, but the old rows keep their old labels. Now your counts mix two schemas, and nobody notices. Give each schema a version number and store it with each row. Never compare rows from different versions without saying so.
+
+[Folie 19]
+What is the table good for? You can count the tickets per category this week. You can send the high-priority rows to a person first. You can filter for the rows flagged as needing a human and review them. And you can use the error pattern to improve the schema and the examples.
+
+[Folie 20]
+To sum up: define a schema with closed labels and an unknown option. Ask for JSON only. Validate every row and keep the rejects. Compare against your own labels, read the error pattern, and version the schema. Structure is what turns a model's text into something you can use.

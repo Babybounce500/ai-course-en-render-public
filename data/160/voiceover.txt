@@ -1,0 +1,59 @@
+[Folie 1]
+In this module you learn how retrieval systems work in practice. We look at chunks, sources, and the typical ways in which a system goes wrong. The module builds on module 133, but here the focus lies on the errors and how to find them.
+
+[Folie 2]
+RAG stands for retrieval-augmented generation. The model first reads passages from your own documents and only then writes its answer. This is useful because the model does not need to know your documents by heart. But the answer is only as good as the passages it receives. If the right passage is missing, even a very good model will answer badly.
+
+[Folie 3]
+A RAG system has four stages. First you index your documents: you split them into chunks and store them with metadata. Second, you retrieve: you look for the chunks that are closest in meaning to the question. Third, you build the prompt and pass the best chunks to the model, each with a source ID. Fourth, the model answers from these passages, cites them, or says that nothing was found.
+
+[Folie 4]
+An embedding is a list of numbers that represents the meaning of a text. Similar texts get similar lists. A vector store keeps these lists and finds the nearest ones quickly. Similarity is often measured as cosine similarity, where a value close to one means very similar. One important rule: indexing and questions must use the same embedding model. If you change the model, you have to index everything again.
+
+[Folie 5]
+Keyword search finds exact words, names, and codes. It is strong with invoice numbers, but it misses synonyms. Semantic search finds passages with a similar meaning. It handles paraphrases well, but it can miss exact codes. In practice, many real systems use both, because each covers the weak point of the other.
+
+[Folie 6]
+Chunking is covered in module 133: chunk size, overlap, and cutting along headings. There is no perfect size, so compare two or three sizes using the same questions.
+
+[Folie 7]
+Every chunk needs metadata. The source tells you which document the passage comes from, so the answer can point to it. The location, such as page or section, lets a person check quickly. The date lets you filter for current versions. The version field prevents an old policy from answering a question about the new one. A chunk without a source is a sentence without proof.
+
+[Folie 8]
+How many passages should you pass to the model? A small number of the best passages is usually better than everything. Too many passages dilute the answer and increase the amount of input the model has to process. Test the number with your own questions, and check whether the answers really improve. More context is not automatically better context.
+
+[Folie 9]
+The lab for this module has two modes. The dry run shows you the chunks and the finished prompt, and it needs no key at all. The live run sends the prompt to a hosted model endpoint, where a free tier may be available, once you have entered your own key. The lab uses simple keyword matching, so it runs without installation; real systems use embeddings. The answer names its source IDs, or it says that nothing was found. Always look at the prompt before you trust the answer.
+
+[Folie 10]
+The prompt needs three rules. First, the model uses only the passages, not its general knowledge. Second, every statement carries the ID of the passage it comes from. Third, if nothing fits, the model says so instead of guessing. The third rule is the one that prevents most confident wrong answers, so do not leave it out.
+
+[Folie 11]
+Hybrid search combines both approaches. There are two common ways. Filter first, then rank by meaning: you narrow the set with keywords and metadata filters, which is fast and exact, and rank what remains by meaning. Or run both searches and merge the rankings.
+
+[Folie 12]
+The first typical error: the right document is retrieved, but the wrong passage. This happens when a chunk is too large and the answer is buried among other topics. It also happens when a chunk is too small and half of a sentence sits in the next chunk. The check is simple: read the retrieved chunks, not only the final answer. Then change the size or the overlap and rerun the same questions.
+
+[Folie 13]
+The second typical error: nothing is found, but the system answers anyway. Without a rule for no answer, the model fills the gap with plausible text. The answer sounds right, but it cites nothing. Set a similarity threshold. The no-answer rule itself is covered in module 133. Test your system with questions that the documents do not answer, because only those reveal this error.
+
+[Folie 14]
+The third typical error: an old version sits in the index. The model answers correctly, but from a document that is no longer valid. Store the version and the date in the metadata. Re-index whenever a document changes, and remove retired versions. Stale data produces confident wrong answers, and nobody notices until someone acts on them.
+
+[Folie 15]
+A test set is the most important tool in this module. Each row has a real question, the expected source, and for some questions the expected result of no answer. Add the result and the retrieved chunks next to it. Twenty good questions give you a much better picture than the feeling that the system works.
+
+[Folie 16]
+Reranking is a two-stage search. In the first stage you retrieve a broader set of candidates quickly and cheaply. In the second stage, a second model scores these candidates against the question. It is slower, but more precise. Use it when the first results are close, but still not the right ones.
+
+[Folie 17]
+If you want to read more, module 133 shows a complete knowledge pipeline with a research agent. The glossary explains terms like chunk, embedding, and vector store. The advice is to build one small pipeline before you build a large one, because most lessons appear only when real questions arrive.
+
+[Folie 18]
+Think about privacy before you index anything. Index only documents that you are allowed to use for this purpose. Module 133 covers privacy in more detail. Your index is a copy of your data, so treat it with the same care as the original documents.
+
+[Folie 19]
+Your first practice task is to build your own test set. Write ten questions that you really get asked. Note the correct source for each question. Add three questions that the documents cannot answer at all. Then run the set and count the passes. Start with ten questions, not with a new tool.
+
+[Folie 20]
+Your second practice task is to change one setting and compare. Change the chunk size once and rerun the same test set. Note which questions changed. Change only one setting per run, otherwise you cannot know what helped. If one answer improves and another gets worse, write down both results. That is your first real evaluation.

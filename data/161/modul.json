@@ -1,0 +1,444 @@
+{
+ "modul": 161,
+ "titel": "Classify and extract: from text to structured data",
+ "theme": "blau",
+ "slides": [
+  {
+   "n": 1,
+   "layout": "titel",
+   "kicker": "Structure",
+   "titel": "Classify and extract",
+   "unter": "Turn tickets, receipts, and emails into rows you can count.",
+   "pills": [
+    "Categories",
+    "JSON",
+    "Checks"
+   ],
+   "merke": "",
+   "bild": true
+  },
+  {
+   "n": 2,
+   "layout": "statement",
+   "kicker": "Core idea",
+   "titel": "Text in, table out",
+   "items": [
+    {
+     "kopf": "The principle",
+     "text": "Many work tasks start with text that people must read and sort by hand. A language model can assign a category and pull out fields, such as date, amount, or priority. The result is a table you can filter, count, and check."
+    }
+   ],
+   "merke": "The goal is a table, not a nice paragraph.",
+   "bild": false
+  },
+  {
+   "n": 3,
+   "layout": "kacheln",
+   "kicker": "Two tasks",
+   "titel": "Classification and extraction",
+   "items": [
+    {
+     "kopf": "Classification",
+     "text": "Assign one label from a fixed list, such as billing, technical, or other."
+    },
+    {
+     "kopf": "Extraction",
+     "text": "Pull named fields out of the text, such as order number, date, or total."
+    },
+    {
+     "kopf": "Both together",
+     "text": "Label the ticket and fill in its fields in one step."
+    },
+    {
+     "kopf": "Keep it small",
+     "text": "Start with one task. Add fields only when the first works."
+    }
+   ],
+   "merke": "Start with one label and three fields, not with twenty.",
+   "bild": false
+  },
+  {
+   "n": 4,
+   "layout": "schritte",
+   "kicker": "Design",
+   "titel": "Define the schema first",
+   "items": [
+    {
+     "kopf": "Fields",
+     "text": "List each field, its type, and whether it may be empty."
+    },
+    {
+     "kopf": "Labels",
+     "text": "Fix the allowed categories and add an other or unknown option."
+    },
+    {
+     "kopf": "Examples",
+     "text": "Write two or three example inputs with the correct output."
+    },
+    {
+     "kopf": "Freeze",
+     "text": "Change the schema only with a version number, not silently."
+    }
+   ],
+   "merke": "A schema is a contract between you and the model.",
+   "bild": false
+  },
+  {
+   "n": 5,
+   "layout": "tabelle",
+   "kicker": "Schema",
+   "titel": "A small schema for support tickets",
+   "spalten": [
+    "Field",
+    "Rule"
+   ],
+   "items": [
+    {
+     "kopf": "category",
+     "text": "One of: billing, technical, account, other."
+    },
+    {
+     "kopf": "priority",
+     "text": "One of: low, normal, high. Priority is required."
+    },
+    {
+     "kopf": "customer_request",
+     "text": "Short sentence, at most twenty words."
+    },
+    {
+     "kopf": "needs_human",
+     "text": "True or false, true when the ticket mentions law, payment disputes, or safety."
+    }
+   ],
+   "merke": "Each field needs a rule a stranger could check.",
+   "bild": false
+  },
+  {
+   "n": 6,
+   "layout": "statement",
+   "kicker": "JSON output",
+   "titel": "Ask for JSON, and check it",
+   "items": [
+    {
+     "kopf": "Why JSON",
+     "text": "A fixed format can be read by a program. JSON is a plain text format for fields and values, readable by programs. Ask for only the JSON object, with the field names from your schema, and no extra text around it."
+    },
+    {
+     "kopf": "Check",
+     "text": "Parse the answer. If it fails to parse, or a field is missing, the result is rejected, not repaired silently."
+    }
+   ],
+   "merke": "A result that fails the check is a result you do not use.",
+   "bild": false
+  },
+  {
+   "n": 7,
+   "layout": "code",
+   "kicker": "With code",
+   "titel": "Parse and validate the answer",
+   "code": "node lab/ticket_extract.js --dry-run\nnode lab/ticket_extract.js --sample 10",
+   "items": [
+    {
+     "kopf": "Dry run",
+     "text": "Shows the prompt for the first sample ticket. No key needed."
+    },
+    {
+     "kopf": "Validation",
+     "text": "The script checks the labels and the required fields for every row."
+    },
+    {
+     "kopf": "Live run",
+     "text": "With your own key, a hosted model endpoint (a free tier may be available) fills the rows."
+    }
+   ],
+   "merke": "Validate every row. Count the rejected ones.",
+   "bild": false
+  },
+  {
+   "n": 8,
+   "layout": "vergleich",
+   "kicker": "Labels",
+   "titel": "Closed list or free text",
+   "items": [
+    {
+     "kopf": "Closed list",
+     "text": "Only the allowed labels can appear.",
+     "punkte": [
+      "Countable",
+      "Comparable over time"
+     ]
+    },
+    {
+     "kopf": "Free text",
+     "text": "The model describes the category in its own words.",
+     "punkte": [
+      "Varies between runs",
+      "Hard to count"
+     ]
+    }
+   ],
+   "merke": "For counting, always use a closed list.",
+   "bild": false
+  },
+  {
+   "n": 9,
+   "layout": "kacheln",
+   "kicker": "Unknown",
+   "titel": "Let the model say unknown",
+   "items": [
+    {
+     "kopf": "Why",
+     "text": "If the text does not fit any label, a model without an unknown option picks one anyway."
+    },
+    {
+     "kopf": "Option",
+     "text": "Add other or unknown to every closed list."
+    },
+    {
+     "kopf": "Review",
+     "text": "Read every row labeled other. Often a new category is missing."
+    },
+    {
+     "kopf": "Empty fields",
+     "text": "Allow null for optional fields; priority is required. Do not invent a value for missing data."
+    }
+   ],
+   "merke": "A missing value is better than an invented one.",
+   "bild": false
+  },
+  {
+   "n": 10,
+   "layout": "statement",
+   "kicker": "Evaluation",
+   "titel": "Compare against labels you made yourself",
+   "items": [
+    {
+     "kopf": "Gold set",
+     "text": "Label twenty to fifty tickets by hand. Run the model on the same tickets. Count how many labels match, and look at the mismatches one by one."
+    },
+    {
+     "kopf": "Confusion",
+     "text": "Note which label gets confused with which. That pattern tells you what to fix in the schema or the examples."
+    }
+   ],
+   "merke": "Your own hand labels are the measuring stick.",
+   "bild": false
+  },
+  {
+   "n": 11,
+   "layout": "vergleich",
+   "kicker": "Accuracy",
+   "titel": "Overall score or error pattern",
+   "items": [
+    {
+     "kopf": "Overall score",
+     "text": "One percentage that says how often the label matches.",
+     "punkte": [
+      "Quick",
+      "Hides the cause"
+     ]
+    },
+    {
+     "kopf": "Error pattern",
+     "text": "A list of which mistakes repeat.",
+     "punkte": [
+      "More work",
+      "Shows what to fix"
+     ]
+    }
+   ],
+   "merke": "Read the mistakes, not only the percentage.",
+   "bild": false
+  },
+  {
+   "n": 12,
+   "layout": "bildkarten",
+   "kicker": "Pitfall",
+   "titel": "Pitfall: the invented field",
+   "items": [
+    {
+     "kopf": "What happens",
+     "text": "The model adds a field the schema does not have, or writes a date that the text never mentions."
+    },
+    {
+     "kopf": "Check",
+     "text": "Reject unknown fields. The lab checks labels and fields; the source-text check you do by hand."
+    },
+    {
+     "kopf": "Rule",
+     "text": "A value without a source in the text is a guess."
+    }
+   ],
+   "merke": "Check by hand that every value can be found in the source text.",
+   "bild": false
+  },
+  {
+   "n": 13,
+   "layout": "kacheln",
+   "kicker": "Receipts",
+   "titel": "Receipts and amounts",
+   "items": [
+    {
+     "kopf": "Totals",
+     "text": "Check that the line items add up to the stated total."
+    },
+    {
+     "kopf": "Currency",
+     "text": "Store the currency next to every amount, never a bare number."
+    },
+    {
+     "kopf": "Dates",
+     "text": "Use one date format in the output, such as year, month, day."
+    },
+    {
+     "kopf": "Duplicates",
+     "text": "The same receipt sent twice should not count twice."
+    }
+   ],
+   "merke": "A total that does not add up is a signal to check, not to correct silently.",
+   "bild": false
+  },
+  {
+   "n": 14,
+   "layout": "statement",
+   "kicker": "Privacy",
+   "titel": "Personal data in the input",
+   "items": [
+    {
+     "kopf": "Rule",
+     "text": "Tickets and receipts often contain names, addresses, and bank details. Use invented samples for practice. For real data, check whether the tool may process it, and remove what is not needed before sending."
+    }
+   ],
+   "merke": "Practice on invented data only.",
+   "bild": false
+  },
+  {
+   "n": 15,
+   "layout": "schritte",
+   "kicker": "Workflow",
+   "titel": "From inbox to table",
+   "items": [
+    {
+     "kopf": "1 Collect",
+     "text": "Gather the texts, one per row, with an ID."
+    },
+    {
+     "kopf": "2 Extract",
+     "text": "Run the schema prompt on each text."
+    },
+    {
+     "kopf": "3 Validate",
+     "text": "Reject rows that fail the rules, and keep the reason."
+    },
+    {
+     "kopf": "4 Review",
+     "text": "Check a sample by hand, then count the labels."
+    }
+   ],
+   "merke": "The reject list is part of the output.",
+   "bild": false
+  },
+  {
+   "n": 16,
+   "layout": "tabelle",
+   "kicker": "Practice task 1",
+   "titel": "Build a schema for your own inbox",
+   "spalten": [
+    "Step",
+    "What to do"
+   ],
+   "items": [
+    {
+     "kopf": "Pick",
+     "text": "Choose one kind of text you handle every week."
+    },
+    {
+     "kopf": "Define",
+     "text": "Write three labels, an other option, and four fields with rules."
+    },
+    {
+     "kopf": "Test",
+     "text": "Run ten examples and note every mismatch."
+    }
+   ],
+   "merke": "Ten real examples teach more than a long plan.",
+   "bild": false
+  },
+  {
+   "n": 17,
+   "layout": "statement",
+   "kicker": "Practice task 2",
+   "titel": "Label fifteen by hand, then compare",
+   "items": [
+    {
+     "kopf": "Task",
+     "text": "Label fifteen examples yourself without the model. Then run the model on the same fifteen. Write down the matches, and for each mismatch decide who is right and why."
+    }
+   ],
+   "merke": "Sometimes the model is right and your label needs a rule.",
+   "bild": false
+  },
+  {
+   "n": 18,
+   "layout": "bildkarten",
+   "kicker": "Pitfall",
+   "titel": "Pitfall: the silent schema change",
+   "items": [
+    {
+     "kopf": "What happens",
+     "text": "You add a label to the prompt, but the old rows keep the old labels. Your counts now mix two schemas."
+    },
+    {
+     "kopf": "Fix",
+     "text": "Give each schema a version number, and store it with each row."
+    },
+    {
+     "kopf": "Rule",
+     "text": "Never compare rows from different schema versions without saying so."
+    }
+   ],
+   "merke": "Version every schema you use.",
+   "bild": false
+  },
+  {
+   "n": 19,
+   "layout": "kacheln",
+   "kicker": "Use",
+   "titel": "What the table is good for",
+   "items": [
+    {
+     "kopf": "Count",
+     "text": "How many tickets per category this week."
+    },
+    {
+     "kopf": "Route",
+     "text": "Send high-priority rows to a person first."
+    },
+    {
+     "kopf": "Find",
+     "text": "Filter for needs_human and review them."
+    },
+    {
+     "kopf": "Improve",
+     "text": "Use the error pattern to improve the schema and the examples."
+    }
+   ],
+   "merke": "A table makes the next decision easier.",
+   "bild": false
+  },
+  {
+   "n": 20,
+   "layout": "statement",
+   "kicker": "Summary",
+   "titel": "Schema, JSON, check, count",
+   "items": [
+    {
+     "kopf": "Take away",
+     "text": "Define a schema with closed labels and an unknown option. Ask for JSON only. Validate every row and keep the rejects. Compare against your own labels, read the error pattern, and version the schema."
+    }
+   ],
+   "merke": "Structure is what turns a model's text into something you can use.",
+   "bild": false
+  }
+ ]
+}
