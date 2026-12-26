@@ -1,0 +1,1366 @@
+{
+ "modul": 8,
+ "titel": "Build your own website with AI",
+ "theme": "gruen",
+ "slides": [
+  {
+   "n": 1,
+   "layout": "titel",
+   "kicker": "Module 8",
+   "titel": "Build your own website with AI",
+   "unter": "You describe what you want, the AI writes the code, and you learn enough to review and change it. Do this module on the computer, and try every step.",
+   "pills": [
+    "HTML",
+    "CSS",
+    "Responsive design",
+    "APIs"
+   ],
+   "merke": "",
+   "bild": true
+  },
+  {
+   "n": 2,
+   "layout": "kacheln",
+   "kicker": "Skeleton",
+   "titel": "HTML is the skeleton of every page",
+   "items": [
+    {
+     "kopf": "Walls and doors",
+     "text": "HTML sets up the structure, like walls, roof and door openings, without any color yet."
+    },
+    {
+     "kopf": "Tags",
+     "text": "Characters in angle brackets, usually in pairs: one opens, one closes."
+    },
+    {
+     "kopf": "Look inside",
+     "text": "Press Ctrl and U on any page to see how it really looks."
+    }
+   ],
+   "merke": "Your own page will be much shorter than the ones you look at.",
+   "bild": false
+  },
+  {
+   "n": 3,
+   "layout": "code",
+   "kicker": "Your first code",
+   "titel": "Let the AI write the first page",
+   "code": "Explain every line to me in one sentence.",
+   "prompt": true,
+   "items": [
+    {
+     "kopf": "Heading, text, button",
+     "text": "You get back a short piece of code with exactly these three parts."
+    },
+    {
+     "kopf": "Change something",
+     "text": "Change a small text yourself before you continue."
+    },
+    {
+     "kopf": "Your own words",
+     "text": "Once your words appear in the browser, it feels like your own project."
+    }
+   ],
+   "merke": "That is the difference between copying and understanding.",
+   "bild": false
+  },
+  {
+   "n": 4,
+   "layout": "schritte",
+   "kicker": "Editor",
+   "titel": "From the chat onto your computer",
+   "items": [
+    {
+     "kopf": "Copy and paste",
+     "text": "Paste the code into an editor and save it as index.html."
+    },
+    {
+     "kopf": "Editor",
+     "text": "Visual Studio Code is free and color-codes the code, which makes errors easier to spot."
+    },
+    {
+     "kopf": "Project folder",
+     "text": "Create a folder such as my-website beforehand."
+    },
+    {
+     "kopf": "Keep it together",
+     "text": "Everything belonging to the page goes into that folder."
+    }
+   ],
+   "merke": "This saves you from searching later and from broken image references.",
+   "bild": true
+  },
+  {
+   "n": 5,
+   "layout": "schritte",
+   "kicker": "First view",
+   "titel": "Open it, and reload after each change",
+   "items": [
+    {
+     "kopf": "Double-click",
+     "text": "Open the folder and double-click the file. Your page appears in the browser."
+    },
+    {
+     "kopf": "Show extensions",
+     "text": "Turn on file name extensions, or index.html.txt stays hidden."
+    },
+    {
+     "kopf": "Old version?",
+     "text": "Did you save? Then reload with Ctrl, Shift and R."
+    },
+    {
+     "kopf": "Three steps",
+     "text": "Change, save, reload. You will do that a hundred times today."
+    }
+   ],
+   "merke": "These two stumbling blocks affect almost everyone.",
+   "bild": false
+  },
+  {
+   "n": 6,
+   "layout": "vergleich",
+   "kicker": "Errors",
+   "titel": "Ask with three facts",
+   "items": [
+    {
+     "kopf": "Find the message",
+     "text": "Press F12 and read the messages in the console.",
+     "punkte": [
+      "Copy the message",
+      "Copy the code it refers to"
+     ]
+    },
+    {
+     "kopf": "Describe it",
+     "text": "Add what you expected and what happened instead.",
+     "punkte": [
+      "Message, expectation, reality",
+      "Faster than it does not work"
+     ]
+    }
+   ],
+   "merke": "Usually a closing character or quotation mark is missing.",
+   "bild": false
+  },
+  {
+   "n": 7,
+   "layout": "statement",
+   "kicker": "Checkpoint",
+   "titel": "First stage complete",
+   "items": [
+    {
+     "kopf": "The basic cycle.",
+     "text": "You had code generated, saved it and saw it in the browser. That is the complete basic cycle of web development. Trial without guidance: change the heading, save, reload. If that fails, look at the last three slides again."
+    }
+   ],
+   "merke": "Next: we get the page from your computer onto the internet.",
+   "bild": false
+  },
+  {
+   "n": 8,
+   "layout": "kacheln",
+   "kicker": "Hosting",
+   "titel": "From your computer to the internet",
+   "items": [
+    {
+     "kopf": "A server",
+     "text": "For others to see the page, it needs to sit on a server. That is called hosting."
+    },
+    {
+     "kopf": "A free option",
+     "text": "For simple pages without a database, GitHub Pages is one option."
+    },
+    {
+     "kopf": "Think first",
+     "text": "What should this first page show? Public really means public."
+    }
+   ],
+   "merke": "No private phone numbers, and no photos of other people without permission.",
+   "bild": true
+  },
+  {
+   "n": 9,
+   "layout": "schritte",
+   "kicker": "Account",
+   "titel": "Set up GitHub",
+   "items": [
+    {
+     "kopf": "Account",
+     "text": "Create an account and confirm the email."
+    },
+    {
+     "kopf": "Repository",
+     "text": "A repository is a project folder on the web."
+    },
+    {
+     "kopf": "Two-factor",
+     "text": "Enable two-factor authentication for your account right away."
+    },
+    {
+     "kopf": "Visibility",
+     "text": "With a free account, the repository for GitHub Pages must be public."
+    }
+   ],
+   "merke": "Choose your username carefully, because it appears in your page's address.",
+   "bild": false
+  },
+  {
+   "n": 10,
+   "layout": "schritte",
+   "kicker": "Upload",
+   "titel": "Upload and commit",
+   "items": [
+    {
+     "kopf": "Add files",
+     "text": "Click Add files, then Upload, and drag in your index.html."
+    },
+    {
+     "kopf": "Commit",
+     "text": "Confirm with Commit. A commit is a saved state with a short note."
+    },
+    {
+     "kopf": "The note",
+     "text": "Write what you did, for example First version of the homepage."
+    },
+    {
+     "kopf": "The filename",
+     "text": "index.html is the file a server serves as the homepage."
+    }
+   ],
+   "merke": "You will be grateful for that note in three months.",
+   "bild": false
+  },
+  {
+   "n": 11,
+   "layout": "statement",
+   "kicker": "Pages",
+   "titel": "Switch on GitHub Pages",
+   "items": [
+    {
+     "kopf": "The settings.",
+     "text": "In the repository settings, open the Pages section, select the branch, usually main, and save. After a short time GitHub shows the address. If your menus look different, ask the assistant where the setting is now."
+    }
+   ],
+   "merke": "Open the new address on your phone. That is the great moment of this module.",
+   "bild": false
+  },
+  {
+   "n": 12,
+   "layout": "vergleich",
+   "kicker": "Changes",
+   "titel": "Why the new version is not visible",
+   "items": [
+    {
+     "kopf": "Upload again",
+     "text": "Every change needs the new file uploaded again.",
+     "punkte": [
+      "Wait a minute or two",
+      "Reload with Ctrl, Shift and R"
+     ]
+    },
+    {
+     "kopf": "Check the file",
+     "text": "First check that the new file is really up there.",
+     "punkte": [
+      "Use a private window if needed",
+      "Before you hunt for code errors"
+     ]
+    }
+   ],
+   "merke": "This sounds trivial, but in practice it causes the most frustration.",
+   "bild": true
+  },
+  {
+   "n": 13,
+   "layout": "kacheln",
+   "kicker": "Milestone",
+   "titel": "Live and reachable worldwide",
+   "items": [
+    {
+     "kopf": "Account and page",
+     "text": "You have an account, a repository and a page reachable worldwide."
+    },
+    {
+     "kopf": "Ask for feedback",
+     "text": "Send the address to someone you trust."
+    },
+    {
+     "kopf": "Five seconds",
+     "text": "Ask what they understand in five seconds."
+    }
+   ],
+   "merke": "That question is worth more than any praise. Do not skip the next slide.",
+   "bild": false
+  },
+  {
+   "n": 14,
+   "layout": "schritte",
+   "kicker": "Legal basics",
+   "titel": "Imprint and privacy notice",
+   "items": [
+    {
+     "kopf": "Commercial pages",
+     "text": "In Germany, a commercial page needs an imprint and a data protection notice."
+    },
+    {
+     "kopf": "Generator or advice",
+     "text": "Use a reliable generator or seek legal advice on the content."
+    },
+    {
+     "kopf": "Embed fonts locally",
+     "text": "Loading from other servers transmits your visitors' addresses."
+    },
+    {
+     "kopf": "Viewport",
+     "text": "This specification makes the phone scale the page correctly."
+    }
+   ],
+   "merke": "Ask the AI to build the viewport setting into your page.",
+   "bild": false
+  },
+  {
+   "n": 15,
+   "layout": "statement",
+   "kicker": "Style",
+   "titel": "CSS gives the house color",
+   "items": [
+    {
+     "kopf": "Who does what.",
+     "text": "CSS determines colors, fonts, spacing and arrangement. HTML says what something is, CSS says how it looks. Before the first prompt, decide on two colors and a mood, for example calm and craft-oriented instead of modern."
+    }
+   ],
+   "merke": "The more precisely you describe it, the less your page looks like a thousand others.",
+   "bild": false
+  },
+  {
+   "n": 16,
+   "layout": "schritte",
+   "kicker": "First rule",
+   "titel": "Write CSS in your HTML file",
+   "items": [
+    {
+     "kopf": "Style section",
+     "text": "Place it in a style section in the head area, without a second file."
+    },
+    {
+     "kopf": "Three parts",
+     "text": "A rule says who it affects, which property, and which value."
+    },
+    {
+     "kopf": "Try it",
+     "text": "Change the background color in the example yourself."
+    },
+    {
+     "kopf": "Be bold",
+     "text": "Something flashy is fine, just to see that you are in control."
+    }
+   ],
+   "merke": "You see immediately what happens when you change a value.",
+   "bild": true
+  },
+  {
+   "n": 17,
+   "layout": "code",
+   "kicker": "AI design",
+   "titel": "Dark background, light text",
+   "code": "Pay attention to sufficient contrast.",
+   "prompt": true,
+   "items": [
+    {
+     "kopf": "The brief",
+     "text": "Dark background, light text and blue buttons, with your existing page attached."
+    },
+    {
+     "kopf": "Rules that match",
+     "text": "The rules fit your elements, because the page is part of the brief."
+    },
+    {
+     "kopf": "Gray on dark blue",
+     "text": "Elegant on a monitor, invisible on a phone in the sun."
+    }
+   ],
+   "merke": "Look at the result through the eyes of your older customers.",
+   "bild": false
+  },
+  {
+   "n": 18,
+   "layout": "schritte",
+   "kicker": "Debugging",
+   "titel": "Why nothing changes",
+   "items": [
+    {
+     "kopf": "Save and reload",
+     "text": "Insert the code, save, reload and view the page."
+    },
+    {
+     "kopf": "Curly brace",
+     "text": "Often a brace is missing, or the block ended up outside the style section."
+    },
+    {
+     "kopf": "Inspect",
+     "text": "In the developer tools, click an element to see which rules apply."
+    },
+    {
+     "kopf": "Crossed out",
+     "text": "Crossed-out lines have been overridden by another rule."
+    }
+   ],
+   "merke": "Send the assistant exactly the element and the rule, not a vague description.",
+   "bild": false
+  },
+  {
+   "n": 19,
+   "layout": "kacheln",
+   "kicker": "Fine-tuning",
+   "titel": "Change one thing at a time",
+   "items": [
+    {
+     "kopf": "One change",
+     "text": "Change one thing and reload, so you know what worked."
+    },
+    {
+     "kopf": "Fonts",
+     "text": "Download the font file, check the license, and serve it yourself."
+    },
+    {
+     "kopf": "Two fonts",
+     "text": "Two fonts are enough."
+    },
+    {
+     "kopf": "Buttons",
+     "text": "Say what happens: Request appointment is better than Click here."
+    }
+   ],
+   "merke": "Always reload after one change, so you know exactly what changed the result.",
+   "bild": false
+  },
+  {
+   "n": 20,
+   "layout": "statement",
+   "kicker": "Cleanup",
+   "titel": "Clean up without losing anything",
+   "items": [
+    {
+     "kopf": "Save a copy first.",
+     "text": "Have the AI remove duplicate rules and explain what changed. Something you need might disappear during cleanup. Compare both versions in the browser. If everything looks the same, you have won."
+    }
+   ],
+   "merke": "Optimized is not a quality seal. What matters most: you still understand the code and can change it.",
+   "bild": true
+  },
+  {
+   "n": 21,
+   "layout": "statement",
+   "kicker": "Now you",
+   "titel": "Three changes on your own",
+   "items": [
+    {
+     "kopf": "Without AI.",
+     "text": "Your page now has a face. Change three things yourself: a color, a font size and a spacing. Then you can make adjustments quickly when they need to happen."
+    }
+   ],
+   "merke": "Next we look at a tool that organizes design differently.",
+   "bild": false
+  },
+  {
+   "n": 22,
+   "layout": "kacheln",
+   "kicker": "Tailwind",
+   "titel": "A toolbox for CSS",
+   "items": [
+    {
+     "kopf": "Class names",
+     "text": "Short names attached to elements, for background, spacing or font size."
+    },
+    {
+     "kopf": "Fast with AI",
+     "text": "Everything sits in one place, which fits well with working with AI."
+    },
+    {
+     "kopf": "The price",
+     "text": "The lines get long and look wild at first."
+    }
+   ],
+   "merke": "You do not have to use Tailwind. Simple CSS is fine if it is clearer for you.",
+   "bild": false
+  },
+  {
+   "n": 23,
+   "layout": "schritte",
+   "kicker": "Trial setup",
+   "titel": "One line, for practice only",
+   "items": [
+    {
+     "kopf": "Copy exactly",
+     "text": "A single line in the head section loads Tailwind from a third-party server."
+    },
+    {
+     "kopf": "Practice only",
+     "text": "Not suitable for a real customer page, technically or because of visitor data."
+    },
+    {
+     "kopf": "Generate once",
+     "text": "When it gets serious, have the finished styles generated and serve them yourself."
+    },
+    {
+     "kopf": "Ask for help",
+     "text": "The assistant guides you through this step."
+    }
+   ],
+   "merke": "Visitor data goes to third parties with this variant, so do not use it for a real page.",
+   "bild": false
+  },
+  {
+   "n": 24,
+   "layout": "code",
+   "kicker": "Header",
+   "titel": "Read the class names",
+   "code": "Please now ask for a header with a centered title and menu.",
+   "prompt": true,
+   "items": [
+    {
+     "kopf": "Read the names",
+     "text": "Many explain themselves, such as text size, centering or bold text."
+    },
+    {
+     "kopf": "Change a number",
+     "text": "See what happens. That is how you learn the language through play."
+    },
+    {
+     "kopf": "Unstyled?",
+     "text": "Check the line that loads Tailwind, or your internet connection."
+    }
+   ],
+   "merke": "Unstyled is usually a mistake in the Tailwind line or no internet connection.",
+   "bild": true
+  },
+  {
+   "n": 25,
+   "layout": "statement",
+   "kicker": "Interaction",
+   "titel": "Buttons that react",
+   "items": [
+    {
+     "kopf": "Describe it in words.",
+     "text": "A shadow, a slight enlargement on hover and a soft transition. A phone has no hover, so the button must be recognizable at rest. Keyboard users need a visible marking. Ask for it explicitly; it costs one line."
+    }
+   ],
+   "merke": "Explicitly asking for these details helps real people.",
+   "bild": false
+  },
+  {
+   "n": 26,
+   "layout": "kacheln",
+   "kicker": "Responsive",
+   "titel": "Columns that wrap",
+   "items": [
+    {
+     "kopf": "The pattern",
+     "text": "Three columns on a large screen, one on a phone."
+    },
+    {
+     "kopf": "The logic",
+     "text": "Describe the small device first, then use a prefix for wider screens."
+    },
+    {
+     "kopf": "The example",
+     "text": "One column first, three from medium width."
+    },
+    {
+     "kopf": "Test it",
+     "text": "Slowly pull the browser window narrower and watch the boxes jump."
+    }
+   ],
+   "merke": "You can now integrate Tailwind, take over code and let columns wrap.",
+   "bild": false
+  },
+  {
+   "n": 27,
+   "layout": "statement",
+   "kicker": "Phone test",
+   "titel": "Check it on your own phone",
+   "items": [
+    {
+     "kopf": "Real device.",
+     "text": "Font too small, images cut off, buttons you cannot hit with your thumb. You only notice that with the phone in your hand. Note down three points that bother you."
+    }
+   ],
+   "merke": "These three points become the to-do list for the next section.",
+   "bild": false
+  },
+  {
+   "n": 28,
+   "layout": "kacheln",
+   "kicker": "Mobile first",
+   "titel": "Most visits come by phone",
+   "items": [
+    {
+     "kopf": "Local businesses",
+     "text": "For local businesses, the phone is often the majority of visits."
+    },
+    {
+     "kopf": "Your statistics",
+     "text": "Check this for your site instead of relying on general figures."
+    },
+    {
+     "kopf": "Search engines",
+     "text": "Mobile-friendly sites matter for search engines too."
+    },
+    {
+     "kopf": "The person",
+     "text": "Someone with a dripping faucet wants your number with one thumb, in seconds."
+    }
+   ],
+   "merke": "Finding the number with one thumb in seconds is how the site is measured.",
+   "bild": true
+  },
+  {
+   "n": 29,
+   "layout": "statement",
+   "kicker": "Responsive",
+   "titel": "Readable on every screen",
+   "items": [
+    {
+     "kopf": "Adapts to space.",
+     "text": "Responsive means the page adapts to the available space. Text stays readable, images do not run off the edge, and nothing has to be scrolled sideways."
+    }
+   ],
+   "merke": "Photograph the page on your phone, improve it, and photograph it again. The two images show your progress.",
+   "bild": false
+  },
+  {
+   "n": 30,
+   "layout": "schritte",
+   "kicker": "Breakpoints",
+   "titel": "Let the AI adapt the page",
+   "items": [
+    {
+     "kopf": "The brief",
+     "text": "Ask it to adapt your page for narrow screens."
+    },
+    {
+     "kopf": "Breakpoints",
+     "text": "The widths from which a different rule applies. You do not need the values by heart."
+    },
+    {
+     "kopf": "Check all views",
+     "text": "A change for the phone can shift something on the monitor."
+    },
+    {
+     "kopf": "A list",
+     "text": "Have it list what was changed, then check each point."
+    }
+   ],
+   "merke": "Check specifically instead of blindly.",
+   "bild": false
+  },
+  {
+   "n": 31,
+   "layout": "tabelle",
+   "kicker": "Simulator",
+   "titel": "Three devices, three actions",
+   "spalten": [
+    "Step",
+    "What to do"
+   ],
+   "items": [
+    {
+     "kopf": "The icon",
+     "text": "A phone and tablet symbol in the developer tools."
+    },
+    {
+     "kopf": "The devices",
+     "text": "Go through a small phone, a tablet and a laptop."
+    },
+    {
+     "kopf": "The actions",
+     "text": "Open the menu, press a button, fill out a form."
+    }
+   ],
+   "merke": "The simulator does not replace a real device, but it finds the gross errors in two minutes.",
+   "bild": false
+  },
+  {
+   "n": 32,
+   "layout": "statement",
+   "kicker": "Mobile menu",
+   "titel": "The three-line menu",
+   "items": [
+    {
+     "kopf": "No room for six items.",
+     "text": "On a phone, the usual solution is the symbol with three lines. The example shows only the framework. For the menu to open, you need a few lines of JavaScript. A one-page site often needs no menu at all."
+    }
+   ],
+   "merke": "Ask exactly for it: make the button functional and also operable via keyboard.",
+   "bild": true
+  },
+  {
+   "n": 33,
+   "layout": "schritte",
+   "kicker": "Outside view",
+   "titel": "Ask someone with another phone",
+   "items": [
+    {
+     "kopf": "Another device",
+     "text": "A different phone or system shows other quirks."
+    },
+    {
+     "kopf": "Give a task",
+     "text": "For example: find out how to request an appointment."
+    },
+    {
+     "kopf": "Watch",
+     "text": "Watch, and do not help."
+    },
+    {
+     "kopf": "Improve",
+     "text": "Where they hesitate, you improve the page."
+    }
+   ],
+   "merke": "Now we put everything together into a real project.",
+   "bild": false
+  },
+  {
+   "n": 34,
+   "layout": "statement",
+   "kicker": "Project",
+   "titel": "A complete page of your own",
+   "items": [
+    {
+     "kopf": "Header to footer.",
+     "text": "A header, a large introduction, services, contact and a footer. Before you generate anything, write down the texts: who you are, what you offer, for whom, how you can be reached. Half a page is enough."
+    }
+   ],
+   "merke": "Pages rarely fail because of the code, but because of empty platitudes.",
+   "bild": false
+  },
+  {
+   "n": 35,
+   "layout": "code",
+   "kicker": "Task brief",
+   "titel": "Structure and texts in one brief",
+   "code": "Do not invent customer testimonials, numbers, or awards.",
+   "prompt": true,
+   "items": [
+    {
+     "kopf": "Structure",
+     "text": "Navigation, introduction, three columns with services, footer with a link to the legal notice."
+    },
+    {
+     "kopf": "Your texts",
+     "text": "Your own written texts go into the brief."
+    },
+    {
+     "kopf": "Read it through",
+     "text": "Read the finished text word for word. It stands under your name."
+    }
+   ],
+   "merke": "Otherwise the AI likes to fill in invented praise, and that would be misleading.",
+   "bild": false
+  },
+  {
+   "n": 36,
+   "layout": "schritte",
+   "kicker": "Building",
+   "titel": "Fix it section by section",
+   "items": [
+    {
+     "kopf": "Paste and check",
+     "text": "Paste into the editor, save, open in the browser, and check the console."
+    },
+    {
+     "kopf": "One section",
+     "text": "Change only the intro section, and leave the rest as it is."
+    },
+    {
+     "kopf": "Copy or commit",
+     "text": "After every working state, make a copy or a commit."
+    },
+    {
+     "kopf": "Go back",
+     "text": "Then you can always return to the last working state."
+    }
+   ],
+   "merke": "Without that sentence, the assistant rebuilds the entire page and good parts are lost.",
+   "bild": true
+  },
+  {
+   "n": 37,
+   "layout": "statement",
+   "kicker": "Phone check",
+   "titel": "Check the assembled page again",
+   "items": [
+    {
+     "kopf": "New sections, new problems.",
+     "text": "Typical issues are spacing that is too tight and headings that break over three lines. Be specific: on a narrow screen, the text sticks to the edge and the heading is too big. Then check the wide view too."
+    }
+   ],
+   "merke": "A specific observation gets you to the goal faster than make it prettier.",
+   "bild": false
+  },
+  {
+   "n": 38,
+   "layout": "kacheln",
+   "kicker": "Publish",
+   "titel": "Five questions before going live",
+   "items": [
+    {
+     "kopf": "Placeholders",
+     "text": "Are there placeholders still left in the text?"
+    },
+    {
+     "kopf": "Phone number",
+     "text": "Is it correct? Call it once."
+    },
+    {
+     "kopf": "Links",
+     "text": "Do all links work?"
+    },
+    {
+     "kopf": "Legal pages",
+     "text": "Are the legal notice and privacy notice linked?"
+    },
+    {
+     "kopf": "Image rights",
+     "text": "Do you have the rights for every image?"
+    }
+   ],
+   "merke": "Five questions, five minutes, and you go online with a calm feeling.",
+   "bild": false
+  },
+  {
+   "n": 39,
+   "layout": "statement",
+   "kicker": "Milestone",
+   "titel": "Built and published",
+   "items": [
+    {
+     "kopf": "You did it.",
+     "text": "You might not have been able to do this at the start of the module. Write down what should still be improved, but leave the page online. It will never be perfect anyway."
+    }
+   ],
+   "merke": "From here on: interfaces, your own address and some JavaScript. Look at them when you need them.",
+   "bild": false
+  },
+  {
+   "n": 40,
+   "layout": "kacheln",
+   "kicker": "APIs",
+   "titel": "An interface for programs",
+   "items": [
+    {
+     "kopf": "Fixed format",
+     "text": "You submit a request in a fixed format and get a response in a fixed format."
+    },
+    {
+     "kopf": "Behind the scenes",
+     "text": "You do not need to know what happens behind the counter."
+    },
+    {
+     "kopf": "Weather or hours",
+     "text": "A page can fetch weather data or opening hours from another service."
+    }
+   ],
+   "merke": "You do not rebuild the service; you query it.",
+   "bild": true
+  },
+  {
+   "n": 41,
+   "layout": "vergleich",
+   "kicker": "Trade-off",
+   "titel": "Functions you would never build",
+   "items": [
+    {
+     "kopf": "Benefit",
+     "text": "Maps, appointment booking and payment, added without programming them.",
+     "punkte": [
+      "Functions you would never program",
+      "Query instead of rebuild"
+     ]
+    },
+    {
+     "kopf": "Dependency",
+     "text": "The provider can change prices, go down, or shut the interface down.",
+     "punkte": [
+      "Does my audience need this?",
+      "A link can beat an embedded map"
+     ]
+    }
+   ],
+   "merke": "A link to a map loads nothing and transfers nothing.",
+   "bild": false
+  },
+  {
+   "n": 42,
+   "layout": "kacheln",
+   "kicker": "Examples",
+   "titel": "Maps, posts and weather data",
+   "items": [
+    {
+     "kopf": "Terms and costs",
+     "text": "They vary greatly and change. Some formerly free offers are now expensive."
+    },
+    {
+     "kopf": "Current docs",
+     "text": "Check the current documentation before you build."
+    },
+    {
+     "kopf": "Data protection",
+     "text": "Embedded maps and posts often tell the provider who visits. Consent may be required."
+    }
+   ],
+   "merke": "Check data protection before you embed anything.",
+   "bild": false
+  },
+  {
+   "n": 43,
+   "layout": "statement",
+   "kicker": "JavaScript",
+   "titel": "Fetch: send and wait",
+   "items": [
+    {
+     "kopf": "The command.",
+     "text": "In the browser, JavaScript talks to interfaces with the command fetch. It sends a request and waits for a response. Asynchronous means the page stays usable meanwhile, like ordering at a cafe: you get a number and can chat until it is ready."
+    }
+   ],
+   "merke": "To practice, use a free test interface without a key and have the response shown to you.",
+   "bild": false
+  },
+  {
+   "n": 44,
+   "layout": "code",
+   "kicker": "AI as companion",
+   "titel": "Ask about the failure case",
+   "code": "What happens if the service does not respond?",
+   "prompt": true,
+   "items": [
+    {
+     "kopf": "Explains",
+     "text": "The documentation, the call itself and the error handling."
+    },
+    {
+     "kopf": "Verify",
+     "text": "It can invent addresses or parameters, so give it the official excerpt."
+    },
+    {
+     "kopf": "Friendly message",
+     "text": "Your page shows a friendly message instead of staying empty."
+    }
+   ],
+   "merke": "Give it the relevant excerpt from the official documentation before you ask.",
+   "bild": true
+  },
+  {
+   "n": 45,
+   "layout": "statement",
+   "kicker": "Security",
+   "titel": "An interface key is a credit card",
+   "items": [
+    {
+     "kopf": "Keep it secret.",
+     "text": "If a key sits in code that runs in the browser, anyone can read it. GitHub Pages has no protected place for keys. Services that need a secret key need program code on a server. Check all external inputs and always use the encrypted connection."
+    }
+   ],
+   "merke": "If in doubt, ask someone with experience.",
+   "bild": false
+  },
+  {
+   "n": 46,
+   "layout": "schritte",
+   "kicker": "Summary",
+   "titel": "APIs, JavaScript and AI",
+   "items": [
+    {
+     "kopf": "API",
+     "text": "Provides data or functions."
+    },
+    {
+     "kopf": "JavaScript",
+     "text": "Retrieves them in the browser."
+    },
+    {
+     "kopf": "AI",
+     "text": "Helps with writing the calls and searching."
+    },
+    {
+     "kopf": "Your tasks",
+     "text": "Selection, security and data protection."
+    }
+   ],
+   "merke": "Exercise: fetch a sample text onto your page, then write the address wrong on purpose and see the error.",
+   "bild": false
+  },
+  {
+   "n": 47,
+   "layout": "statement",
+   "kicker": "Hosting",
+   "titel": "What web hosting means",
+   "items": [
+    {
+     "kopf": "Always on.",
+     "text": "Your files sit on a computer that is always running and delivers them to visitors. Check reliability, data location, a data processing agreement, support in your language, and costs after the first year."
+    }
+   ],
+   "merke": "Introductory offers often get more expensive in the second year. Read the fine print.",
+   "bild": false
+  },
+  {
+   "n": 48,
+   "layout": "kacheln",
+   "kicker": "Hosting types",
+   "titel": "Shared, virtual or dedicated",
+   "items": [
+    {
+     "kopf": "Shared servers",
+     "text": "Like a room in a shared flat."
+    },
+    {
+     "kopf": "Virtual servers",
+     "text": "Like your own apartment."
+    },
+    {
+     "kopf": "Dedicated machines",
+     "text": "Like your own house."
+    }
+   ],
+   "merke": "For a business website, the simple option is almost always enough.",
+   "bild": true
+  },
+  {
+   "n": 49,
+   "layout": "schritte",
+   "kicker": "Free offers",
+   "titel": "Free for learning and small sites",
+   "items": [
+    {
+     "kopf": "Examples",
+     "text": "GitHub Pages, Netlify or Firebase."
+    },
+    {
+     "kopf": "Check the terms",
+     "text": "Not every free offer allows every purpose, so check before commercial use."
+    },
+    {
+     "kopf": "Traffic limits",
+     "text": "Limits exist everywhere."
+    },
+    {
+     "kopf": "Back up",
+     "text": "Keep an additional copy of your files on your own device."
+    }
+   ],
+   "merke": "Then you can move within an afternoon if the conditions change.",
+   "bild": false
+  },
+  {
+   "n": 50,
+   "layout": "statement",
+   "kicker": "Domain",
+   "titel": "Your address on the internet",
+   "items": [
+    {
+     "kopf": "Phone book.",
+     "text": "The name system, DNS, translates the name into the server's number. You rent the domain from a registrar, usually annually. Make sure it is registered to you and that you have access yourself."
+    }
+   ],
+   "merke": "This only matters in a dispute, but then it matters a lot.",
+   "bild": false
+  },
+  {
+   "n": 51,
+   "layout": "schritte",
+   "kicker": "Naming",
+   "titel": "A short name you can say aloud",
+   "items": [
+    {
+     "kopf": "Short",
+     "text": "It fits the offering and can be said over the phone without spelling it out."
+    },
+    {
+     "kopf": "Test it",
+     "text": "Tell it to someone and have them write it down."
+    },
+    {
+     "kopf": "Not a permission",
+     "text": "A free domain is not permission. Check for other people's trademarks."
+    },
+    {
+     "kopf": "If in doubt",
+     "text": "Research the name in the trademark register."
+    }
+   ],
+   "merke": "Check the name in the trademark register before you register the domain.",
+   "bild": false
+  },
+  {
+   "n": 52,
+   "layout": "vergleich",
+   "kicker": "Entries",
+   "titel": "Point your name to your site",
+   "items": [
+    {
+     "kopf": "A record",
+     "text": "Points to a server number.",
+     "punkte": [
+      "Your host gives the values",
+      "Copy them exactly"
+     ]
+    },
+    {
+     "kopf": "CNAME record",
+     "text": "Points to another name.",
+     "punkte": [
+      "Changes can take hours",
+      "Email often depends on the same settings"
+     ]
+    }
+   ],
+   "merke": "Photograph the old state before you change anything.",
+   "bild": true
+  },
+  {
+   "n": 53,
+   "layout": "statement",
+   "kicker": "AI for hosting",
+   "titel": "Ask with your exact entries",
+   "items": [
+    {
+     "kopf": "Advice and errors.",
+     "text": "AI can advise, explain and narrow down errors. Ask: my domain shows an error message, here are my entries, what does not fit? Remove access credentials first. Take provider recommendations as a starting list, not a verdict."
+    }
+   ],
+   "merke": "Prices and services may be outdated. Read the current terms directly from the provider.",
+   "bild": false
+  },
+  {
+   "n": 54,
+   "layout": "kacheln",
+   "kicker": "Protection",
+   "titel": "Three protective measures",
+   "items": [
+    {
+     "kopf": "Encryption",
+     "text": "The padlock in the browser. Now standard and included with most providers."
+    },
+    {
+     "kopf": "Backups",
+     "text": "Automatic, plus an additional copy that you keep yourself."
+    },
+    {
+     "kopf": "Updates",
+     "text": "Most break-ins happen through extensions. Schedule a fixed appointment."
+    }
+   ],
+   "merke": "Test once whether you can actually restore a backup.",
+   "bild": false
+  },
+  {
+   "n": 55,
+   "layout": "tabelle",
+   "kicker": "One sheet",
+   "titel": "Keep your site facts in one place",
+   "spalten": [
+    "Entry",
+    "Where it goes"
+   ],
+   "items": [
+    {
+     "kopf": "Domain, registrar, host",
+     "text": "Write them on one sheet."
+    },
+    {
+     "kopf": "Renewal date",
+     "text": "Note when it renews."
+    },
+    {
+     "kopf": "Access credentials",
+     "text": "In a password manager, not on the sheet."
+    }
+   ],
+   "merke": "This one sheet saves you if your site suddenly becomes unreachable in two years.",
+   "bild": false
+  },
+  {
+   "n": 56,
+   "layout": "schritte",
+   "kicker": "JavaScript",
+   "titel": "Movement in the house",
+   "items": [
+    {
+     "kopf": "Reacts",
+     "text": "Reacts to clicks, checks inputs and changes content without reloading."
+    },
+    {
+     "kopf": "Runs in the browser",
+     "text": "Visitors can see and change it, so never rely on it alone for security."
+    },
+    {
+     "kopf": "First contact",
+     "text": "Your first contact was the button with the message at the very beginning."
+    }
+   ],
+   "merke": "Think of light switch, doorbell and door opener: it brings movement into the house.",
+   "bild": true
+  },
+  {
+   "n": 57,
+   "layout": "kacheln",
+   "kicker": "Basic terms",
+   "titel": "Variables, functions and the DOM",
+   "items": [
+    {
+     "kopf": "Variable",
+     "text": "A labeled box for a value."
+    },
+    {
+     "kopf": "Function",
+     "text": "A named recipe that you can call again and again."
+    },
+    {
+     "kopf": "DOM",
+     "text": "The table of contents of the open page, through which JavaScript finds elements."
+    }
+   ],
+   "merke": "Try it: a button that shows and hides the opening hours, with a comment for every line.",
+   "bild": false
+  },
+  {
+   "n": 58,
+   "layout": "vergleich",
+   "kicker": "Big toolkits",
+   "titel": "React, Angular and Vue",
+   "items": [
+    {
+     "kopf": "Big toolkits",
+     "text": "Large toolkits for extensive applications. Good to know by name.",
+     "punkte": [
+      "Not needed for your site",
+      "Scaffolding for a birdhouse costs more"
+     ]
+    },
+    {
+     "kopf": "Ask first",
+     "text": "If someone offers a large framework, ask what problem it solves.",
+     "punkte": [
+      "Worth it with many interacting views",
+      "Only when data points and views interact"
+     ]
+    }
+   ],
+   "merke": "For a simple company website, you do not need any of them.",
+   "bild": false
+  },
+  {
+   "n": 59,
+   "layout": "schritte",
+   "kicker": "Working with AI",
+   "titel": "Small steps with JavaScript",
+   "items": [
+    {
+     "kopf": "One function",
+     "text": "Build one function, test it, save it, then the next one."
+    },
+    {
+     "kopf": "Your pace",
+     "text": "Ask for explanations, preferably with a comparison from your profession."
+    },
+    {
+     "kopf": "Three attempts",
+     "text": "If the same error persists after three attempts, start a new conversation."
+    }
+   ],
+   "merke": "Stuck conversations often go in circles. Begin again with a clean description.",
+   "bild": false
+  },
+  {
+   "n": 60,
+   "layout": "statement",
+   "kicker": "Security",
+   "titel": "Inputs are always suspect",
+   "items": [
+    {
+     "kopf": "Cross-site scripting.",
+     "text": "Someone smuggles their own code into your site, for example via a comment field. Protection: check inputs and display them as plain text, not as code. Checking in the browser is convenience only. Real control belongs on the server."
+    }
+   ],
+   "merke": "As soon as your site accepts visitor data, have someone experienced review it.",
+   "bild": true
+  },
+  {
+   "n": 61,
+   "layout": "kacheln",
+   "kicker": "JavaScript overview",
+   "titel": "Small blocks are enough",
+   "items": [
+    {
+     "kopf": "Basic concepts",
+     "text": "Variables, functions and the DOM."
+    },
+    {
+     "kopf": "Large toolkits",
+     "text": "Known by name, not needed for a simple site."
+    },
+    {
+     "kopf": "AI as help",
+     "text": "It writes, finds errors and cleans up."
+    }
+   ],
+   "merke": "Knowing when something becomes too big for you is a real skill.",
+   "bild": false
+  },
+  {
+   "n": 62,
+   "layout": "statement",
+   "kicker": "Coding agents",
+   "titel": "Agents work inside your project",
+   "items": [
+    {
+     "kopf": "Read, change, test.",
+     "text": "Tools such as Claude Code, Codex, Copilot, Cursor or the agent from Replit read your files, change them and test them. You give instructions instead of typing code. Set the goal and boundaries, ask for a plan, and check the result."
+    }
+   ],
+   "merke": "'It works' from the agent is a claim until you have seen it yourself in the browser.",
+   "bild": false
+  },
+  {
+   "n": 63,
+   "layout": "schritte",
+   "kicker": "Git",
+   "titel": "Git is your safety net",
+   "items": [
+    {
+     "kopf": "Commit first",
+     "text": "Before a major change, save the current state as a commit."
+    },
+    {
+     "kopf": "See the changes",
+     "text": "You see exactly what changed, and you can go back."
+    },
+    {
+     "kopf": "Skim them",
+     "text": "Read the changes before you accept them. Five minutes can save a lost evening."
+    },
+    {
+     "kopf": "Tell the agent",
+     "text": "Say: create a commit first."
+    }
+   ],
+   "merke": "Especially when an agent touches many files, this is indispensable.",
+   "bild": false
+  },
+  {
+   "n": 64,
+   "layout": "statement",
+   "kicker": "Last rule",
+   "titel": "Keys never belong in public code",
+   "items": [
+    {
+     "kopf": "Lock it at once.",
+     "text": "Passwords and keys never belong in code that ends up in the browser, or in a public repository. Deleting alone does not help, because earlier states remain retrievable. If a key is out there, lock it with the provider and generate a new one."
+    }
+   ],
+   "merke": "That ends the build. In the next module, it is about the rules that apply when using AI.",
+   "bild": true
+  }
+ ]
+}
