@@ -1,0 +1,1068 @@
+{
+ "modul": 9,
+ "titel": "AI and the law: questions before every use",
+ "theme": "blau",
+ "slides": [
+  {
+   "n": 1,
+   "layout": "titel",
+   "kicker": "Module 9",
+   "titel": "AI and the law: ask before every use",
+   "unter": "A few clear questions before every use, covering the EU AI Act and data protection. General orientation as of December 2026, not legal advice.",
+   "pills": [
+    "EU AI Act",
+    "Data protection",
+    "Risk levels",
+    "Team rules"
+   ],
+   "merke": "",
+   "bild": true
+  },
+  {
+   "n": 2,
+   "layout": "kacheln",
+   "kicker": "Logic",
+   "titel": "The more harm, the stricter the rule",
+   "items": [
+    {
+     "kopf": "Banned outright",
+     "text": "Some practices carry an unacceptable risk and are prohibited."
+    },
+    {
+     "kopf": "High risk",
+     "text": "Allowed, but tied to many conditions."
+    },
+    {
+     "kopf": "Transparency",
+     "text": "For chatbots: be upfront that a machine is talking to people."
+    }
+   ],
+   "merke": "The large remainder stays largely free, subject to the other laws.",
+   "bild": false
+  },
+  {
+   "n": 3,
+   "layout": "kacheln",
+   "kicker": "Traffic light",
+   "titel": "Four levels, from top to bottom",
+   "items": [
+    {
+     "kopf": "Prohibited",
+     "text": "The top level of the traffic light."
+    },
+    {
+     "kopf": "High risk",
+     "text": "For example personnel decisions or critical infrastructure."
+    },
+    {
+     "kopf": "Limited risk",
+     "text": "The focus is on transparency."
+    },
+    {
+     "kopf": "Minimal risk",
+     "text": "The bottom level."
+    }
+   ],
+   "merke": "The level depends on the purpose of a tool, not on the name of the program.",
+   "bild": false
+  },
+  {
+   "n": 4,
+   "layout": "schritte",
+   "kicker": "Timeline",
+   "titel": "The rules apply in stages",
+   "items": [
+    {
+     "kopf": "February 2025",
+     "text": "Bans and the obligation to ensure AI literacy apply."
+    },
+    {
+     "kopf": "August 2025",
+     "text": "Rules for large general-purpose models apply."
+    },
+    {
+     "kopf": "August 2026",
+     "text": "The transparency obligations apply."
+    },
+    {
+     "kopf": "December 2026",
+     "text": "Transitional period for older generative systems expires."
+    },
+    {
+     "kopf": "2027 and 2028",
+     "text": "Strict high-risk rules: December 2027, and August 2028 for some products."
+    }
+   ],
+   "merke": "Postponed does not mean scrapped. Build now what falls into the high-risk tier.",
+   "bild": false
+  },
+  {
+   "n": 5,
+   "layout": "schritte",
+   "kicker": "Three steps",
+   "titel": "Three steps that take you a long way",
+   "items": [
+    {
+     "kopf": "Clarify your role",
+     "text": "Ready-made tool, or your own system under your name?"
+    },
+    {
+     "kopf": "Tell people",
+     "text": "Tell people when they are dealing with AI."
+    },
+    {
+     "kopf": "Teach your team",
+     "text": "Explain what they are working with, with a short internal rule."
+    }
+   ],
+   "merke": "A fixed date every three months beats a thick handbook that nobody opens.",
+   "bild": false
+  },
+  {
+   "n": 6,
+   "layout": "statement",
+   "kicker": "AI literacy",
+   "titel": "AI literacy in practice",
+   "items": [
+    {
+     "kopf": "Less exam, more everyday.",
+     "text": "Providers and deployers take measures so their people understand what they use. No fixed certificate is prescribed. Anyone who uses AI knows it can be wrong, which data is off-limits, and whom to ask."
+    }
+   ],
+   "merke": "Real examples from your everyday work can set this up in an hour.",
+   "bild": false
+  },
+  {
+   "n": 7,
+   "layout": "vergleich",
+   "kicker": "Team learning",
+   "titel": "How a team learns best",
+   "items": [
+    {
+     "kopf": "The format",
+     "text": "Courses, seminars, self-paced study or your own project.",
+     "punkte": [
+      "People work on their own tasks",
+      "Accounting needs different examples than field sales"
+     ]
+    },
+    {
+     "kopf": "The sequence",
+     "text": "A proven order for a session.",
+     "punkte": [
+      "Short shared introduction",
+      "Each person shows the result, mistakes included"
+     ]
+    }
+   ],
+   "merke": "When someone says out loud, 'It made that number up', everyone learns from it.",
+   "bild": false
+  },
+  {
+   "n": 8,
+   "layout": "kacheln",
+   "kicker": "Briefing",
+   "titel": "What belongs in a briefing",
+   "items": [
+    {
+     "kopf": "Technology",
+     "text": "Why a model can be convincingly wrong."
+    },
+    {
+     "kopf": "Your work area",
+     "text": "Use within your own field of work."
+    },
+    {
+     "kopf": "The rules",
+     "text": "What is prohibited, what must be labeled, what is never entered."
+    },
+    {
+     "kopf": "Small pieces",
+     "text": "Four thirty-minute sessions over two months beat one full day."
+    }
+   ],
+   "merke": "Plan refreshers, because tools change quickly.",
+   "bild": false
+  },
+  {
+   "n": 9,
+   "layout": "tabelle",
+   "kicker": "Training",
+   "titel": "Check external training before booking",
+   "spalten": [
+    "Check",
+    "Question"
+   ],
+   "items": [
+    {
+     "kopf": "Current content",
+     "text": "Does it reflect the changes from 2026?"
+    },
+    {
+     "kopf": "Practice",
+     "text": "Does it practice with examples?"
+    },
+    {
+     "kopf": "Documentation",
+     "text": "What documentation do you get?"
+    }
+   ],
+   "merke": "A certificate is not required for the obligation. Record who learned what, and when.",
+   "bild": false
+  },
+  {
+   "n": 10,
+   "layout": "kacheln",
+   "kicker": "Sources",
+   "titel": "Use guidelines as cheat sheets",
+   "items": [
+    {
+     "kopf": "EU guidelines",
+     "text": "From the European Commission and the European AI Office."
+    },
+    {
+     "kopf": "Authority notices",
+     "text": "From data protection authorities."
+    },
+    {
+     "kopf": "Checklists",
+     "text": "From associations, plus online self-tests."
+    },
+    {
+     "kopf": "Check the date",
+     "text": "Much from 2024 and 2025 does not reflect later changes."
+    }
+   ],
+   "merke": "An online test that says everything is fine after five clicks does not replace a review.",
+   "bild": false
+  },
+  {
+   "n": 11,
+   "layout": "vergleich",
+   "kicker": "Two laws",
+   "titel": "AI Act and GDPR ask different things",
+   "items": [
+    {
+     "kopf": "EU AI Act",
+     "text": "Looks at the system and its risk.",
+     "punkte": [
+      "What does the system do?",
+      "How risky is it?"
+     ]
+    },
+    {
+     "kopf": "GDPR",
+     "text": "Looks at people and their data.",
+     "punkte": [
+      "Is personal data involved?",
+      "Am I allowed to use it for this?"
+     ]
+    }
+   ],
+   "merke": "Both must be right. A harmless AI tool can still break data protection law.",
+   "bild": false
+  },
+  {
+   "n": 12,
+   "layout": "statement",
+   "kicker": "Personal data",
+   "titel": "What counts as personal data",
+   "items": [
+    {
+     "kopf": "More than many think.",
+     "text": "Name and email are clear. But a customer number, a license plate or 'the woman who owns the bakery on the market square' also lead to a person. Health or religion data needs a very careful legal basis."
+    }
+   ],
+   "merke": "Test: could someone who knows your town guess who it is about? Then it is personal data.",
+   "bild": false
+  },
+  {
+   "n": 13,
+   "layout": "kacheln",
+   "kicker": "Principles",
+   "titel": "Three principles to remember",
+   "items": [
+    {
+     "kopf": "Purpose",
+     "text": "Data received for an invoice is not used for advertising."
+    },
+    {
+     "kopf": "Data minimization",
+     "text": "Enter only what the task needs."
+    },
+    {
+     "kopf": "Security",
+     "text": "Protect the data, keep it current, and delete it once the reason is gone."
+    }
+   ],
+   "merke": "Now you: take a typical AI request and cross out everything the result does not need.",
+   "bild": false
+  },
+  {
+   "n": 14,
+   "layout": "kacheln",
+   "kicker": "Legal basis",
+   "titel": "Every processing needs a legal basis",
+   "items": [
+    {
+     "kopf": "Contract",
+     "text": "You need the data to fulfill a contract, such as an installation address."
+    },
+    {
+     "kopf": "Legitimate interest",
+     "text": "Weighed carefully against the interests of the person."
+    },
+    {
+     "kopf": "Consent",
+     "text": "Freely given, informed and withdrawable. A pre-ticked box is not enough."
+    }
+   ],
+   "merke": "Write down in one sentence which basis each AI process relies on. If you find none, stop.",
+   "bild": false
+  },
+  {
+   "n": 15,
+   "layout": "schritte",
+   "kicker": "Rights",
+   "titel": "Privacy notices and information requests",
+   "items": [
+    {
+     "kopf": "Update notices",
+     "text": "State the purpose, the provider and how long data is kept."
+    },
+    {
+     "kopf": "Requests",
+     "text": "Someone asks what you stored about them. The deadline is usually one month."
+    },
+    {
+     "kopf": "Find the data",
+     "text": "Know where it is, including chat histories and automations."
+    },
+    {
+     "kopf": "Decide today",
+     "text": "Name who handles such requests."
+    }
+   ],
+   "merke": "Work this out before a request arrives, not under time pressure.",
+   "bild": false
+  },
+  {
+   "n": 16,
+   "layout": "statement",
+   "kicker": "Automated decisions",
+   "titel": "No purely automated decisions",
+   "items": [
+    {
+     "kopf": "A human must really decide.",
+     "text": "As a basic rule, no one has to accept a purely automated decision with significant effects. Exceptions exist and come with safeguards. For job applications, loans or terminations, a human decides, and really decides."
+    }
+   ],
+   "merke": "Whoever just nods through the system's suggestion, without reading it, has not decided.",
+   "bild": false
+  },
+  {
+   "n": 17,
+   "layout": "statement",
+   "kicker": "Now you",
+   "titel": "Check your processing agreements",
+   "items": [
+    {
+     "kopf": "Now you.",
+     "text": "A provider that processes personal data for you generally needs a data processing agreement (DPA). Write next to each of your three tools 'contract in place', 'no' or 'don't know'. Check subprocessors, storage location and deletion periods."
+    }
+   ],
+   "merke": "If it is 'don't know', ask this week.",
+   "bild": false
+  },
+  {
+   "n": 18,
+   "layout": "vergleich",
+   "kicker": "Outside the EU",
+   "titel": "Data from outside the EU",
+   "items": [
+    {
+     "kopf": "Legal basis needed",
+     "text": "Access from outside the EU is not automatically prohibited.",
+     "punkte": [
+      "Adequacy decision for the country",
+      "Standard contractual clauses"
+     ]
+    },
+    {
+     "kopf": "Half an answer",
+     "text": "'Servers in Europe' does not settle the question.",
+     "punkte": [
+      "Staff may access data from elsewhere",
+      "Set a reminder to check back"
+     ]
+    }
+   ],
+   "merke": "The simplest way to avoid the question: do not enter personal data.",
+   "bild": false
+  },
+  {
+   "n": 19,
+   "layout": "statement",
+   "kicker": "Now you",
+   "titel": "Check the training switch",
+   "items": [
+    {
+     "kopf": "Now you.",
+     "text": "Open your tool's settings, find the section on data and check the switch that controls whether your inputs train the model. Take a dated screenshot for your records."
+    }
+   ],
+   "merke": "Company data belongs in the company account. Nothing business-related goes through a private phone account.",
+   "bild": false
+  },
+  {
+   "n": 20,
+   "layout": "statement",
+   "kicker": "Anonymous or not",
+   "titel": "Removing the name is often not enough",
+   "items": [
+    {
+     "kopf": "Pseudonymous is not anonymous.",
+     "text": "Pseudonymous means the name is replaced, but it can still be linked with extra knowledge, so data protection applies in full. Exercise: rewrite a complaint as 'Customer A' and remove street, rare car model or unique occupation."
+    }
+   ],
+   "merke": "Replace every detail that identifies someone. The assistant can still draft a good reply.",
+   "bild": false
+  },
+  {
+   "n": 21,
+   "layout": "schritte",
+   "kicker": "Inventory",
+   "titel": "Your inventory list for data",
+   "items": [
+    {
+     "kopf": "Purpose",
+     "text": "Why the AI is used in this process."
+    },
+    {
+     "kopf": "Data affected",
+     "text": "Which personal data is involved."
+    },
+    {
+     "kopf": "Tool and provider",
+     "text": "Which tool, and which provider behind it."
+    },
+    {
+     "kopf": "Access and deletion",
+     "text": "Who has access, and when the data is deleted."
+    }
+   ],
+   "merke": "Add one line per AI use. If you have no record yet, start with this list and have it checked.",
+   "bild": false
+  },
+  {
+   "n": 22,
+   "layout": "statement",
+   "kicker": "Impact assessment",
+   "titel": "When a data protection impact assessment is needed",
+   "items": [
+    {
+     "kopf": "Structured thinking on paper.",
+     "text": "The GDPR requires one when processing is likely to pose a high risk. Ask: what exactly are we doing, what could happen to people, and what are we doing about it? Bring in your data protection officer before the start."
+    }
+   ],
+   "merke": "Typical triggers: extensive sensitive data, systematic evaluation of people, or surveillance.",
+   "bild": false
+  },
+  {
+   "n": 23,
+   "layout": "kacheln",
+   "kicker": "Security",
+   "titel": "Basic protection for accounts and data",
+   "items": [
+    {
+     "kopf": "Own accounts",
+     "text": "Each person gets their own account, with no shared access."
+    },
+    {
+     "kopf": "Two-factor sign-in",
+     "text": "Turn it on for everyone."
+    },
+    {
+     "kopf": "Only what is needed",
+     "text": "Everyone sees only what they need for their work."
+    },
+    {
+     "kopf": "Tested backups",
+     "text": "Restore a file once. A backup never restored is just a hope."
+    }
+   ],
+   "merke": "Who shuts off access on an employee's last day?",
+   "bild": false
+  },
+  {
+   "n": 24,
+   "layout": "schritte",
+   "kicker": "Incident",
+   "titel": "A data incident: speed counts",
+   "items": [
+    {
+     "kopf": "The clock",
+     "text": "If a risk to people cannot be ruled out, the supervisory authority generally must be told within 72 hours, weekends included."
+    },
+    {
+     "kopf": "Prepare half a page",
+     "text": "Whom to call, who assesses, who reports, what is documented."
+    },
+    {
+     "kopf": "Reward reporting",
+     "text": "Tell the team that prompt reporting is praised, not punished."
+    }
+   ],
+   "merke": "Typical cases: an email to the wrong recipient, a lost laptop, a link anyone can open.",
+   "bild": false
+  },
+  {
+   "n": 25,
+   "layout": "statement",
+   "kicker": "Prohibited",
+   "titel": "Off-limits practices",
+   "items": [
+    {
+     "kopf": "Not for everyday work.",
+     "text": "Manipulating people so they harm themselves. Rating people by their social behavior. Inferring emotions in the workplace or in schools, apart from narrow exceptions. The list is longer and has been amended, so check the current text."
+    }
+   ],
+   "merke": "Counter-question: would the affected people find it acceptable if they knew exactly what the system does?",
+   "bild": false
+  },
+  {
+   "n": 26,
+   "layout": "kacheln",
+   "kicker": "High risk",
+   "titel": "High risk means special care",
+   "items": [
+    {
+     "kopf": "Job applications",
+     "text": "Filtering applications, or software that suggests candidates."
+    },
+    {
+     "kopf": "Performance",
+     "text": "Evaluating the performance of employees."
+    },
+    {
+     "kopf": "Creditworthiness",
+     "text": "Assessing whether someone can be granted credit."
+    },
+    {
+     "kopf": "Essential services",
+     "text": "Education, essential services and critical infrastructure."
+    }
+   ],
+   "merke": "Now you: ask your software provider in writing how it classifies the system. File the answer.",
+   "bild": false
+  },
+  {
+   "n": 27,
+   "layout": "schritte",
+   "kicker": "Obligations",
+   "titel": "Your duties as a user of high-risk systems",
+   "items": [
+    {
+     "kopf": "Intended use",
+     "text": "Use the system the way the provider intends, and do not repurpose it."
+    },
+    {
+     "kopf": "Qualified oversight",
+     "text": "Name people who may intervene, even against the suggestion."
+    },
+    {
+     "kopf": "Inform employees",
+     "text": "Inform them before it goes live in the workplace."
+    },
+    {
+     "kopf": "Monitoring and logs",
+     "text": "Keep monitoring and logs."
+    }
+   ],
+   "merke": "Litmus test: could your oversight person shut the system down this afternoon?",
+   "bild": false
+  },
+  {
+   "n": 28,
+   "layout": "kacheln",
+   "kicker": "Transparency",
+   "titel": "Transparency is the duty most likely to apply",
+   "items": [
+    {
+     "kopf": "Chatbots",
+     "text": "Say that it is an AI, unless that is obvious."
+    },
+    {
+     "kopf": "Deepfakes",
+     "text": "Deceptively realistic images, voices or videos must be disclosed."
+    },
+    {
+     "kopf": "Public texts",
+     "text": "Label AI texts that inform the public on important matters, unless a human reviews them."
+    }
+   ],
+   "merke": "A clear sentence like 'An AI assistant is answering here' costs nothing and builds trust.",
+   "bild": false
+  },
+  {
+   "n": 29,
+   "layout": "vergleich",
+   "kicker": "Your role",
+   "titel": "Deployer or provider",
+   "items": [
+    {
+     "kopf": "Deployer or user",
+     "text": "You use a purchased tool on your own responsibility.",
+     "punkte": [
+      "Use it as the provider intends",
+      "A lighter set of tasks than a provider"
+     ]
+    },
+    {
+     "kopf": "Provider",
+     "text": "You put a system on the market under your own name.",
+     "punkte": [
+      "Considerably more tasks",
+      "Clarify your role before you sell"
+     ]
+    }
+   ],
+   "merke": "The line can shift, for example through a substantial change. Rebuilding afterward is more expensive.",
+   "bild": false
+  },
+  {
+   "n": 30,
+   "layout": "statement",
+   "kicker": "Fines",
+   "titel": "Fines: the figures are maximums",
+   "items": [
+    {
+     "kopf": "Know the upper limits.",
+     "text": "For prohibited practices, up to 35 million euros or seven percent of worldwide annual turnover. Other violations have lower limits, and so do small and medium-sized enterprises. The realistic risk is often an annoyed customer."
+    }
+   ],
+   "merke": "Do not let that paralyze you. The care you are learning now helps against those risks.",
+   "bild": false
+  },
+  {
+   "n": 31,
+   "layout": "kacheln",
+   "kicker": "Works council",
+   "titel": "Involve people early",
+   "items": [
+    {
+     "kopf": "Works council",
+     "text": "Bring it in early. Tools that monitor behavior or performance are subject to co-determination."
+    },
+    {
+     "kopf": "Communicate",
+     "text": "Planned AI must be communicated in good time."
+    },
+    {
+     "kopf": "Open talk",
+     "text": "Even without a works council: what is recorded, what is not, and who sees it?"
+    }
+   ],
+   "merke": "Colleagues know the stumbling blocks. Involving them early brings better solutions and less mistrust.",
+   "bild": false
+  },
+  {
+   "n": 32,
+   "layout": "statement",
+   "kicker": "Copyright",
+   "titel": "Who owns what the AI generates",
+   "items": [
+    {
+     "kopf": "Protection is limited.",
+     "text": "In Germany, a purely machine-generated image is generally not protected by copyright, so you can hardly stop others from using it. An output can also be similar enough to someone else's work to infringe their rights."
+    }
+   ],
+   "merke": "Do not enter others' texts or images without permission. Check before publishing with a reverse image search.",
+   "bild": false
+  },
+  {
+   "n": 33,
+   "layout": "tabelle",
+   "kicker": "Likeness",
+   "titel": "Face, voice and name belong to the person",
+   "spalten": [
+    "Rule",
+    "What it means"
+   ],
+   "items": [
+    {
+     "kopf": "Voice and face",
+     "text": "Belong to the person. A tool that can imitate them does not give you permission."
+    },
+    {
+     "kopf": "No invented quotes",
+     "text": "No colleague gets sentences put into their mouth, not even as a joke, unless they agreed."
+    },
+    {
+     "kopf": "Written consent",
+     "text": "For photos of people, covering editing and place of use."
+    },
+    {
+     "kopf": "Withdrawal",
+     "text": "If consent is withdrawn, you must know where the image is everywhere."
+    }
+   ],
+   "merke": "Get consent in writing where you can.",
+   "bild": false
+  },
+  {
+   "n": 34,
+   "layout": "statement",
+   "kicker": "Secrets",
+   "titel": "Your secrets and your customers' secrets",
+   "items": [
+    {
+     "kopf": "Protect what is confidential.",
+     "text": "Calculations, terms, contracts and source code, plus customer secrets you protected contractually. Some confidentiality clauses forbid passing information to third parties, and an AI service can be such a third party."
+    }
+   ],
+   "merke": "Team rule: would you hand this document to a stranger? If not, use only an approved system, and when in doubt, none.",
+   "bild": false
+  },
+  {
+   "n": 35,
+   "layout": "statement",
+   "kicker": "Liability",
+   "titel": "'The AI wrote that' is no excuse",
+   "items": [
+    {
+     "kopf": "You own what you send.",
+     "text": "A false statement from your chatbot may bind you under certain circumstances. Check before approval, record who gave approval, and ask your insurer in writing whether damage caused by AI use is covered."
+    }
+   ],
+   "merke": "An assistant may draft prices, deadlines and guarantees. Only a human may commit to them.",
+   "bild": false
+  },
+  {
+   "n": 36,
+   "layout": "kacheln",
+   "kicker": "AI policy",
+   "titel": "Write your AI policy on one page",
+   "items": [
+    {
+     "kopf": "Permitted",
+     "text": "Which programs your team may use for which tasks."
+    },
+    {
+     "kopf": "Prohibited",
+     "text": "Which sensitive information never goes into any tool."
+    },
+    {
+     "kopf": "Responsible",
+     "text": "The contact person for questions, who approves new tools."
+    }
+   ],
+   "merke": "Use concrete examples: 'Do not upload delivery notes with names and addresses'.",
+   "bild": false
+  },
+  {
+   "n": 37,
+   "layout": "schritte",
+   "kicker": "Tool list",
+   "titel": "You can only protect what you know",
+   "items": [
+    {
+     "kopf": "Ask without blame",
+     "text": "Which AI do you use, including privately for work?"
+    },
+    {
+     "kopf": "List every tool",
+     "text": "Provider, purpose, users, data and risk level."
+    },
+    {
+     "kopf": "Review every three months",
+     "text": "Cross out what is unused and check whether conditions changed."
+    }
+   ],
+   "merke": "Say up front that this is about order, not blame. Setting it up takes half an hour.",
+   "bild": false
+  },
+  {
+   "n": 38,
+   "layout": "tabelle",
+   "kicker": "Records",
+   "titel": "Record every briefing",
+   "spalten": [
+    "Record",
+    "Content"
+   ],
+   "items": [
+    {
+     "kopf": "Attendance",
+     "text": "Who attended, and in what role."
+    },
+    {
+     "kopf": "Content",
+     "text": "Which content and which exercises were covered."
+    },
+    {
+     "kopf": "Date",
+     "text": "On which date the briefing took place."
+    }
+   ],
+   "merke": "Refresher triggers: new tools, new rules, an incident, or new colleagues.",
+   "bild": false
+  },
+  {
+   "n": 39,
+   "layout": "schritte",
+   "kicker": "Case one",
+   "titel": "Case one: a chatbot on your website",
+   "items": [
+    {
+     "kopf": "Visible",
+     "text": "A notice right in the first window that an AI is answering."
+    },
+    {
+     "kopf": "Data",
+     "text": "No requests for unnecessary data, a link to the privacy notice, deletion after a defined period."
+    },
+    {
+     "kopf": "Contract",
+     "text": "A contract with the provider."
+    },
+    {
+     "kopf": "Handover",
+     "text": "A named person takes over complaints and unclear cases."
+    }
+   ],
+   "merke": "Ask yourself the three questions first: is it obvious, what is stored, when does a human take over?",
+   "bild": false
+  },
+  {
+   "n": 40,
+   "layout": "statement",
+   "kicker": "Case two",
+   "titel": "Case two: pre-sorting job applications",
+   "items": [
+    {
+     "kopf": "Generally high risk.",
+     "text": "Tempting with a hundred applications, but it needs human oversight with real authority, information for applicants, a data protection review and possibly the works council. Old biases can carry over from earlier decisions."
+    }
+   ],
+   "merke": "If you cannot meet these conditions, the answer is no. Let the AI draft the job posting and interview questions.",
+   "bild": false
+  },
+  {
+   "n": 41,
+   "layout": "schritte",
+   "kicker": "Case three",
+   "titel": "Case three: an AI image in your ads",
+   "items": [
+    {
+     "kopf": "Labeling",
+     "text": "If it looks real and shows things that do not exist, check the labeling."
+    },
+    {
+     "kopf": "Consent",
+     "text": "Do not depict real people without their consent."
+    },
+    {
+     "kopf": "Honesty",
+     "text": "Do not show anything you cannot deliver. Advertising must not mislead."
+    },
+    {
+     "kopf": "Suggestion",
+     "text": "A real photo of your real team, and AI at most for neutral graphics."
+    }
+   ],
+   "merke": "For small and mid-sized businesses, an authentic photo is usually the safer choice.",
+   "bild": false
+  },
+  {
+   "n": 42,
+   "layout": "kacheln",
+   "kicker": "Launch",
+   "titel": "Before every launch: three checks",
+   "items": [
+    {
+     "kopf": "Law",
+     "text": "Legal basis, contract with the provider, and information for affected people."
+    },
+    {
+     "kopf": "Technology",
+     "text": "Accounts, rights and the training setting have been checked."
+    },
+    {
+     "kopf": "People",
+     "text": "Who is responsible, and do those involved know what to do?"
+    }
+   ],
+   "merke": "Every open box gets a name and a date. Only when all are answered does it go live.",
+   "bild": false
+  },
+  {
+   "n": 43,
+   "layout": "schritte",
+   "kicker": "Monitoring",
+   "titel": "After launch: keep watching",
+   "items": [
+    {
+     "kopf": "Monthly",
+     "text": "Look at errors and complaints, including the small ones."
+    },
+    {
+     "kopf": "Quarterly",
+     "text": "Bring your tool list and policy up to date."
+    },
+    {
+     "kopf": "On every change",
+     "text": "For a new model or provider, reassess the risk immediately."
+    }
+   ],
+   "merke": "Put these dates into your calendar as recurring entries, or day-to-day business always wins.",
+   "bild": false
+  },
+  {
+   "n": 44,
+   "layout": "statement",
+   "kicker": "Experts",
+   "titel": "Know when not to carry on alone",
+   "items": [
+    {
+     "kopf": "Bring in experts.",
+     "text": "For high-risk applications, health data, data about children or employees, and if you sell AI solutions or courses. For paid online courses in Germany, the distance-learning protection law may apply."
+    }
+   ],
+   "merke": "Prepare one page with purpose, data, tools and open questions. That saves consulting time and money.",
+   "bild": false
+  },
+  {
+   "n": 45,
+   "layout": "vergleich",
+   "kicker": "Sources",
+   "titel": "Check the sources yourself",
+   "items": [
+    {
+     "kopf": "Primary sources",
+     "text": "Read the text itself, and note the date of every source.",
+     "punkte": [
+      "EUR-Lex: the 2024 original and the 2026 amendment",
+      "Older articles miss later changes"
+     ]
+    },
+    {
+     "kopf": "For Germany",
+     "text": "The websites of the authorities.",
+     "punkte": [
+      "The data protection authority",
+      "The Federal Network Agency"
+     ]
+    }
+   ],
+   "merke": "These slides reflect the state as of December 14, 2026. Set an appointment in six months to check what is new.",
+   "bild": false
+  },
+  {
+   "n": 46,
+   "layout": "statement",
+   "kicker": "Now you",
+   "titel": "Three tools, three open questions",
+   "items": [
+    {
+     "kopf": "Your exercise.",
+     "text": "For each of your three tools, note which data goes in, which risk level the purpose falls into, and whether anything needs labeling. Then write one open question per tool and who will clarify it."
+    }
+   ],
+   "merke": "Knowing what you do not know yet is the valuable part. Take ten minutes.",
+   "bild": false
+  },
+  {
+   "n": 47,
+   "layout": "schritte",
+   "kicker": "Summary",
+   "titel": "Where you stand now",
+   "items": [
+    {
+     "kopf": "Risk levels",
+     "text": "You can distinguish them."
+    },
+    {
+     "kopf": "Obligations",
+     "text": "You know the most important ones."
+    },
+    {
+     "kopf": "Tool list",
+     "text": "You have started one."
+    },
+    {
+     "kopf": "Policy draft",
+     "text": "You have a draft for your policy."
+    }
+   ],
+   "merke": "That is a solid foundation. Module 10 builds your implementation plan on these rules.",
+   "bild": false
+  },
+  {
+   "n": 48,
+   "layout": "schritte",
+   "kicker": "Sequence",
+   "titel": "One sequence to keep",
+   "items": [
+    {
+     "kopf": "1. Prohibited",
+     "text": "First, rule out what is prohibited."
+    },
+    {
+     "kopf": "2. Take stock",
+     "text": "What do we use, and how risky is it?"
+    },
+    {
+     "kopf": "3. Labeling",
+     "text": "Regulate labeling."
+    },
+    {
+     "kopf": "4. Responsibility",
+     "text": "Define who is responsible, with a short policy."
+    },
+    {
+     "kopf": "5. Briefing",
+     "text": "Plan the briefing."
+    }
+   ],
+   "merke": "Book an appointment within seven days for the point furthest from done. A finished point beats five planned ones.",
+   "bild": false
+  },
+  {
+   "n": 49,
+   "layout": "statement",
+   "kicker": "Outlook",
+   "titel": "Burden or opportunity?",
+   "items": [
+    {
+     "kopf": "A bit of both.",
+     "text": "Writing things down costs time, but brings clarity and a more deliberate team. Customers ask what happens to their data. Do not count on the word 'compliant' to sell for you. Show your policy, tool list and approver."
+    }
+   ],
+   "merke": "Show how you do it, not just that you comply.",
+   "bild": false
+  },
+  {
+   "n": 50,
+   "layout": "kacheln",
+   "kicker": "Sources",
+   "titel": "Two links are enough to start",
+   "items": [
+    {
+     "kopf": "Official text",
+     "text": "The regulation itself is the most reliable source."
+    },
+    {
+     "kopf": "Authorities",
+     "text": "The supervisory authority responsible for you."
+    },
+    {
+     "kopf": "Secondary sources",
+     "text": "Provider pages and press help, but do not replace the primary source."
+    }
+   ],
+   "merke": "Save the text of the regulation and your supervisory authority's page. That is enough to start.",
+   "bild": false
+  }
+ ]
+}
