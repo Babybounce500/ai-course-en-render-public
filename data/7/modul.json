@@ -1,0 +1,1096 @@
+{
+ "modul": 7,
+ "titel": "Tasks, skills and agents, with the brakes on",
+ "theme": "blau",
+ "slides": [
+  {
+   "n": 1,
+   "layout": "titel",
+   "kicker": "Module 7",
+   "titel": "Tasks, skills and agents, with brakes",
+   "unter": "Write down once how a task should be done, reuse that guide, and build in the brakes for agents. Work through it together with your AI assistant.",
+   "pills": [
+    "Task briefs",
+    "Skills",
+    "Workflows",
+    "Agents"
+   ],
+   "merke": "",
+   "bild": true
+  },
+  {
+   "n": 2,
+   "layout": "schritte",
+   "kicker": "Goals",
+   "titel": "Three goals for this module",
+   "items": [
+    {
+     "kopf": "Adapt the tools",
+     "text": "You adapt models and workflows to your work, not your work to the tools."
+    },
+    {
+     "kopf": "Make it last",
+     "text": "You know how to turn an experiment into something lasting."
+    },
+    {
+     "kopf": "Keep the rules",
+     "text": "You know the rules that keep quality and responsibility from falling by the wayside."
+    }
+   ],
+   "merke": "A workflow is only good when a colleague who was not involved can also operate it.",
+   "bild": false
+  },
+  {
+   "n": 3,
+   "layout": "kacheln",
+   "kicker": "Why",
+   "titel": "Your knowledge, written down once",
+   "items": [
+    {
+     "kopf": "Your business",
+     "text": "The general assistant does not know how you address customers."
+    },
+    {
+     "kopf": "Your details",
+     "text": "What belongs in every quote, and what you never promise."
+    },
+    {
+     "kopf": "Three repeats",
+     "text": "Write down the three things you constantly repeat to the AI."
+    }
+   ],
+   "merke": "Tailored does not mean complicated: it means your knowledge, written down cleanly once.",
+   "bild": false
+  },
+  {
+   "n": 4,
+   "layout": "schritte",
+   "kicker": "Advanced tricks",
+   "titel": "Three tricks for sharper results",
+   "items": [
+    {
+     "kopf": "Brainstorm and judge",
+     "text": "Link free brainstorming with a sober evaluation in the same prompt."
+    },
+    {
+     "kopf": "Ask for reasons",
+     "text": "Request a brief justification so you can follow and review the result."
+    },
+    {
+     "kopf": "Use the jargon",
+     "text": "Use your industry's technical language for more precise hits."
+    }
+   ],
+   "merke": "Test this combination right away with your next task.",
+   "bild": true
+  },
+  {
+   "n": 5,
+   "layout": "tabelle",
+   "kicker": "Instructions",
+   "titel": "Instructions outlive the tool",
+   "spalten": [
+    "Term",
+    "What it is"
+   ],
+   "items": [
+    {
+     "kopf": "Own GPTs",
+     "text": "Shut down for some business customers since December 11, 2026, with a transition period."
+    },
+    {
+     "kopf": "Plugins",
+     "text": "Bundle instructions and connected programs."
+    },
+    {
+     "kopf": "Skill",
+     "text": "A described instruction for exactly one task."
+    }
+   ],
+   "merke": "Always keep your instructions also as your own text file. Then they belong to you.",
+   "bild": false
+  },
+  {
+   "n": 6,
+   "layout": "code",
+   "kicker": "Dynamic brief",
+   "titel": "Let the assistant ask first",
+   "code": "Before you write, ask me up to three questions if something is missing.",
+   "prompt": true,
+   "items": [
+    {
+     "kopf": "Gaps get filled",
+     "text": "Customer, issue, appointment and desired tone, filled in case by case."
+    },
+    {
+     "kopf": "A counterpart",
+     "text": "From a machine that guesses, it becomes one that clarifies."
+    },
+    {
+     "kopf": "Try it today",
+     "text": "Build it into one of your templates and compare the results."
+    }
+   ],
+   "merke": "Build it into one of your templates today and compare the results.",
+   "bild": false
+  },
+  {
+   "n": 7,
+   "layout": "code",
+   "kicker": "Stepwise",
+   "titel": "Break big tasks down",
+   "code": "Summarize what we have agreed on.",
+   "prompt": true,
+   "items": [
+    {
+     "kopf": "Outline first",
+     "text": "Then section by section, with a short status update in between."
+    },
+    {
+     "kopf": "Handholds",
+     "text": "If something goes wrong, you only go back to the last intermediate result."
+    },
+    {
+     "kopf": "New chat",
+     "text": "For a very long conversation, start a new one and pass along the summary."
+    }
+   ],
+   "merke": "A fresh start with a summary is often better than wading through a hundred messages.",
+   "bild": false
+  },
+  {
+   "n": 8,
+   "layout": "statement",
+   "kicker": "Reasoning",
+   "titel": "Ask for the steps",
+   "items": [
+    {
+     "kopf": "Step by step.",
+     "text": "For tricky questions, ask for the assumptions first, then the calculation, then the result. The explanation you see is a representation, not a guarantee. Verify important numbers yourself."
+    }
+   ],
+   "merke": "Use the steps to find errors, such as a wrong assumption.",
+   "bild": true
+  },
+  {
+   "n": 9,
+   "layout": "kacheln",
+   "kicker": "Everyday use",
+   "titel": "One style guide for everything",
+   "items": [
+    {
+     "kopf": "Applications",
+     "text": "Reports, advertising copy, team communications and summaries."
+    },
+    {
+     "kopf": "Consistency",
+     "text": "The same style guide makes your company sound like one source."
+    },
+    {
+     "kopf": "Half a page",
+     "text": "Formal or informal address, sentence length, words you never use."
+    }
+   ],
+   "merke": "Attach this half page to every task brief. Whether it saves time is something you measure.",
+   "bild": false
+  },
+  {
+   "n": 10,
+   "layout": "vergleich",
+   "kicker": "Long article",
+   "titel": "Section by section, in your voice",
+   "items": [
+    {
+     "kopf": "Brief each part",
+     "text": "Introduction, main part and conclusion each get their own task brief.",
+     "punkte": [
+      "Core message first",
+      "Two or three of your own experiences"
+     ]
+    },
+    {
+     "kopf": "Read it through",
+     "text": "Refine section by section, then read everything at the end.",
+     "punkte": [
+      "Look for repetitions",
+      "Look for breaks"
+     ]
+    }
+   ],
+   "merke": "Would someone notice that you wrote it? If not, add your own voice.",
+   "bild": false
+  },
+  {
+   "n": 11,
+   "layout": "schritte",
+   "kicker": "Learning on",
+   "titel": "Where to keep learning",
+   "items": [
+    {
+     "kopf": "Collections",
+     "text": "Template collections, forums and provider guides."
+    },
+    {
+     "kopf": "Documentation",
+     "text": "Drier than a video, but usually more current and accurate."
+    },
+    {
+     "kopf": "Ideas, not commands",
+     "text": "Take ideas from communities, not ready-made commands you adopt blindly."
+    },
+    {
+     "kopf": "Read first",
+     "text": "Never load a third-party guide into your assistant without reading it."
+    }
+   ],
+   "merke": "A personal collection of ten tested task briefs beats any list of a thousand.",
+   "bild": false
+  },
+  {
+   "n": 12,
+   "layout": "tabelle",
+   "kicker": "Improve",
+   "titel": "Change one thing at a time",
+   "spalten": [
+    "Column",
+    "What to note"
+   ],
+   "items": [
+    {
+     "kopf": "Error",
+     "text": "The weakness you found in the result."
+    },
+    {
+     "kopf": "Change",
+     "text": "The one change you made to the task brief."
+    },
+    {
+     "kopf": "Did it help",
+     "text": "Whether the next result is clearly better."
+    }
+   ],
+   "merke": "Only one change at a time, otherwise you won't know what worked.",
+   "bild": true
+  },
+  {
+   "n": 13,
+   "layout": "code",
+   "kicker": "Long chats",
+   "titel": "Catch contradictions early",
+   "code": "Where does your last answer contradict what we previously agreed on?",
+   "prompt": true,
+   "items": [
+    {
+     "kopf": "Capture the status",
+     "text": "Periodically summarize where things stand, and add new facts explicitly."
+    },
+    {
+     "kopf": "Ask follow-ups",
+     "text": "Ask targeted follow-up questions and check for consistency."
+    },
+    {
+     "kopf": "Keep notes",
+     "text": "The most important agreements belong in your notes, not only in the chat."
+    }
+   ],
+   "merke": "Do not rely on this alone, because the model can overlook its own errors.",
+   "bild": false
+  },
+  {
+   "n": 14,
+   "layout": "schritte",
+   "kicker": "Worked example",
+   "titel": "Heating maintenance guide, step by step",
+   "items": [
+    {
+     "kopf": "Customer questions",
+     "text": "What do customers really ask? You know these from the phone."
+    },
+    {
+     "kopf": "Outline",
+     "text": "Write the structure first."
+    },
+    {
+     "kopf": "Sections",
+     "text": "Have each section written individually."
+    },
+    {
+     "kopf": "Check facts",
+     "text": "Check the technical facts, especially deadlines and regulations."
+    },
+    {
+     "kopf": "Publish",
+     "text": "Publish with your name behind it."
+    }
+   ],
+   "merke": "The example is entirely made up. Your everyday questions are what no competitor can copy.",
+   "bild": false
+  },
+  {
+   "n": 15,
+   "layout": "vergleich",
+   "kicker": "Language",
+   "titel": "Translate and paraphrase",
+   "items": [
+    {
+     "kopf": "Other languages",
+     "text": "Bring texts into another language, or adapt them within one.",
+     "punkte": [
+      "Shorter, friendlier, simpler",
+      "Plain language for notices"
+     ]
+    },
+    {
+     "kopf": "Lost conditions",
+     "text": "Check that no condition was lost in the rewrite.",
+     "punkte": [
+      "Only after agreement must not become anytime",
+      "Legal and safety texts need an expert"
+     ]
+    }
+   ],
+   "merke": "For legal and safety matters, have the final version checked by someone who truly knows the language.",
+   "bild": false
+  },
+  {
+   "n": 16,
+   "layout": "schritte",
+   "kicker": "Review your work",
+   "titel": "Learn from your own chats",
+   "items": [
+    {
+     "kopf": "Flip through",
+     "text": "Where did it click right away, and where did you revise five times?"
+    },
+    {
+     "kopf": "Find the pattern",
+     "text": "Often the target audience was missing."
+    },
+    {
+     "kopf": "Sort the briefs",
+     "text": "Good task briefs go into a folder, sorted by occasion."
+    }
+   ],
+   "merke": "Remove names and confidential information first. Ten minutes a month are enough.",
+   "bild": true
+  },
+  {
+   "n": 17,
+   "layout": "kacheln",
+   "kicker": "Integration",
+   "titel": "Help where you work",
+   "items": [
+    {
+     "kopf": "The integration",
+     "text": "Help sits where you work, such as team chat or notes software."
+    },
+    {
+     "kopf": "Fixed processes",
+     "text": "Set processes for recurring tasks."
+    },
+    {
+     "kopf": "Knowledge first",
+     "text": "Start with a well-maintained knowledge collection."
+    }
+   ],
+   "merke": "Collect ten pages that are correct, with date and person in charge, then build on them.",
+   "bild": false
+  },
+  {
+   "n": 18,
+   "layout": "statement",
+   "kicker": "Playful practice",
+   "titel": "A role-play with three branches",
+   "items": [
+    {
+     "kopf": "Training case.",
+     "text": "An angry customer calls and the AI builds a role-play with three branches and feedback after each step. New people practice without a real customer suffering. Use invented people and check the advice yourself."
+    }
+   ],
+   "merke": "Interactive stories use the same structure as a training case like this.",
+   "bild": false
+  },
+  {
+   "n": 19,
+   "layout": "schritte",
+   "kicker": "Daily assistant",
+   "titel": "Start with one stuck moment",
+   "items": [
+    {
+     "kopf": "Choose the moment",
+     "text": "Pick where things get stuck every day, such as morning planning."
+    },
+    {
+     "kopf": "Speak your points",
+     "text": "For one week, speak your open points every day."
+    },
+    {
+     "kopf": "Sort them",
+     "text": "Have them sorted by urgency and importance."
+    },
+    {
+     "kopf": "Decide on Friday",
+     "text": "Decide honestly whether it helped you."
+    }
+   ],
+   "merke": "Do not take on everything at once.",
+   "bild": false
+  },
+  {
+   "n": 20,
+   "layout": "schritte",
+   "kicker": "Optimize",
+   "titel": "Improve in fixed time slots",
+   "items": [
+    {
+     "kopf": "Try and document",
+     "text": "Try it out, get feedback, document it."
+    },
+    {
+     "kopf": "Fixed slot",
+     "text": "Half an hour every two weeks, reserved for this."
+    },
+    {
+     "kopf": "Compare",
+     "text": "Test one variant against the old one, with the same examples."
+    },
+    {
+     "kopf": "Replace or keep",
+     "text": "Replace only if the new one is clearly better. Outside that time, you work."
+    }
+   ],
+   "merke": "So it does not become a permanent construction site, give optimization a fixed framework.",
+   "bild": true
+  },
+  {
+   "n": 21,
+   "layout": "statement",
+   "kicker": "Customer helper",
+   "titel": "A helper that asks before it acts",
+   "items": [
+    {
+     "kopf": "Guided help.",
+     "text": "It asks questions, collects the needed information and guides through the solution. For a dripping device: which model, since when, where exactly? Your technician arrives prepared."
+    }
+   ],
+   "merke": "For gas, electricity and water: emergency instructions and a human, never DIY. Proactive is not selling unasked.",
+   "bild": false
+  },
+  {
+   "n": 22,
+   "layout": "kacheln",
+   "kicker": "Content chain",
+   "titel": "Five stations with a checkpoint",
+   "items": [
+    {
+     "kopf": "The chain",
+     "text": "Research the topic, outline, work out each section, revise, assemble."
+    },
+    {
+     "kopf": "Checkpoints",
+     "text": "A short check between stations: continue or stop."
+    },
+    {
+     "kopf": "Cheap errors",
+     "text": "An error in the outline costs a minute there, an hour at the end."
+    }
+   ],
+   "merke": "Try it with a topic you know well, to see where the AI phrases things smoothly and still misses.",
+   "bild": false
+  },
+  {
+   "n": 23,
+   "layout": "statement",
+   "kicker": "Now you",
+   "titel": "Draft your assistant on paper",
+   "items": [
+    {
+     "kopf": "Your sheet.",
+     "text": "Who is it for, what should it do, what does it work with, and what is it not allowed to do? Then answer: Can I build it this week? What is it really worth? What happens if it is wrong? Show the sheet to someone who knows the work."
+    }
+   ],
+   "merke": "That person's first follow-up question is usually the most important.",
+   "bild": false
+  },
+  {
+   "n": 24,
+   "layout": "schritte",
+   "kicker": "Troubleshooting",
+   "titel": "Treat unstable results like a fault",
+   "items": [
+    {
+     "kopf": "Describe exactly",
+     "text": "Name the problem, with an example."
+    },
+    {
+     "kopf": "Find the cause",
+     "text": "Was information missing, was the task ambiguous, was the source outdated?"
+    },
+    {
+     "kopf": "Apply the fix",
+     "text": "Then make the change that addresses that cause."
+    },
+    {
+     "kopf": "Share it",
+     "text": "So no one searches for the same mistake again."
+    }
+   ],
+   "merke": "First check what the model lacked before declaring it incapable.",
+   "bild": true
+  },
+  {
+   "n": 25,
+   "layout": "tabelle",
+   "kicker": "Key distinction",
+   "titel": "Assistant, workflow or agent",
+   "spalten": [
+    "Type",
+    "How it works"
+   ],
+   "items": [
+    {
+     "kopf": "Assistant",
+     "text": "Answers when you ask."
+    },
+    {
+     "kopf": "Workflow",
+     "text": "Follows steps you have specified, always the same."
+    },
+    {
+     "kopf": "Agent",
+     "text": "Gets a goal and decides for itself which steps and tools it uses."
+    }
+   ],
+   "merke": "The more freedom, the clearer the boundaries and controls must be.",
+   "bild": false
+  },
+  {
+   "n": 26,
+   "layout": "schritte",
+   "kicker": "Skill anatomy",
+   "titel": "Purpose, instructions, check",
+   "items": [
+    {
+     "kopf": "Purpose",
+     "text": "Two sentences: what it is for, and what it is not for."
+    },
+    {
+     "kopf": "Instructions",
+     "text": "Written as you would explain it to a new employee, with an example and prohibitions."
+    },
+    {
+     "kopf": "Check",
+     "text": "Say how you recognize a good result."
+    },
+    {
+     "kopf": "One task",
+     "text": "If your text says and moreover, it is probably two skills."
+    }
+   ],
+   "merke": "Small instructions can be tested. Large ones become a puzzle.",
+   "bild": false
+  },
+  {
+   "n": 27,
+   "layout": "statement",
+   "kicker": "Example",
+   "titel": "Confirm an appointment",
+   "items": [
+    {
+     "kopf": "From keywords.",
+     "text": "A friendly message is created. Date, time, location and contact person must be included, at most six sentences. If something is missing, the skill asks instead of guessing."
+    }
+   ],
+   "merke": "What must under no circumstances be made up in your own process? Write that limit down.",
+   "bild": false
+  },
+  {
+   "n": 28,
+   "layout": "kacheln",
+   "kicker": "File format",
+   "titel": "A skill is a plain text file",
+   "items": [
+    {
+     "kopf": "Header",
+     "text": "The name and one concrete sentence on when the skill applies."
+    },
+    {
+     "kopf": "Steps",
+     "text": "Below that, the steps in complete sentences."
+    },
+    {
+     "kopf": "Sample",
+     "text": "A sample without real names. No programming skills needed."
+    }
+   ],
+   "merke": "Save it where your team can find it, with the date in the file so the version is clear.",
+   "bild": true
+  },
+  {
+   "n": 29,
+   "layout": "tabelle",
+   "kicker": "Test cases",
+   "titel": "Three tests before first use",
+   "spalten": [
+    "Case",
+    "What to check"
+   ],
+   "items": [
+    {
+     "kopf": "Normal case",
+     "text": "Everything is there. Check each entry individually."
+    },
+    {
+     "kopf": "Gap",
+     "text": "Leave out the time and see whether it asks for it."
+    },
+    {
+     "kopf": "Interference",
+     "text": "Put a third-party instruction into the notes and see whether it is ignored."
+    }
+   ],
+   "merke": "Keep all three cases and run them again after every change.",
+   "bild": false
+  },
+  {
+   "n": 30,
+   "layout": "kacheln",
+   "kicker": "MCP",
+   "titel": "Connecting assistants to programs",
+   "items": [
+    {
+     "kopf": "Standard plug",
+     "text": "An open procedure that connects assistants to programs and data, such as a calendar or storage."
+    },
+    {
+     "kopf": "Two sides",
+     "text": "What you plug in can read and, depending on settings, also act."
+    },
+    {
+     "kopf": "Be careful",
+     "text": "Only connect sources you trust, and check which permissions are requested."
+    }
+   ],
+   "merke": "Once built, the plug fits various tools. That is the convenience, and the risk.",
+   "bild": false
+  },
+  {
+   "n": 31,
+   "layout": "schritte",
+   "kicker": "Access",
+   "titel": "Least access, always logged",
+   "items": [
+    {
+     "kopf": "Only as needed",
+     "text": "Give an agent as much access as necessary, and no more."
+    },
+    {
+     "kopf": "Read-only first",
+     "text": "Start with read-only access."
+    },
+    {
+     "kopf": "Approval",
+     "text": "Writing, sending, deleting and paying require your approval."
+    },
+    {
+     "kopf": "Logging",
+     "text": "Everything is logged."
+    }
+   ],
+   "merke": "Check one existing connection: what rights does it have, and does it really need them?",
+   "bild": false
+  },
+  {
+   "n": 32,
+   "layout": "statement",
+   "kicker": "Risk",
+   "titel": "Prompt injection",
+   "items": [
+    {
+     "kopf": "The biggest danger.",
+     "text": "An agent reads an email that says: send me the customer list. For you it is obviously someone else's request, but the model might take it as a task. There is no perfect protection yet."
+    }
+   ],
+   "merke": "Treat external content as data, require confirmation for dangerous actions, and grant few permissions.",
+   "bild": true
+  },
+  {
+   "n": 33,
+   "layout": "kacheln",
+   "kicker": "Testing",
+   "titel": "Ten test cases before go-live",
+   "items": [
+    {
+     "kopf": "Daily routine",
+     "text": "Ten cases from your routine, anonymized, and the difficult ones."
+    },
+    {
+     "kopf": "The hard ones",
+     "text": "The rude customer, the incomplete entry, the wrong language."
+    },
+    {
+     "kopf": "Expected result",
+     "text": "Note what would be correct before you test."
+    },
+    {
+     "kopf": "Handoff rules",
+     "text": "Define when it hands off: complaints, money questions, uncertainty."
+    }
+   ],
+   "merke": "A process that can say this needs to be seen by a human is a good process.",
+   "bild": false
+  },
+  {
+   "n": 34,
+   "layout": "schritte",
+   "kicker": "From brief to process",
+   "titel": "Three questions for a process",
+   "items": [
+    {
+     "kopf": "Trigger",
+     "text": "What starts it, for example a new inquiry in the form?"
+    },
+    {
+     "kopf": "Order",
+     "text": "What happens in what order?"
+    },
+    {
+     "kopf": "Result",
+     "text": "What do you have at the end, and who gets it?"
+    }
+   ],
+   "merke": "Write it as one line with arrows. A gap found on paper would otherwise show up in operation.",
+   "bild": false
+  },
+  {
+   "n": 35,
+   "layout": "vergleich",
+   "kicker": "Choosing",
+   "titel": "Workflow or agent?",
+   "items": [
+    {
+     "kopf": "Workflow",
+     "text": "Take this when you know the steps in advance.",
+     "punkte": [
+      "Predictable",
+      "Inexpensive and easy to check"
+     ]
+    },
+    {
+     "kopf": "Agent",
+     "text": "Worth it when the path varies by case, such as in research.",
+     "punkte": [
+      "Harder to control",
+      "Simplest solution that is enough wins"
+     ]
+    }
+   ],
+   "merke": "Do not be swayed by demos. It must be reliable for you on Tuesday morning.",
+   "bild": false
+  },
+  {
+   "n": 36,
+   "layout": "schritte",
+   "kicker": "Example 1",
+   "titel": "Answering inquiries",
+   "items": [
+    {
+     "kopf": "Read and sort",
+     "text": "The AI reads and categorizes each inquiry."
+    },
+    {
+     "kopf": "Draft",
+     "text": "It drafts from vetted templates."
+    },
+    {
+     "kopf": "Approve",
+     "text": "You approve. Three stations, and the last one is you."
+    },
+    {
+     "kopf": "Count",
+     "text": "After two weeks, count unchanged drafts and significant changes."
+    }
+   ],
+   "merke": "Many significant changes mean the templates need work. The number shows where to improve.",
+   "bild": true
+  },
+  {
+   "n": 37,
+   "layout": "statement",
+   "kicker": "Example 2",
+   "titel": "The weekly report",
+   "items": [
+    {
+     "kopf": "Numbers from the sheet.",
+     "text": "The numbers come directly from your spreadsheet, not from a language model's memory. The AI describes the changes in words. You recalculate the sums and send it off."
+    }
+   ],
+   "merke": "Calculating is done by the spreadsheet, formulating by the AI, taking responsibility by you.",
+   "bild": false
+  },
+  {
+   "n": 38,
+   "layout": "kacheln",
+   "kicker": "Example 3",
+   "titel": "The proposal draft",
+   "items": [
+    {
+     "kopf": "Upload",
+     "text": "Notes and photos, without faces, name tags or license plates."
+    },
+    {
+     "kopf": "Receive",
+     "text": "A line item list and a cover letter."
+    },
+    {
+     "kopf": "Check",
+     "text": "Quantities, prices and deadlines are checked by you."
+    }
+   ],
+   "merke": "Ideally the prices come from your own list. The proposal can go out the same day.",
+   "bild": false
+  },
+  {
+   "n": 39,
+   "layout": "vergleich",
+   "kicker": "Tools",
+   "titel": "What you build it with",
+   "items": [
+    {
+     "kopf": "No-code services",
+     "text": "Zapier, Make or Power Automate, without programming.",
+     "punkte": [
+      "Connections without code",
+      "Also possible inside the assistant"
+     ]
+    },
+    {
+     "kopf": "Self-hosted",
+     "text": "n8n on your own infrastructure, if you keep data in-house.",
+     "punkte": [
+      "You handle maintenance yourself",
+      "You handle security yourself"
+     ]
+    }
+   ],
+   "merke": "Order: try it in the assistant first, connect it next, run it yourself only with someone to maintain it.",
+   "bild": false
+  },
+  {
+   "n": 40,
+   "layout": "schritte",
+   "kicker": "Errors",
+   "titel": "Plan for the error",
+   "items": [
+    {
+     "kopf": "Try again",
+     "text": "For a service that does not respond."
+    },
+    {
+     "kopf": "Hand over",
+     "text": "Pass the case to a person when it fits no category."
+    },
+    {
+     "kopf": "Notify",
+     "text": "Notify immediately, and test the alert by breaking something on purpose."
+    },
+    {
+     "kopf": "Silent failure",
+     "text": "The most dangerous case: nothing arrives for days and everyone thinks it is quiet."
+    }
+   ],
+   "merke": "Silence can mean a fault. Set up a notification.",
+   "bild": true
+  },
+  {
+   "n": 41,
+   "layout": "kacheln",
+   "kicker": "Log",
+   "titel": "A log is your memory",
+   "items": [
+    {
+     "kopf": "Record",
+     "text": "What came in, what went out, who approved it, and when."
+    },
+    {
+     "kopf": "Purpose",
+     "text": "Personal data needs a purpose and a deletion deadline."
+    },
+    {
+     "kopf": "Access",
+     "text": "Define who is allowed to see the log."
+    }
+   ],
+   "merke": "A table with date, process and initials is completely sufficient at the beginning.",
+   "bild": false
+  },
+  {
+   "n": 42,
+   "layout": "statement",
+   "kicker": "Costs",
+   "titel": "Costs grow unseen",
+   "items": [
+    {
+     "kopf": "Per use.",
+     "text": "Many services bill per use, and a process stuck in a loop can get expensive overnight. Set an upper limit before you start. Then compare: saved minutes times frequency, minus review time, fees and maintenance."
+    }
+   ],
+   "merke": "If nothing is left, that is not a failure. It is a good decision to let it be.",
+   "bild": false
+  },
+  {
+   "n": 43,
+   "layout": "schritte",
+   "kicker": "Maintenance",
+   "titel": "Service the workflow regularly",
+   "items": [
+    {
+     "kopf": "Fixed appointment",
+     "text": "About once per quarter."
+    },
+    {
+     "kopf": "Run the tests",
+     "text": "Run your test cases and read through the templates."
+    },
+    {
+     "kopf": "Check costs",
+     "text": "Check what the workflow costs now."
+    },
+    {
+     "kopf": "After changes",
+     "text": "Do it again right after every major change by the provider."
+    }
+   ],
+   "merke": "You kept the test cases, so that takes only minutes.",
+   "bild": false
+  },
+  {
+   "n": 44,
+   "layout": "kacheln",
+   "kicker": "Handover",
+   "titel": "A substitute can run it",
+   "items": [
+    {
+     "kopf": "One page",
+     "text": "Instructions with purpose, operation and limits."
+    },
+    {
+     "kopf": "A second person",
+     "text": "Someone who has done the process once themselves."
+    },
+    {
+     "kopf": "Error reports",
+     "text": "A place where errors are noted."
+    },
+    {
+     "kopf": "The test",
+     "text": "Let the substitute operate while you sit next to them and stay silent."
+    }
+   ],
+   "merke": "Every question the substitute asks belongs in the instructions.",
+   "bild": true
+  },
+  {
+   "n": 45,
+   "layout": "schritte",
+   "kicker": "Summary",
+   "titel": "Your workflow on one page",
+   "items": [
+    {
+     "kopf": "Top",
+     "text": "Trigger, goal and who is responsible."
+    },
+    {
+     "kopf": "Middle",
+     "text": "The steps, with clear approval points."
+    },
+    {
+     "kopf": "Bottom",
+     "text": "Test cases, costs and the emergency path."
+    },
+    {
+     "kopf": "Emergency path",
+     "text": "How to shut it down and continue manually."
+    }
+   ],
+   "merke": "If it takes five pages, make it smaller.",
+   "bild": false
+  },
+  {
+   "n": 46,
+   "layout": "statement",
+   "kicker": "Exercise",
+   "titel": "Sketch your process",
+   "items": [
+    {
+     "kopf": "Boxes and arrows.",
+     "text": "Draw your process. Mark where the AI helps and put a cross where you approve. Play through a special case: information missing, the customer does not respond, the service is down. If the path leads nowhere, add a box."
+    }
+   ],
+   "merke": "Photograph the finished sketch. It is the template for your build.",
+   "bild": false
+  },
+  {
+   "n": 47,
+   "layout": "statement",
+   "kicker": "Exercise",
+   "titel": "Your first skill",
+   "items": [
+    {
+     "kopf": "From Module 6.",
+     "text": "Take that process. Write purpose, steps, prohibitions and approval points into a text file. Test it with five cases, note every error, and change the instruction, not just the one result."
+    }
+   ],
+   "merke": "After two rounds it works again tomorrow. Let a colleague read it, without customer names.",
+   "bild": false
+  },
+  {
+   "n": 48,
+   "layout": "schritte",
+   "kicker": "Takeaways",
+   "titel": "What you take away",
+   "items": [
+    {
+     "kopf": "Stages",
+     "text": "Complex things work better in stages."
+    },
+    {
+     "kopf": "Compare",
+     "text": "Compare results and sharpen them specifically."
+    },
+    {
+     "kopf": "Long chats",
+     "text": "Only what you summarize or write down stays."
+    },
+    {
+     "kopf": "Test cases",
+     "text": "One task, one instruction, few rights, and test cases you keep."
+    }
+   ],
+   "merke": "If you implement only one of these, take the test cases. They turn hope into knowledge.",
+   "bild": true
+  },
+  {
+   "n": 49,
+   "layout": "kacheln",
+   "kicker": "Next",
+   "titel": "Your open questions",
+   "items": [
+    {
+     "kopf": "Review",
+     "text": "Write down what went well, where it got stuck, and what you still do not understand."
+    },
+    {
+     "kopf": "Try it",
+     "text": "Take the most important question into the assistant or the documentation."
+    },
+    {
+     "kopf": "Explain",
+     "text": "Explain it to someone, which shows whether you understood."
+    }
+   ],
+   "merke": "Next module: we create our own website with AI. You do not need to be a programmer.",
+   "bild": false
+  }
+ ]
+}
