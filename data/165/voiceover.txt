@@ -1,0 +1,47 @@
+[Folie 1]
+This is part A of the module on what is behind an AI answer. You type a sentence, and a few seconds later text appears. In the background there are chips, power stations and cooling systems. We go through this physical chain step by step: the request, the chips, the data centre and the energy. You do not need a technical background. Part B covers costs, business models and open source.
+
+[Folie 2]
+Let us start with the big picture. An AI answer is a physical process. Specialised processors do the arithmetic. Electricity runs these processors, and cooling carries the heat away. Every token you receive costs hardware time, power and staff. When you see a short answer on your screen, you see only the tip of a large system. The rest of this module explains the parts of that system, one after the other.
+
+[Folie 3]
+Here is the path of one request. First, your text is cut into small pieces, called tokens, and turned into numbers. Second, graphics processors calculate the next token, and then the next one, again and again. Third, servers, network and cooling in the data centre keep this running. Fourth, the answer streams back to you piece by piece. The hardware does the work; the software only organises it.
+
+[Folie 4]
+Tokens are the unit in which both the computing work and the bill are measured. A token is often a whole word, sometimes only a part of a word, or a punctuation mark. Your question counts, and the answer counts too. More tokens mean more computing, more power and a higher price. The context window limits how much text the model can handle in one go. When a provider talks about tokens, it talks about work and money at the same time.
+
+[Folie 5]
+Let us look at input and output. Input is what you send: your text, files and earlier messages. Output is the answer the model writes, one token after another. In many price lists, output tokens cost more than input tokens. Some providers offer lower prices for repeated text that they can reuse. Reasoning tokens are internal steps that some models take before they answer. You may pay for them even when you do not see them. Read the price list of the model you actually use.
+
+[Folie 6]
+The graphics processor, called a GPU, was built for graphics, but it suits AI very well. It runs thousands of simple calculations at the same time. AI models also need a huge amount of data movement, and the speed of the memory often matters as much as the arithmetic. Modern AI chips therefore have high-bandwidth memory, called HBM, placed right next to the processor. Google's own chips, the TPUs, follow the same idea. Memory speed is one of the most important things to look at.
+
+[Folie 7]
+A data sheet of an AI chip contains many numbers. Three of them give a first look: memory size, memory speed and power. The NVIDIA H100 has eighty gigabytes of memory and a memory speed of about three point three five terabytes per second. The newer H200 has one hundred forty one gigabytes and about four point eight terabytes per second. Both SXM versions can draw up to seven hundred watts. These are manufacturer figures for ideal conditions. Read them as a guide, not as a promise for your application.
+
+[Folie 8]
+Who makes these chips? The answer is a chain of companies. Designers such as NVIDIA, AMD and Google develop the chips. Specialised factories, called foundries, produce them. NVIDIA's Hopper chips, for example, are made with a process from the company TSMC. Because only a few suppliers deliver some key parts, supply is often tight. Competitors such as AMD and Google's TPUs offer alternatives, so there are alternatives.
+
+[Folie 9]
+A single chip is rarely enough. A typical AI server, such as NVIDIA's DGX H100, holds eight GPUs. Inside the server, a fast link called NVLink connects them. NVIDIA reports about nine hundred gigabytes per second per GPU for this link, both directions together, and says it is more than seven times the bandwidth of the standard PCIe Gen five connection. Many servers can then form a cluster that works like one big computer. The links between chips decide how fast the whole cluster is.
+
+[Folie 10]
+Think of the scale in steps. A chip has its own memory. Several chips sit together in a server, with network cards and a power supply. Many servers go into one rack, a tall cabinet. Racks stand in halls, and halls make a campus. The bigger the unit, the more power, cooling and network it needs. The International Energy Agency expects that by twenty twenty seven, one dense AI rack could reach a peak demand similar to about sixty five households.
+
+[Folie 11]
+What happens to the electricity inside a data centre? In modern data centres the servers take the largest part, roughly six tenths. The International Energy Agency reports that cooling takes about seven percent in efficient large sites, but over thirty percent in less efficient company data centres. Storage takes about five percent, and networking up to five percent. The numbers vary a lot from site to site. The lesson is simple: the less waste in the building, the more power reaches the chips.
+
+[Folie 12]
+A useful measure is PUE, short for power usage effectiveness. It compares the total power of a data centre with the power that reaches the computing equipment. A value of one would mean no overhead at all. Google reports a fleet average of one point zero nine for twenty twenty five. So for every hundred watts that reach the computers, about one hundred nine watts are drawn in total. The Uptime Institute's twenty twenty five survey reports an average of about one point five four.
+
+[Folie 13]
+How much electricity does one answer use? Google estimates the median text prompt to its Gemini assistant, measured in May twenty twenty five, at about zero point two four watt-hours, including data centre overhead. Epoch AI, an outside estimate from February twenty twenty five, puts a typical GPT-4o query in ChatGPT at around zero point three. OpenAI reported in December twenty twenty six, for July data, a median of about zero point three three watt-hours, but an average of about two point nine. Long agent tasks can use around fifty watt-hours in one IEA estimate, for the graphics chips alone. These are estimates from different years and methods, so note the date.
+
+[Folie 14]
+Now a calculation you can repeat yourself. Suppose ten thousand text requests per month, and assume each uses about zero point three watt-hours, the Epoch estimate. Ten thousand times zero point three is three thousand watt-hours, which is three kilowatt-hours per month. That is a small amount for one household. A million requests a day would be about three hundred kilowatt-hours every day. Remember that the value is an estimate for one model, and another model can differ. In the lab sheet you do this calculation with your own numbers.
+
+[Folie 15]
+Here is the big picture. The International Energy Agency estimates that data centres used about four hundred fifteen terawatt-hours of electricity in twenty twenty four. That is about one and a half percent of world electricity. A newer IEA figure for twenty twenty five is about four hundred eighty five terawatt-hours. The IEA projects about nine hundred fifty terawatt-hours by twenty thirty, roughly double, and around three percent of global demand. These are projections, not measurements, and they depend on the scenario.
+
+[Folie 16]
+Where does the power come from? The IEA reports that tech companies signed around forty percent of all corporate renewable power purchase agreements in twenty twenty five. Some operators have conditional agreements with small modular nuclear reactor projects, a pipeline of about forty five gigawatts. The IEA also expects on-site gas plants to power some data centres, around fifteen to twenty seven gigawatts by twenty thirty, mostly in the United States. A major limit is the grid. The IEA estimates that around one in five planned data centre projects could be delayed by grid constraints, unless the risks are addressed. That estimate is from twenty twenty five.

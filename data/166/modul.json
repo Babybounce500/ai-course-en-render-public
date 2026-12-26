@@ -1,0 +1,333 @@
+{
+ "modul": 166,
+ "titel": "What is behind an AI answer? Part B: Cost, business models, open source",
+ "theme": "blau",
+ "slides": [
+  {
+   "n": 1,
+   "layout": "titel",
+   "kicker": "Module 166 - Infrastructure, part B",
+   "titel": "What is behind an AI answer? Part B: Cost, business models, open source",
+   "unter": "Token prices, who earns money, and what open source really means.",
+   "pills": [
+    "Costs",
+    "Business models",
+    "Open source"
+   ],
+   "merke": "",
+   "bild": true
+  },
+  {
+   "n": 2,
+   "layout": "schritte",
+   "kicker": "Cost",
+   "titel": "Build the cost of a million tokens from below",
+   "items": [
+    {
+     "kopf": "Cost of a chip hour",
+     "text": "Rent or depreciation of the hardware, plus power and staff."
+    },
+    {
+     "kopf": "Tokens per hour",
+     "text": "How many tokens one chip produces per hour; depends on model and speed."
+    },
+    {
+     "kopf": "Utilisation",
+     "text": "An idle chip earns nothing; a full chip spreads its cost."
+    },
+    {
+     "kopf": "Result",
+     "text": "Chip-hour cost divided by tokens per hour, times one million."
+    }
+   ],
+   "merke": "Cost per million tokens falls when chips run full and produce many tokens.",
+   "bild": false
+  },
+  {
+   "n": 3,
+   "layout": "tabelle",
+   "kicker": "Vendor claims",
+   "titel": "What vendors claim about inference cost",
+   "spalten": [
+    "Claim",
+    "Value and conditions"
+   ],
+   "items": [
+    {
+     "kopf": "NVIDIA H100",
+     "text": "About 0.09 US dollars per million tokens, at 66 tokens per second per user, for one open model and one software setup."
+    },
+    {
+     "kopf": "NVIDIA B200",
+     "text": "About 0.02 US dollars per million tokens, at 55 tokens per second per user, with different software."
+    },
+    {
+     "kopf": "GPU rental, example",
+     "text": "Hugging Face lists GPU endpoints from 0.50 US dollars per hour (small T4 chip) up to 10 US dollars per hour (H100)."
+    }
+   ],
+   "merke": "Vendor numbers depend on the test setup. Always ask which model and conditions.",
+   "bild": false
+  },
+  {
+   "n": 4,
+   "layout": "vergleich",
+   "kicker": "Your price",
+   "titel": "Per token or per month?",
+   "items": [
+    {
+     "kopf": "Pay per token (API)",
+     "text": "You pay per million input and output tokens.",
+     "punkte": [
+      "Example: 0.10 and 0.50 US dollars per million tokens",
+      "Good for exact, variable use"
+     ]
+    },
+    {
+     "kopf": "Flat subscription",
+     "text": "A fixed monthly fee with usage limits.",
+     "punkte": [
+      "Example: 17 dollars per month with yearly billing, 20 monthly",
+      "Good for regular personal work"
+     ]
+    }
+   ],
+   "merke": "Check the billing period before you compare prices.",
+   "bild": false
+  },
+  {
+   "n": 5,
+   "layout": "kacheln",
+   "kicker": "Business model",
+   "titel": "How providers earn money",
+   "items": [
+    {
+     "kopf": "Subscriptions",
+     "text": "Monthly plans for individuals, teams and companies."
+    },
+    {
+     "kopf": "API tokens",
+     "text": "Developers pay per token; large customers can negotiate volume prices."
+    },
+    {
+     "kopf": "Hosting",
+     "text": "Providers run open models for others, for example Mistral with dedicated GPU capacity."
+    },
+    {
+     "kopf": "Cloud partners",
+     "text": "Models are sold through big cloud platforms, for example Meta's models on Microsoft Azure."
+    }
+   ],
+   "merke": "Every source of income needs hardware time, and the hardware must be paid for first.",
+   "bild": false
+  },
+  {
+   "n": 6,
+   "layout": "statement",
+   "kicker": "Profit",
+   "titel": "Is every provider making money?",
+   "items": [
+    {
+     "kopf": "What we know",
+     "text": "The IEA reports more than 400 billion US dollars of capital spending by five big tech firms in 2025, and expects about 75 percent more in 2026."
+    },
+    {
+     "kopf": "What we do not know",
+     "text": "Our sources do not show which provider makes a profit with which product."
+    },
+    {
+     "kopf": "Why prices mislead",
+     "text": "A low price does not show the full cost behind it."
+    }
+   ],
+   "merke": "Ask for the business model, not only the price. Where a number is missing, say so.",
+   "bild": false
+  },
+  {
+   "n": 7,
+   "layout": "statement",
+   "kicker": "Open source",
+   "titel": "Open weights are not automatically open source",
+   "items": [
+    {
+     "kopf": "Open source AI (OSI)",
+     "text": "Users may use, study, change and share the system for any purpose, without asking permission."
+    },
+    {
+     "kopf": "Open weights",
+     "text": "The learned parameters are published and can be downloaded. Code or training data may stay private."
+    },
+    {
+     "kopf": "Licence check",
+     "text": "Read the license. Meta's Llama community license allows commercial use under conditions, for example a special license above 700 million monthly users."
+    }
+   ],
+   "merke": "Read the license and check what is really published: weights, code or data.",
+   "bild": false
+  },
+  {
+   "n": 8,
+   "layout": "kacheln",
+   "kicker": "Who publishes",
+   "titel": "Who publishes open models, and why",
+   "items": [
+    {
+     "kopf": "Meta",
+     "text": "Lets you download the weights and run them on your own hardware, and also sells API access."
+    },
+    {
+     "kopf": "Mistral",
+     "text": "Offers open-weight models, hosting in your own or its cloud, and customisation for companies."
+    },
+    {
+     "kopf": "Hugging Face",
+     "text": "A platform for models and datasets, with paid compute and enterprise services."
+    },
+    {
+     "kopf": "Business logic",
+     "text": "Open models attract users, who then buy hosting, support, cloud or hardware."
+    }
+   ],
+   "merke": "Open models are often part of a business with hosting and services.",
+   "bild": false
+  },
+  {
+   "n": 9,
+   "layout": "tabelle",
+   "kicker": "Local hardware",
+   "titel": "What running a model on your own computer needs",
+   "spalten": [
+    "Factor",
+    "Why it matters"
+   ],
+   "items": [
+    {
+     "kopf": "Memory",
+     "text": "The model must fit into graphics card or main memory. Bigger models need more."
+    },
+    {
+     "kopf": "Quantisation",
+     "text": "Storing numbers with fewer bits makes the model smaller, with some loss of quality."
+    },
+    {
+     "kopf": "Graphics card",
+     "text": "A dedicated GPU with enough memory is much faster than a processor alone."
+    },
+    {
+     "kopf": "Context length",
+     "text": "Long conversations need more memory during the session."
+    }
+   ],
+   "merke": "Start small: test a small model before you buy hardware.",
+   "bild": false
+  },
+  {
+   "n": 10,
+   "layout": "schritte",
+   "kicker": "Rechner-Werkstatt",
+   "titel": "Run your own model in four steps",
+   "items": [
+    {
+     "kopf": "Check your hardware",
+     "text": "Note your memory and your graphics card."
+    },
+    {
+     "kopf": "Pick a model and license",
+     "text": "Choose a small open model and read its license before use."
+    },
+    {
+     "kopf": "Install a runner",
+     "text": "A tool such as Ollama loads the model. See course module 107."
+    },
+    {
+     "kopf": "Test and compare",
+     "text": "Ask the same three questions to your local model and a cloud model. Compare quality and speed."
+    }
+   ],
+   "merke": "Running locally keeps your data on your device, but it costs time and hardware.",
+   "bild": false
+  },
+  {
+   "n": 11,
+   "layout": "vergleich",
+   "kicker": "Chances and risks",
+   "titel": "Chances and risks, side by side",
+   "items": [
+    {
+     "kopf": "Chances",
+     "text": "Productivity, healthcare and learning.",
+     "punkte": [
+      "IEA projection: well-documented AI uses could save over 13 exajoules of energy by 2035",
+      "UNESCO: better diagnoses, tailored learning"
+     ]
+    },
+    {
+     "kopf": "Risks",
+     "text": "Power demand, bottlenecks, bias and misuse.",
+     "punkte": [
+      "IEA: around one in five planned data centres could be delayed",
+      "UNESCO: bias, climate impact, threats to human rights"
+     ]
+    }
+   ],
+   "merke": "Both sides are real: the question is how power, money and rules are used.",
+   "bild": false
+  },
+  {
+   "n": 12,
+   "layout": "kacheln",
+   "kicker": "Three views",
+   "titel": "Economy, ecology and society",
+   "items": [
+    {
+     "kopf": "Economy",
+     "text": "Large investment meets a few suppliers. Who gets the value is an open question."
+    },
+    {
+     "kopf": "Ecology",
+     "text": "Electricity, cooling water and chip production have real footprints. Efficiency per answer improves, but total demand grows."
+    },
+    {
+     "kopf": "Society",
+     "text": "Rules such as the EU AI Act set duties by risk level. Access to skills is unevenly spread."
+    },
+    {
+     "kopf": "Your stance",
+     "text": "Ask who benefits, who pays, and which numbers were checked."
+    }
+   ],
+   "merke": "No panic and no hype: decide with checked numbers.",
+   "bild": false
+  },
+  {
+   "n": 13,
+   "layout": "tabelle",
+   "kicker": "Pitfall",
+   "titel": "Pitfall: checking numbers from the internet",
+   "spalten": [
+    "Check",
+    "Question to ask"
+   ],
+   "items": [
+    {
+     "kopf": "Date",
+     "text": "Is the number from 2025 or 2026, or an old claim from years ago?"
+    },
+    {
+     "kopf": "Unit",
+     "text": "Watt-hours or kilowatt-hours? Per request or per million tokens?"
+    },
+    {
+     "kopf": "Billing",
+     "text": "Monthly or yearly price? Subscription or API? Prices change."
+    },
+    {
+     "kopf": "Source",
+     "text": "Is it a measurement, an estimate, or a marketing claim?"
+    }
+   ],
+   "merke": "A number without unit, date and source is not a fact yet.",
+   "bild": false
+  }
+ ]
+}

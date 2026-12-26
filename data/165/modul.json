@@ -1,0 +1,411 @@
+{
+ "modul": 165,
+ "titel": "What is behind an AI answer? Part A: Hardware and energy",
+ "theme": "blau",
+ "slides": [
+  {
+   "n": 1,
+   "layout": "titel",
+   "kicker": "Module 165 - Infrastructure, part A",
+   "titel": "What is behind an AI answer? Part A: Hardware and energy",
+   "unter": "Chips, servers, data centres and energy, explained without jargon.",
+   "pills": [
+    "Hardware",
+    "Energy",
+    "Data centres"
+   ],
+   "merke": "",
+   "bild": true
+  },
+  {
+   "n": 2,
+   "layout": "statement",
+   "kicker": "Overview",
+   "titel": "An AI answer is a physical process",
+   "items": [
+    {
+     "kopf": "Chips",
+     "text": "Specialised processors do the arithmetic."
+    },
+    {
+     "kopf": "Power",
+     "text": "Electricity runs the chips, and cooling carries the heat away."
+    },
+    {
+     "kopf": "Money",
+     "text": "Every token costs hardware time, power and staff."
+    }
+   ],
+   "merke": "Behind every short answer stand chips, power and money.",
+   "bild": false
+  },
+  {
+   "n": 3,
+   "layout": "schritte",
+   "kicker": "The path",
+   "titel": "A request in four steps",
+   "items": [
+    {
+     "kopf": "Text becomes tokens",
+     "text": "Your words are cut into small pieces and turned into numbers."
+    },
+    {
+     "kopf": "Chips compute",
+     "text": "Graphics processors calculate the next token, again and again."
+    },
+    {
+     "kopf": "Data centre delivers",
+     "text": "Servers, network and cooling keep the system running."
+    },
+    {
+     "kopf": "Answer streams back",
+     "text": "The answer appears piece by piece on your screen."
+    }
+   ],
+   "merke": "The hardware does the work; the software organises it.",
+   "bild": false
+  },
+  {
+   "n": 4,
+   "layout": "kacheln",
+   "kicker": "Tokens",
+   "titel": "Tokens are the unit of work and of cost",
+   "items": [
+    {
+     "kopf": "A piece of text",
+     "text": "A token is often a word, a part of a word, or a punctuation mark."
+    },
+    {
+     "kopf": "Input and output",
+     "text": "Your question and the answer are both counted in tokens."
+    },
+    {
+     "kopf": "Why it matters",
+     "text": "More tokens mean more computing, more power and a higher bill."
+    },
+    {
+     "kopf": "Context window",
+     "text": "It limits how much text the model can handle in one go."
+    }
+   ],
+   "merke": "Tokens measure computing work and money at the same time.",
+   "bild": false
+  },
+  {
+   "n": 5,
+   "layout": "tabelle",
+   "kicker": "Input and output",
+   "titel": "Output often costs more than input",
+   "spalten": [
+    "Token type",
+    "What it means"
+   ],
+   "items": [
+    {
+     "kopf": "Input",
+     "text": "Your text, files and earlier messages sent with the request."
+    },
+    {
+     "kopf": "Output",
+     "text": "The answer the model writes, one token after another."
+    },
+    {
+     "kopf": "Cached input",
+     "text": "Repeated text the provider can reuse; often priced lower."
+    },
+    {
+     "kopf": "Reasoning",
+     "text": "Internal steps some models take before answering; billed, often not shown."
+    }
+   ],
+   "merke": "Always read the price list of the model you actually use.",
+   "bild": false
+  },
+  {
+   "n": 6,
+   "layout": "kacheln",
+   "kicker": "Hardware",
+   "titel": "The GPU: a chip built for parallel maths",
+   "items": [
+    {
+     "kopf": "Many small calculators",
+     "text": "A graphics processor runs thousands of simple calculations at the same time."
+    },
+    {
+     "kopf": "Memory next to the chip",
+     "text": "High-bandwidth memory, called HBM, sits right beside the processor."
+    },
+    {
+     "kopf": "Speed of memory",
+     "text": "Moving data can be the bottleneck, not the arithmetic."
+    },
+    {
+     "kopf": "Other chips",
+     "text": "Google's TPUs and AMD's accelerators follow the same idea."
+    }
+   ],
+   "merke": "For AI, memory speed matters as much as calculating power.",
+   "bild": false
+  },
+  {
+   "n": 7,
+   "layout": "tabelle",
+   "kicker": "Data sheet",
+   "titel": "Three numbers on an AI chip data sheet",
+   "spalten": [
+    "Number",
+    "Example from NVIDIA data sheets"
+   ],
+   "items": [
+    {
+     "kopf": "Memory size",
+     "text": "80 gigabytes on the H100; 141 gigabytes on the H200."
+    },
+    {
+     "kopf": "Memory speed",
+     "text": "About 3.35 terabytes per second on the H100; 4.8 terabytes per second on the H200."
+    },
+    {
+     "kopf": "Power",
+     "text": "Up to 700 watts per chip on the SXM versions of both, configurable."
+    },
+    {
+     "kopf": "Link between chips",
+     "text": "900 gigabytes per second NVLink per GPU (both directions together) on the H100 and H200."
+    }
+   ],
+   "merke": "More memory and faster memory let bigger models run and answer faster.",
+   "bild": false
+  },
+  {
+   "n": 8,
+   "layout": "vergleich",
+   "kicker": "Who makes chips",
+   "titel": "Designing a chip and making it are different jobs",
+   "items": [
+    {
+     "kopf": "Designers",
+     "text": "NVIDIA, AMD and Google design chips.",
+     "punkte": [
+      "Architecture and software",
+      "Own chip lines"
+     ]
+    },
+    {
+     "kopf": "Manufacturers",
+     "text": "Specialised foundries produce them.",
+     "punkte": [
+      "NVIDIA Hopper chips use a TSMC process",
+      "Few suppliers for key parts"
+     ]
+    }
+   ],
+   "merke": "Chips come from a global chain of designers, factories and suppliers.",
+   "bild": false
+  },
+  {
+   "n": 9,
+   "layout": "kacheln",
+   "kicker": "Server",
+   "titel": "A server is eight chips with fast links",
+   "items": [
+    {
+     "kopf": "Eight GPUs",
+     "text": "A typical AI server, such as NVIDIA's DGX H100, holds eight GPUs."
+    },
+    {
+     "kopf": "Fast links",
+     "text": "NVLink connects chips inside one server, much faster than standard PCIe."
+    },
+    {
+     "kopf": "Clusters",
+     "text": "Many servers together can work like one big computer."
+    },
+    {
+     "kopf": "Network",
+     "text": "Between servers, fast network cards and switches are needed."
+    }
+   ],
+   "merke": "A single chip is not enough: the links between chips decide the speed.",
+   "bild": false
+  },
+  {
+   "n": 10,
+   "layout": "schritte",
+   "kicker": "Scale",
+   "titel": "From chip to rack to data centre",
+   "items": [
+    {
+     "kopf": "Chip",
+     "text": "One processor with its own memory."
+    },
+    {
+     "kopf": "Server",
+     "text": "Several chips, memory, network and power supply in one box."
+    },
+    {
+     "kopf": "Rack",
+     "text": "Many servers in one tall cabinet; a dense AI rack can draw a lot of power."
+    },
+    {
+     "kopf": "Hall and campus",
+     "text": "Racks in halls, halls on a campus, with cooling and a grid connection."
+    }
+   ],
+   "merke": "The bigger the unit, the more power, cooling and network it needs.",
+   "bild": false
+  },
+  {
+   "n": 11,
+   "layout": "kacheln",
+   "kicker": "Inside a data centre",
+   "titel": "Where the electricity goes",
+   "items": [
+    {
+     "kopf": "Servers",
+     "text": "Roughly six tenths of the electricity in modern data centres."
+    },
+    {
+     "kopf": "Cooling",
+     "text": "About seven percent in efficient large sites; over thirty percent in less efficient ones."
+    },
+    {
+     "kopf": "Storage",
+     "text": "About five percent for storage systems."
+    },
+    {
+     "kopf": "Networking",
+     "text": "Up to five percent for network equipment."
+    }
+   ],
+   "merke": "Servers do the work; cooling is the overhead efficient sites keep smallest.",
+   "bild": false
+  },
+  {
+   "n": 12,
+   "layout": "statement",
+   "kicker": "Efficiency",
+   "titel": "PUE: how much power is lost on the way",
+   "items": [
+    {
+     "kopf": "What PUE means",
+     "text": "Total power of a data centre divided by the power of the computing equipment."
+    },
+    {
+     "kopf": "Google, 2025",
+     "text": "A fleet average of 1.09. For every hundred watts that reach the computers, about 109 watts are drawn in total."
+    },
+    {
+     "kopf": "Industry average",
+     "text": "The Uptime Institute's 2025 survey reports an average of about 1.54."
+    }
+   ],
+   "merke": "A PUE close to 1 means little waste; the industry average is far higher.",
+   "bild": false
+  },
+  {
+   "n": 13,
+   "layout": "tabelle",
+   "kicker": "Energy per request",
+   "titel": "How much electricity does one answer use?",
+   "spalten": [
+    "Estimate",
+    "Electricity per text request"
+   ],
+   "items": [
+    {
+     "kopf": "Google, median Gemini text prompt",
+     "text": "About 0.24 watt-hours, a Google estimate for May 2025, including data-centre overhead."
+    },
+    {
+     "kopf": "Epoch AI, typical GPT-4o query",
+     "text": "About 0.3 watt-hours, an outside estimate from February 2025 for a GPT-4o query."
+    },
+    {
+     "kopf": "OpenAI, data from July 2026",
+     "text": "Median 0.33 watt-hours per ChatGPT or Codex query; the average is about 2.9, pulled up by a few long jobs."
+    },
+    {
+     "kopf": "Agent request with reasoning",
+     "text": "Around 50 watt-hours in one IEA estimate (GPU electricity only)."
+    }
+   ],
+   "merke": "One answer is a few tenths of a watt-hour; millions of answers add up.",
+   "bild": false
+  },
+  {
+   "n": 14,
+   "layout": "statement",
+   "kicker": "Worked example",
+   "titel": "Small per answer, big in total",
+   "items": [
+    {
+     "kopf": "Your calculation",
+     "text": "Ten thousand requests per month, times about 0.3 watt-hours each, gives 3,000 watt-hours, which is 3 kilowatt-hours per month."
+    },
+    {
+     "kopf": "Scale",
+     "text": "A million requests a day would be about 300 kilowatt-hours every day."
+    },
+    {
+     "kopf": "Caution",
+     "text": "The 0.3 value is an estimate for one model; another model can differ."
+    }
+   ],
+   "merke": "Requests times energy per request gives the total. Try it in the lab sheet.",
+   "bild": false
+  },
+  {
+   "n": 15,
+   "layout": "kacheln",
+   "kicker": "Global view",
+   "titel": "Data centres: about 1.5 percent of world electricity",
+   "items": [
+    {
+     "kopf": "2024",
+     "text": "About 415 terawatt-hours, around 1.5 percent of global electricity."
+    },
+    {
+     "kopf": "2025",
+     "text": "The IEA's newer estimate is about 485 terawatt-hours."
+    },
+    {
+     "kopf": "2030 projection",
+     "text": "About 950 terawatt-hours, roughly double, around 3 percent of global demand."
+    },
+    {
+     "kopf": "Growth",
+     "text": "Demand from data centres grew faster than total demand in 2025."
+    }
+   ],
+   "merke": "Data centres grow fast, but remain a small share of world electricity.",
+   "bild": false
+  },
+  {
+   "n": 16,
+   "layout": "kacheln",
+   "kicker": "Power supply",
+   "titel": "Where the power comes from",
+   "items": [
+    {
+     "kopf": "Renewables",
+     "text": "Tech companies signed around 40 percent of corporate renewable power deals in 2025."
+    },
+    {
+     "kopf": "Nuclear",
+     "text": "Operators hold agreements for small modular reactors, a pipeline of about 45 gigawatts of conditional agreements."
+    },
+    {
+     "kopf": "Gas on site",
+     "text": "The IEA sees 15 to 27 gigawatts of on-site gas for data centres by 2030, a projection, mostly in the United States."
+    },
+    {
+     "kopf": "Grid limits",
+     "text": "Around one in five planned data centre projects could be delayed by grid constraints, unless the risks are addressed (IEA, 2025)."
+    }
+   ],
+   "merke": "Often the bottleneck is the grid connection, not the chip.",
+   "bild": false
+  }
+ ]
+}

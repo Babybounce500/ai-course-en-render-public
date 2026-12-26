@@ -1,0 +1,38 @@
+[Folie 1]
+This is part B of the module on what is behind an AI answer. Part A covered the chips, the data centre and the energy an answer uses. Here we look at what an answer costs, how providers earn money, and what open source really means.
+
+[Folie 2]
+How much does a million tokens cost? Build the number from below. Start with the cost of one hour of a chip: rent or depreciation of the hardware, plus power and staff. Then count how many tokens the chip produces in that hour, which depends on the model and the speed. Finally, check how full the chip is, because an idle chip earns nothing. The formula is simple: chip-hour cost divided by tokens per hour, times one million.
+
+[Folie 3]
+Here are vendor claims. NVIDIA states that its H100 delivers inference at about nine cents per million tokens, and about two cents on its B200 chip. These numbers come from one specific open model, with different software and different speeds per user for the two chips. They are the manufacturer's own claims. Hugging Face lists GPU endpoints from about fifty cents per hour for a small chip, and about ten dollars per hour for an H100. Compare such numbers only when the test setup is the same. Ask which model, which software, which speed and which utilisation were assumed.
+
+[Folie 4]
+Two models are common: per token through an API, or a flat monthly fee. The Anthropic price list of twenty six December twenty twenty six lists ten cents per million input tokens and fifty cents per million output tokens for its smallest model, for prompts up to a hundred thousand tokens. The Pro plan costs seventeen dollars per month billed yearly, or twenty billed monthly. Ten thousand requests with five hundred tokens in and out each means five million input and five million output tokens. That is fifty cents plus two dollars fifty, about three dollars per month.
+
+[Folie 5]
+How do providers earn money? There are a few clear models. Subscriptions bring a fixed monthly fee from individuals, teams and companies. API customers pay per token, and large customers can negotiate volume prices. Some providers host open models for others on their own servers, such as Mistral with dedicated GPU capacity, or Hugging Face with paid compute. Big cloud platforms also sell models, such as Meta's models on Microsoft's Azure. Every source of income needs hardware time, and that hardware has to be paid for first.
+
+[Folie 6]
+Is every provider making money? Our sources do not answer this. What we know: five large tech companies spent more than four hundred billion US dollars on capital spending in twenty twenty five, according to the IEA, and a further rise of about seventy five percent is expected in twenty twenty six. What we do not know is which provider makes a profit with which product. A low price does not show the full cost behind it. Where a number is missing, say so.
+
+[Folie 7]
+Open source and open weights are often mixed up. The Open Source Initiative defines open source AI as a system that users may use for any purpose without asking permission, study, modify and share. For open source models, the data information and the code used to derive the parameters belong to the definition. Many models only publish the weights, the learned parameters. You can run them, but you cannot see how they were made. So always read the license and check what is really published.
+
+[Folie 8]
+Who publishes open models? Meta lets you download the weights and run them on your own hardware, and also sells access through its own API. Mistral offers open-weight models, hosting in your own cloud or its own, and customisation for companies. Hugging Face is a platform for models and datasets, with paid compute and enterprise services. Our reading is that open models are often part of a business with hosting, support, cloud services or hardware. That is an interpretation, not a proven fact. Check each company's own statements.
+
+[Folie 9]
+Thinking about running a model yourself? Four factors matter most. First, memory: the model has to fit into the memory of your graphics card or your computer, and bigger models need more. Second, quantisation: storing the numbers with fewer bits makes the model smaller and lighter, with some loss of quality. Third, a dedicated graphics card with enough memory is much faster than a processor alone. Fourth, context length: long conversations need more memory during the session. Start with a small model and test before you buy any hardware.
+
+[Folie 10]
+This is the workshop part, called the Rechner-Werkstatt. Step one: note your memory and your graphics card. Step two: choose a small open model and read its license. Step three: install a runner, for example Ollama, as shown in course module one hundred seven. Step four: ask the same three questions to your local model and to a cloud model, and compare answer quality and speed. Running locally keeps your data on your own device, but it costs time and hardware.
+
+[Folie 11]
+Chances and risks, side by side. On the chance side, the IEA estimates that well-documented AI uses could save more than thirteen exajoules of energy by twenty thirty five, if barriers to wider use are overcome. That is a projection. UNESCO names opportunities such as better healthcare diagnoses and tailored learning. On the risk side, grid bottlenecks could delay about one in five planned data centres. UNESCO also names bias, climate impact and threats to human rights. Both sides are real.
+
+[Folie 12]
+Let us look at three views: economy, ecology and society. In the economy, large investment meets a few suppliers, and the question is who gets the value. In ecology, electricity, cooling water and chip production have real footprints. Efficiency per answer is improving, but total demand grows. Figures for cooling water vary greatly by site and method. In society, rules such as the EU AI Act set duties by risk level. Your stance: ask who benefits, who pays, and which numbers were checked.
+
+[Folie 13]
+The last part is a pitfall: numbers from the internet. Before you repeat a number, check four things. The date: is it from twenty twenty five, or an old claim? The unit: watt-hours or kilowatt-hours, per request or per million tokens? The billing: monthly or yearly, subscription or API? The source: a measurement, an estimate or a marketing claim? Example: the Pro plan costs twenty dollars monthly, but seventeen dollars when billed yearly. A number without unit, date and source is not a fact yet.
