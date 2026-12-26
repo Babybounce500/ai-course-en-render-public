@@ -1,0 +1,448 @@
+{
+ "modul": 163,
+ "titel": "Fine-tuning and quantization: when it helps, when it does not",
+ "theme": "gruen",
+ "slides": [
+  {
+   "n": 1,
+   "layout": "titel",
+   "kicker": "Adapt",
+   "titel": "Fine-tuning and quantization",
+   "unter": "When adjusting a model is worth it, and when a better prompt or better search is enough.",
+   "pills": [
+    "Fine-tuning",
+    "LoRA",
+    "Quantization"
+   ],
+   "merke": "",
+   "bild": true
+  },
+  {
+   "n": 2,
+   "layout": "statement",
+   "kicker": "Core idea",
+   "titel": "Most problems do not need training",
+   "items": [
+    {
+     "kopf": "The principle",
+     "text": "Fine-tuning changes a model's weights with your examples. Quantization stores the same weights with fewer bits, so the model fits on smaller hardware. Both are powerful, and both cost time. Ask first whether a clearer prompt or better search already solves the problem."
+    }
+   ],
+   "merke": "Training is the last tool, not the first.",
+   "bild": false
+  },
+  {
+   "n": 3,
+   "layout": "vergleich",
+   "kicker": "Three options",
+   "titel": "Prompt, search, or training",
+   "items": [
+    {
+     "kopf": "Prompt",
+     "text": "Change the instructions and examples in the request.",
+     "punkte": [
+      "Fast",
+      "Cheap to undo"
+     ]
+    },
+    {
+     "kopf": "Search (RAG)",
+     "text": "Give the model the current documents at answer time.",
+     "punkte": [
+      "Updates without training",
+      "Needs good retrieval"
+     ]
+    },
+    {
+     "kopf": "Fine-tuning",
+     "text": "Train the model on your examples.",
+     "punkte": [
+      "Consistent style or format",
+      "Costly to maintain"
+     ]
+    }
+   ],
+   "merke": "Facts that change belong in search, not in training.",
+   "bild": false
+  },
+  {
+   "n": 4,
+   "layout": "kacheln",
+   "kicker": "When it helps",
+   "titel": "Good reasons to fine-tune",
+   "items": [
+    {
+     "kopf": "Format",
+     "text": "The output must follow one fixed structure, every time."
+    },
+    {
+     "kopf": "Style",
+     "text": "A consistent tone that a long prompt cannot hold reliably."
+    },
+    {
+     "kopf": "Task",
+     "text": "A narrow classification task with many clear examples."
+    },
+    {
+     "kopf": "Cost",
+     "text": "A shorter prompt that a smaller tuned model can run, after measuring the cost."
+    }
+   ],
+   "merke": "Fine-tune for behavior, not for facts.",
+   "bild": false
+  },
+  {
+   "n": 5,
+   "layout": "kacheln",
+   "kicker": "When it does not",
+   "titel": "Weak reasons to fine-tune",
+   "items": [
+    {
+     "kopf": "New facts",
+     "text": "Facts change. Put them in documents and search them."
+    },
+    {
+     "kopf": "Quick fix",
+     "text": "A prompt that does not work yet is not a training problem."
+    },
+    {
+     "kopf": "Unclear goal",
+     "text": "Without a measurable goal you cannot tell whether it worked."
+    },
+    {
+     "kopf": "Little data",
+     "text": "A few examples rarely teach a stable new behavior."
+    }
+   ],
+   "merke": "Without a test you cannot know whether training helped.",
+   "bild": false
+  },
+  {
+   "n": 6,
+   "layout": "statement",
+   "kicker": "Data",
+   "titel": "The examples decide the result",
+   "items": [
+    {
+     "kopf": "Rule",
+     "text": "Training examples are pairs of input and correct output. They must be correct, consistent, and representative. Wrong or contradicting examples teach the wrong behavior, and the model learns that faithfully."
+    }
+   ],
+   "merke": "Bad examples train bad behavior.",
+   "bild": false
+  },
+  {
+   "n": 7,
+   "layout": "tabelle",
+   "kicker": "Methods",
+   "titel": "Full training and LoRA",
+   "spalten": [
+    "Method",
+    "Idea"
+   ],
+   "items": [
+    {
+     "kopf": "Full fine-tuning",
+     "text": "All weights change. Expensive in memory and compute."
+    },
+    {
+     "kopf": "LoRA",
+     "text": "Only small add-on layers are trained."
+    },
+    {
+     "kopf": "QLoRA",
+     "text": "LoRA on a base model stored with fewer bits."
+    },
+    {
+     "kopf": "Adapter",
+     "text": "A small file you can store and swap."
+    }
+   ],
+   "merke": "Parameter-efficient methods make training affordable, not automatic.",
+   "bild": false
+  },
+  {
+   "n": 8,
+   "layout": "statement",
+   "kicker": "Quantization",
+   "titel": "Fewer bits, smaller model",
+   "items": [
+    {
+     "kopf": "The idea",
+     "text": "Each weight is stored with fewer bits. The file gets smaller, and the memory rule is the same as in module 107. The price is some quality loss, which depends on the model and the bit width. Test the quantized version on your own tasks."
+    }
+   ],
+   "merke": "Smaller is only good if the quality still holds for your task.",
+   "bild": false
+  },
+  {
+   "n": 9,
+   "layout": "code",
+   "kicker": "With code",
+   "titel": "Estimate memory before you buy hardware",
+   "code": "node lab/fit_check.js --params 7 --bits 4\nnode lab/fit_check.js --params 7 --bits 16",
+   "items": [
+    {
+     "kopf": "Rule",
+     "text": "Memory in gigabytes is roughly parameters in billions times bits divided by eight. Same rule as in module 107."
+    },
+    {
+     "kopf": "Overhead",
+     "text": "Quantized formats store slightly more than the nominal bits, and context memory grows with context length; a rough planning value, not a guarantee. The lab uses a labeled assumption."
+    },
+    {
+     "kopf": "Decision",
+     "text": "The lab also gives a first advice: prompt, search, or training."
+    }
+   ],
+   "merke": "Calculate memory before you choose hardware.",
+   "bild": false
+  },
+  {
+   "n": 10,
+   "layout": "kacheln",
+   "kicker": "Costs",
+   "titel": "Costs beyond the training run",
+   "items": [
+    {
+     "kopf": "Data",
+     "text": "Collecting, cleaning, and labeling examples often costs the most."
+    },
+    {
+     "kopf": "Evaluation",
+     "text": "Each new version needs the same test set run again."
+    },
+    {
+     "kopf": "Hosting",
+     "text": "A tuned model must be served, updated, and retired."
+    },
+    {
+     "kopf": "License",
+     "text": "The base model's license sets what you may do with the result."
+    }
+   ],
+   "merke": "The training run is the cheapest part of the project.",
+   "bild": false
+  },
+  {
+   "n": 11,
+   "layout": "bildkarten",
+   "kicker": "Pitfall",
+   "titel": "Pitfall: the overfit model",
+   "items": [
+    {
+     "kopf": "What happens",
+     "text": "The model repeats the training examples well and fails on new inputs."
+    },
+    {
+     "kopf": "Check",
+     "text": "Keep a test set that the training never sees."
+    },
+    {
+     "kopf": "Rule",
+     "text": "Good results on training examples prove little."
+    }
+   ],
+   "merke": "Always test on examples the model has not seen.",
+   "bild": false
+  },
+  {
+   "n": 12,
+   "layout": "vergleich",
+   "kicker": "Local models",
+   "titel": "Local or hosted",
+   "items": [
+    {
+     "kopf": "Local model",
+     "text": "Runs on your hardware, with your data staying local.",
+     "punkte": [
+      "Privacy control",
+      "Hardware and tuning work"
+     ]
+    },
+    {
+     "kopf": "Hosted model",
+     "text": "Runs at a provider, with a simple interface.",
+     "punkte": [
+      "Less setup",
+      "Data and cost depend on the provider"
+     ]
+    }
+   ],
+   "merke": "Local is not automatically better. It moves the work to you.",
+   "bild": false
+  },
+  {
+   "n": 13,
+   "layout": "statement",
+   "kicker": "Decision",
+   "titel": "A decision path in four questions",
+   "items": [
+    {
+     "kopf": "1",
+     "text": "Can a better prompt solve it? Try that first."
+    },
+    {
+     "kopf": "2",
+     "text": "Is the problem missing facts? Then use search."
+    },
+    {
+     "kopf": "3",
+     "text": "Is the problem a stable format or style, with clean examples? Then consider training."
+    },
+    {
+     "kopf": "4",
+     "text": "Can you measure the difference? If not, do not start."
+    }
+   ],
+   "merke": "No measurement, no training.",
+   "bild": false
+  },
+  {
+   "n": 14,
+   "layout": "split",
+   "kicker": "Look up",
+   "titel": "Where to see real examples",
+   "items": [
+    {
+     "kopf": "Cookbooks",
+     "text": "Vendor notebooks show fine-tuning and serving with their own tools and licenses."
+    },
+    {
+     "kopf": "Module 107",
+     "text": "Open and local models, including what running locally needs."
+    }
+   ],
+   "merke": "Read the license before you read the notebook.",
+   "bild": true
+  },
+  {
+   "n": 15,
+   "layout": "schritte",
+   "kicker": "Method",
+   "titel": "A minimal experiment",
+   "items": [
+    {
+     "kopf": "1 Baseline",
+     "text": "Measure the best prompt on your test set."
+    },
+    {
+     "kopf": "2 Data",
+     "text": "Prepare examples, clean them, and split off a test part."
+    },
+    {
+     "kopf": "3 Train",
+     "text": "Run one small training with fixed settings."
+    },
+    {
+     "kopf": "4 Compare",
+     "text": "Measure the tuned model on the same test set."
+    }
+   ],
+   "merke": "Compare against the baseline, never against nothing.",
+   "bild": false
+  },
+  {
+   "n": 16,
+   "layout": "kacheln",
+   "kicker": "Quality",
+   "titel": "What to measure",
+   "items": [
+    {
+     "kopf": "Correctness",
+     "text": "Does the answer match your gold answers?"
+    },
+    {
+     "kopf": "Format",
+     "text": "Does it parse and follow the structure?"
+    },
+    {
+     "kopf": "Refusals",
+     "text": "Does it say no when it must?"
+    },
+    {
+     "kopf": "Speed and cost",
+     "text": "Latency and cost per task, measured, not guessed."
+    }
+   ],
+   "merke": "Measure the things that matter for your task.",
+   "bild": false
+  },
+  {
+   "n": 17,
+   "layout": "tabelle",
+   "kicker": "Practice task 1",
+   "titel": "Decide for three problems",
+   "spalten": [
+    "Step",
+    "What to do"
+   ],
+   "items": [
+    {
+     "kopf": "Pick",
+     "text": "Choose three problems from your own work."
+    },
+    {
+     "kopf": "Answer",
+     "text": "Use the four questions and write one sentence per problem."
+    },
+    {
+     "kopf": "Check",
+     "text": "Note which decision you would reverse after reading the module."
+    }
+   ],
+   "merke": "Most of your problems will end at question one or two.",
+   "bild": false
+  },
+  {
+   "n": 18,
+   "layout": "statement",
+   "kicker": "Practice task 2",
+   "titel": "Calculate the memory for one model",
+   "items": [
+    {
+     "kopf": "Task",
+     "text": "Pick a model size you know. Calculate the memory at 16 bits and at 4 bits, as in module 107 and in the lab. Write down what you would need to test before you trust a 4-bit version."
+    }
+   ],
+   "merke": "A smaller number on the screen still has to pass your test.",
+   "bild": false
+  },
+  {
+   "n": 19,
+   "layout": "bildkarten",
+   "kicker": "Pitfall",
+   "titel": "Pitfall: the license surprise",
+   "items": [
+    {
+     "kopf": "What happens",
+     "text": "A tuned model is built on a base model with a license that does not allow your use case."
+    },
+    {
+     "kopf": "Check",
+     "text": "Read the license of the base model and of the training data before the first run."
+    },
+    {
+     "kopf": "Rule",
+     "text": "No license check, no training."
+    }
+   ],
+   "merke": "Check the license before the training run.",
+   "bild": false
+  },
+  {
+   "n": 20,
+   "layout": "statement",
+   "kicker": "Summary",
+   "titel": "Adjust only when you can measure it",
+   "items": [
+    {
+     "kopf": "Take away",
+     "text": "Try the prompt first, then search for missing facts. Fine-tune for stable behavior with clean examples, and quantize only after testing quality. Measure against a baseline, check the license, and count the hosting work."
+    }
+   ],
+   "merke": "Training is a project with a test, not a shortcut.",
+   "bild": false
+  }
+ ]
+}

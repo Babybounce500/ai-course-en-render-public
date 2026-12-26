@@ -1,0 +1,59 @@
+[Folie 1]
+In this module you learn when it makes sense to adjust a model, and when it does not. We look at fine-tuning, which trains a model on your examples, and at quantization, which makes a model smaller so it fits on modest hardware. Both are useful tools, and both cost time.
+
+[Folie 2]
+Fine-tuning changes the weights of a model with your examples. Quantization stores the same weights with fewer bits, so the model needs less memory. Both are powerful, and both are expensive to maintain. Before you start, ask whether a clearer prompt or better search already solves the problem. Training is the last tool, not the first.
+
+[Folie 3]
+There are three options. A prompt changes the instructions and examples in the request. It is fast and easy to undo. Search, the retrieval approach, gives the model the current documents at answer time. It updates without training, but it needs good retrieval. Fine-tuning trains the model on your examples. It gives consistent style or format, but it is costly to maintain. Facts that change belong in search, not in training.
+
+[Folie 4]
+Good reasons to fine-tune are these. The output must follow one fixed format, every time. The style must stay consistent in a way that a long prompt cannot hold reliably. A narrow classification task with many clear examples is a good candidate. And a tuned smaller model might be cheaper to run, but only after you have measured the cost. Fine-tune for behavior, not for facts.
+
+[Folie 5]
+Weak reasons to fine-tune are common. If the facts change, put them in documents and search them. A prompt that does not work yet is not automatically a training problem. Without a measurable goal you cannot tell whether training worked. And a few examples rarely teach a stable new behavior. Without a test, you cannot know whether training helped.
+
+[Folie 6]
+The examples decide the result. A training example is a pair of an input and the correct output. The examples must be correct, consistent, and representative of real use. Wrong or contradicting examples teach the wrong behavior, and the model learns it faithfully. Bad examples train bad behavior.
+
+[Folie 7]
+There are two main methods. Full fine-tuning changes all weights, which is expensive in memory and compute. LoRA trains small adapter layers while the base weights stay frozen. QLoRA applies LoRA to a base model stored with fewer bits. The small adapter can be stored and switched separately. Parameter-efficient methods make training affordable, but not automatic.
+
+[Folie 8]
+Quantization stores each weight with fewer bits. The file gets smaller, and the memory rule is the same as in module one hundred seven. The price is some loss of quality, which depends on the model and the bit width. Test the quantized version on your own tasks. A smaller model is only good if the quality still holds for your task.
+
+[Folie 9]
+The lab for this module estimates memory. The rule is the same as in module one hundred seven: memory in gigabytes is roughly parameters in billions times bits per weight, divided by eight. Quantized formats store slightly more than the nominal bits, and context memory grows with context length. That is a rough planning value, not a guarantee. The lab uses a labeled assumption for the overhead. It also gives a first advice: prompt, search, or training. Calculate the memory before you choose hardware.
+
+[Folie 10]
+Training is only part of the cost. Collecting, cleaning, and labeling examples often costs the most. Each new version needs the same test set run again. A tuned model must be served, updated, and eventually retired. And the license of the base model sets what you may do with the result. The training run is the cheapest part of the project.
+
+[Folie 11]
+The overfit model is a classic pitfall. It repeats the training examples well, but it fails on new inputs. Keep a test set that the training never sees. Good results on training examples prove very little. Always test on examples the model has not seen.
+
+[Folie 12]
+Local and hosted models are different choices. A local model runs on your hardware, and your data stays with you. That gives you control over privacy, but it moves the hardware and tuning work to you. A hosted model runs at a provider with a simple interface. It needs less setup, but your data and costs depend on that provider. Local is not automatically better. It moves the work to you.
+
+[Folie 13]
+Here is a decision path with four questions. First: can a better prompt solve it? Try that first. Second: is the problem missing facts? Then use search. Third: is the problem a stable format or style, with clean examples? Then consider training. Fourth: can you measure the difference? If you cannot, do not start. No measurement, no training.
+
+[Folie 14]
+Vendor notebooks show how fine-tuning and serving work with their own tools. Each one comes with its own license, so read the license before you read the notebook. Module 107 covers open and local models, including what running a model locally needs.
+
+[Folie 15]
+A minimal experiment has four steps. First, measure a baseline: the best prompt on your test set. Second, prepare the data, clean it, and split off a test part. Third, run one small training with fixed settings. Fourth, measure the tuned model on the same test set. Compare against the baseline, never against nothing.
+
+[Folie 16]
+Measure what matters for your task. Does the answer match your gold answers? Does the output parse and follow the structure? Does the model say no when it must? And what are the speed and the cost per task? Measure them, do not guess them.
+
+[Folie 17]
+Your first practice task is to decide for three problems from your own work. Use the four questions, and write one sentence for each problem. Then note which decision you would reverse after reading this module. Most of your problems will end at question one or two.
+
+[Folie 18]
+Your second practice task is to calculate memory for one model. Pick a model size you know. Calculate the memory at sixteen bits and at four bits, as in module one hundred seven and in the lab. Then write down what you would need to test before you trust the four-bit version. A smaller number on the screen still has to pass your test.
+
+[Folie 19]
+The license surprise is a common pitfall. A tuned model is built on a base model whose license does not allow your use case. Read the license of the base model and of the training data before the first run. No license check, no training.
+
+[Folie 20]
+To sum up: try the prompt first, then search for missing facts. Fine-tune for stable behavior with clean examples, and quantize only after you have tested quality. Measure against a baseline, check the license, and count the hosting work. Training is a project with a test, not a shortcut.
