@@ -1,0 +1,56 @@
+[Folie 1]
+This is part C of the module on what is behind an AI answer. Part A covered chips and energy, and part B covered costs and business models. Part C asks three questions. How does a model learn? Where does its training text come from? And how can you calculate the energy of your own requests? You do not need a technical background. We keep the formulas simple, and at the end you will do a small calculation yourself.
+
+[Folie 2]
+Let us start with the basic idea. A model does not learn from a list of rules that people write one by one. It learns from examples. It sees an input and, often, the correct answer for it. Its adjustable numbers, called parameters, are then nudged so that the error becomes smaller. The real goal is not to repeat the examples perfectly. The goal is good answers on new text that the model has never seen. Training means adjusting many numbers, step by step, until the errors get smaller.
+
+[Folie 3]
+Training runs in a loop with four steps. First, the model predicts. It makes a guess from the input, layer by layer. Second, it measures the error. A loss function compares the guess with the correct answer. Third, it adjusts. Gradient descent changes each parameter by a small step in the direction that reduces the error. Backpropagation tells each parameter how much it contributed to the error. Fourth, it repeats. The loop runs over many batches and many passes through the data, until the error stops falling. Many small corrections, repeated often, make the model better.
+
+[Folie 4]
+Let us look at parameters more closely. A weight is a multiplier on a connection between two artificial neurons. A bias is a constant added to a neuron's weighted input. Together they are the parameters, and training learns them. The largest Llama 3 model, as its paper describes, has four hundred and five billion parameters. Other settings are chosen by people before training starts. The learning rate is one example, and the batch size is another. These are called hyperparameters. The model does not learn them. They are a human decision.
+
+[Folie 5]
+Not all training is the same. Pre-training starts from scratch and uses very large, general data. It is expensive and needs a lot of computing power. Fine-tuning comes after that. The model is trained further on a smaller dataset for one task, such as a particular style or a specific field. Instruction tuning teaches the model to follow instructions, using examples of prompts and good answers. Finally, RLHF, which stands for reinforcement learning from human feedback, uses human ratings. A reward model learns what people prefer, and the training steers the model toward those answers.
+
+[Folie 6]
+Fine-tuning is cheaper, but it is not small. Training all parameters of a model needs twelve to twenty times more GPU memory than the model weights alone. A GPU is a graphics processor, the chip that does most AI arithmetic. Adapters are a smaller alternative. In one BERT test, they matched full fine-tuning while training only three point six percent of the parameters. There is also the risk of overfitting. A model can memorise its training examples and then do poorly on new text. Testing on data the model has not seen is how you notice this.
+
+[Folie 7]
+Now to the data. Where does the text for training come from? The largest source is the web. Crawlers visit pages and store them in large archives, called web crawls. Digitised books are another source. Code repositories, such as GitHub, add programming text. And some training text is synthetic, which means another model generated it. Before training, such raw collections are usually cleaned. Duplicates are removed, languages are checked and low-quality pages are filtered out. The raw material shapes what the model can do, so its origin matters.
+
+[Folie 8]
+Let us look at one of the best known sources, Common Crawl. It is a non-profit organisation, founded in 2007, that crawls the web and makes its archive free to use. The archive holds over three hundred billion pages, collected over many years, and new crawls are published regularly. Free access is valuable for science. But an archive of the web is not a neutral picture of the world. It contains what people published, and it contains what was easy to crawl.
+
+[Folie 9]
+Companies and researchers can also generate training data. This is called synthetic data. One example is Self-Instruct. It started from a small seed set of one hundred seventy-five instructions written by people, and it generated fifty-two thousand synthetic instruction examples. Persona Hub generated over one billion synthetic personas, which helped to create varied instructions. In 2021, Microsoft released a database of one hundred thousand synthetic faces, based on five hundred real faces. Microsoft says the faces match real data in accuracy. Synthetic data can help, but it carries patterns from the data it was built from.
+
+[Folie 10]
+Data raises open questions. First, copyright. Which texts may be used to train a model, and on what terms, is still debated. Second, privacy. OpenAI states that before it uses eligible user content for training, it takes steps to reduce personal information in the training datasets. Third, medicine is strict. According to the cited source, no drug or medical device has been approved using only or mainly synthetic data. That is a useful reminder. Synthetic data is not automatically a replacement for real data.
+
+[Folie 11]
+What does this mean for your own chats? It depends on your plan, and provider rules can change. According to OpenAI's help and privacy pages, content from the free, plus and pro plans may be used to train models. For business, enterprise, education and API use, inputs and outputs are not used to improve models by default, unless you opt in. Temporary chats are not used to improve models while they stay temporary. Deleted chats are removed within thirty days, unless the law requires keeping them.
+
+[Folie 12]
+Let us look at security and access. According to OpenAI's enterprise privacy page, stored data is encrypted with AES-256, a standard encryption method, and transfers use TLS 1.2 or newer, a standard protocol that protects data on the way. Access is limited. Authorised employees and specialised contractors may review stored content, for example to investigate abuse or to meet legal duties. Automated classifiers and safety tools can also check content. For eligible API endpoints, zero data retention can be requested in qualifying cases. Read the security terms in the contract, not only the marketing page.
+
+[Folie 13]
+Now the limits. The UNESCO ethics standard, adopted in 2021 by one hundred ninety-three member states, names several concerns. First, bias. AI systems can reproduce and amplify biases that exist in their data. Second, climate. UNESCO names contributing to climate degradation as an ethical concern. Third, human rights. AI can threaten human rights if it is developed, deployed and used without care. These are not only technical problems. They concern people and the environment. A fluent answer can still carry the bias and the costs of its data and its system.
+
+[Folie 14]
+Rules are being written in several places. The European AI Act has been in force since the first of August 2024. Enforcement by the AI Office and national authorities began on the second of August 2026. It uses four levels of risk. From the second of December 2026, the act also applies to systems that generate non-consensual intimate content, including so-called nudification apps. The OECD, the Organisation for Economic Co-operation and Development, adopted its AI principles in 2019 and updated them in 2024. They have forty-seven adherents. Check which rules apply where you work or teach.
+
+[Folie 15]
+Let us weigh opportunities and risks. UNESCO names several opportunities. AI can support faster healthcare diagnoses and treatment. It can open access to more tailored learning. And it can create new ways to protect cultural diversity. The same systems also carry risks. They can reproduce and amplify biases, contribute to climate degradation and threaten human rights. The same technology can help or harm. What makes the difference is how it is designed, governed and used. Keep both sides in view when you decide where to use AI.
+
+[Folie 16]
+Now to energy, the calculation part. How much energy does one answer use? The honest answer is that it depends, and the estimates vary. Google estimates that the median Gemini text prompt uses about zero point two four watt-hours. The research organisation Epoch AI estimates that a typical GPT-4o query uses about zero point three watt-hours. A commonly cited older estimate is about three watt-hours per query. Very long queries could reach two and a half to forty watt-hours. A watt-hour is a small unit. Totals only become large through many requests.
+
+[Folie 17]
+Here is your method in four steps. First, count. Write down how many requests you send per month. Second, estimate. Choose an energy value per request in watt-hours, and note where it comes from. Third, multiply. Requests times watt-hours gives the total in watt-hours. Fourth, convert. Divide by one thousand to get kilowatt-hours, because one kilowatt-hour is a thousand watt-hours. Write down the source of every number, so that anyone can check your result.
+
+[Folie 18]
+Now an example. Imagine a small team that sends two thousand requests a day for thirty days. That makes sixty thousand requests a month. At zero point three watt-hours each, the total is eighteen thousand watt-hours, which is eighteen kilowatt-hours. With the low value of zero point two four watt-hours, the total is fourteen point four kilowatt-hours. With three watt-hours, it is one hundred eighty kilowatt-hours. For comparison, eighteen kilowatt-hours a month is about zero point six kilowatt-hours a day. That is roughly three and a half percent of the EU average of seventeen kilowatt-hours per person per day.
+
+[Folie 19]
+Now it is your turn. Open the lab sheet and use your own numbers. The task takes about ten minutes and needs only a calculator. Then do a quick check. Double the number of requests. The energy should double too. Keep the limits in mind. Energy values are estimates for one model at one time, and newer models can differ. For scale, the International Energy Agency reports that data centres used around four hundred eighty-five terawatt-hours, about one and a half percent of world electricity. A good calculation shows its inputs, its range and its limits.
