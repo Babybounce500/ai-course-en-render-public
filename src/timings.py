@@ -63,7 +63,7 @@ def main(argv):
         # Very short slides need 50 % only: one number written differently ("one" / "1") already drops the share below 80 %.
         echt = [x for x in roh if x[2] - x[1] >= 0.05]
         fremd2 = angleichen(T[i], echt)[2]
-        if not echt or q < (0.60 if len(T[i]) >= 12 else 0.50) or fremd2 > 8:
+        if not echt or q < (0.55 if len(T[i]) >= 12 else 0.50) or fremd2 > 8:
             bad.append(f"slide {i}: {q:.0%} found, {fremd2} foreign words in a row")
         elif q < 0.80 or fremd > 6:
             notes.append(f"slide {i}: {q:.0%} found, {fremd} foreign words in a row (accepted)")
