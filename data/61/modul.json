@@ -1,0 +1,540 @@
+{
+ "modul": 61,
+ "titel": "Travel, Road Trips, and Restaurants with AI",
+ "theme": "gruen",
+ "slides": [
+  {
+   "n": 1,
+   "layout": "titel",
+   "kicker": "Module 61",
+   "titel": "Travel, Road Trips, and Restaurants with AI",
+   "unter": "You let AI research and plan, but you book and verify yourself, with sources and evidence.",
+   "pills": [
+    "Research",
+    "Plan",
+    "Book",
+    "Verify"
+   ],
+   "merke": "",
+   "bild": false
+  },
+  {
+   "n": 2,
+   "layout": "kacheln",
+   "kicker": "Core Idea",
+   "titel": "Structure Makes a Travel Guide",
+   "items": [
+    {
+     "kopf": "Task Sheet",
+     "text": "Not \"show me beautiful places\": organize by region and name the character of each."
+    },
+    {
+     "kopf": "Highlights and Insider Tips",
+     "text": "List both separately, with practical information attached."
+    },
+    {
+     "kopf": "Sources and Date",
+     "text": "Require sources and a research date: otherwise a guide is just an opinion."
+    }
+   ],
+   "merke": "A guide with sources and a date is something you can cross-check.",
+   "bild": false
+  },
+  {
+   "n": 3,
+   "layout": "kacheln",
+   "kicker": "Core Idea",
+   "titel": "Practical Information Laypeople Forget",
+   "items": [
+    {
+     "kopf": "Constant Change",
+     "text": "Opening hours, swimming bans, and border rules change all the time."
+    },
+    {
+     "kopf": "Euro and Schengen",
+     "text": "Since 2023, Croatia uses the euro and is part of the Schengen Area."
+    },
+    {
+     "kopf": "Ferries and Bora",
+     "text": "July and August ferries sell out; the bora wind can paralyze bridges and ferries."
+    }
+   ],
+   "merke": "Details like these separate a usable guide from a nice list.",
+   "bild": false
+  },
+  {
+   "n": 4,
+   "layout": "tabelle",
+   "kicker": "Tools",
+   "titel": "The Toolbox: Search, Voice, and Image",
+   "items": [
+    {
+     "kopf": "Everyday AI Territory",
+     "text": "Travel topics are a daily use case for AI."
+    },
+    {
+     "kopf": "Chat with Web Search",
+     "text": "ChatGPT, Gemini, Claude, and Perplexity turn twenty sources into a structured itinerary, with sources on request."
+    },
+    {
+     "kopf": "Voice and Image AI",
+     "text": "Photograph a menu: get it translated, including which dishes are off-limits with a peanut allergy."
+    }
+   ],
+   "merke": "Search chats and image AI cover research and translation on the go.",
+   "bild": false,
+   "spalten": [
+    "Tool",
+    "Use"
+   ]
+  },
+  {
+   "n": 5,
+   "layout": "tabelle",
+   "kicker": "Tools",
+   "titel": "The Toolbox: Reviews and Booking",
+   "items": [
+    {
+     "kopf": "Maps and Reviews",
+     "text": "Have two hundred reviews summarized: what is praised again and again, what is criticized more than once?"
+    },
+    {
+     "kopf": "Pattern, Not Opinion",
+     "text": "The pattern matters, not the individual review."
+    },
+    {
+     "kopf": "Price Agents",
+     "text": "Price trends for flights and hotels, plus early assistants that check availability."
+    },
+    {
+     "kopf": "Booking Last",
+     "text": "They rarely book alone, but prepare so well that booking is the fastest step."
+    }
+   ],
+   "merke": "Summaries and price agents prepare the booking: you take the last step.",
+   "bild": false,
+   "spalten": [
+    "Tool",
+    "Use"
+   ]
+  },
+  {
+   "n": 6,
+   "layout": "schritte",
+   "kicker": "Route",
+   "titel": "Planning a Route: The Framework",
+   "items": [
+    {
+     "kopf": "Framework from You",
+     "text": "Start, destination, days, budget, and month come from you, not from the AI."
+    },
+    {
+     "kopf": "Relaxed or Kilometers",
+     "text": "Say whether you want a relaxed drive or want to rack up kilometers."
+    },
+    {
+     "kopf": "Stage by Stage",
+     "text": "Ask per day: driving time from A to B, one overnight area, one highlight, one insider tip."
+    }
+   ],
+   "merke": "Don't ask for the whole trip at once: stage by stage keeps you in control.",
+   "bild": false
+  },
+  {
+   "n": 7,
+   "layout": "schritte",
+   "kicker": "Route",
+   "titel": "Planning a Route: Rules and Cross-Check",
+   "items": [
+    {
+     "kopf": "Name Your Rules",
+     "text": "With kids, no highways, max four hours at a stretch, a vegetarian on board."
+    },
+    {
+     "kopf": "What You Leave Out",
+     "text": "The AI keeps the rules you name; the rest gets ignored."
+    },
+    {
+     "kopf": "Cross-Check",
+     "text": "Look up driving times on Google Maps; check opening hours on the official website."
+    },
+    {
+     "kopf": "Optimistic Plans",
+     "text": "A waterfall looks like two hours of driving but takes four."
+    }
+   ],
+   "merke": "Travel AI plans optimistically: cross-check every driving time.",
+   "bild": false
+  },
+  {
+   "n": 8,
+   "layout": "kacheln",
+   "kicker": "Food",
+   "titel": "A Restaurant Evening: Find and Check",
+   "items": [
+    {
+     "kopf": "Tell the AI",
+     "text": "Cuisine, budget, neighborhood, and occasion."
+    },
+    {
+     "kopf": "Three Candidates",
+     "text": "Each with a review summary, including the recurring criticism."
+    },
+    {
+     "kopf": "Check Yourself",
+     "text": "Opening hours and menu on the restaurant's own website: reviews and aggregators lag behind."
+    }
+   ],
+   "merke": "The AI finds and summarizes; you check the restaurant's website.",
+   "bild": false
+  },
+  {
+   "n": 9,
+   "layout": "kacheln",
+   "kicker": "Food",
+   "titel": "A Restaurant Evening: Reserve",
+   "items": [
+    {
+     "kopf": "Booking Services",
+     "text": "Most restaurants use them; the AI gives you the link to your table."
+    },
+    {
+     "kopf": "Phone Assistants",
+     "text": "Some now make the reservation call: on the rise, but not yet standard."
+    },
+    {
+     "kopf": "Pro Tip",
+     "text": "For popular places, the ferry rule applies: booking early beats booking cleverly."
+    }
+   ],
+   "merke": "Booking early beats booking cleverly.",
+   "bild": false
+  },
+  {
+   "n": 10,
+   "layout": "schritte",
+   "kicker": "Shopping",
+   "titel": "Product Search: Need and Comparison",
+   "items": [
+    {
+     "kopf": "Need First",
+     "text": "Formulate it before a product name comes up: apartment, dog, something quiet."
+    },
+    {
+     "kopf": "Everyday Into Requirements",
+     "text": "The AI translates your everyday life into requirements."
+    },
+    {
+     "kopf": "Comparison Table",
+     "text": "Three to five models from tests and reviews: strengths, weaknesses, and who each is worth it for."
+    }
+   ],
+   "merke": "Formulate the need before a product name comes up.",
+   "bild": false
+  },
+  {
+   "n": 11,
+   "layout": "schritte",
+   "kicker": "Shopping",
+   "titel": "Product Search: Fakes and Price History",
+   "items": [
+    {
+     "kopf": "Spot Fakes",
+     "text": "Dozens of five-star reviews within a few days smell of bought ratings."
+    },
+    {
+     "kopf": "Ask for Criticism",
+     "text": "An honest evaluation also names weaknesses."
+    },
+    {
+     "kopf": "Price History",
+     "text": "Portals like idealo show it: the supposed discount is often just the old price returning after an artificial peak."
+    }
+   ],
+   "merke": "Ask for criticism and check the price history before you buy.",
+   "bild": false
+  },
+  {
+   "n": 12,
+   "layout": "vergleich",
+   "kicker": "Comparison",
+   "titel": "Googling Has Changed",
+   "items": [
+    {
+     "kopf": "Classic search",
+     "text": "Type search terms, get ten blue links, read and summarize them yourself.",
+     "punkte": [
+      "Guess search terms",
+      "Read ten links yourself",
+      "Summarize yourself"
+     ]
+    },
+    {
+     "kopf": "AI search",
+     "text": "Ask a full sentence, get a full-sentence answer with comparison and recommendation.",
+     "punkte": [
+      "Full-sentence question",
+      "Comparison and recommendation",
+      "Perplexity and ChatGPT search"
+     ]
+    }
+   ],
+   "merke": "Search engines now answer in full sentences, with sources.",
+   "bild": false
+  },
+  {
+   "n": 13,
+   "layout": "kacheln",
+   "kicker": "Comparison",
+   "titel": "Sources, Responsibility, Follow-Ups",
+   "items": [
+    {
+     "kopf": "Open the Sources",
+     "text": "For booking, health, or money decisions, read the sources yourself."
+    },
+    {
+     "kopf": "Responsibility Stays with You",
+     "text": "The AI summarizes; you decide."
+    },
+    {
+     "kopf": "Follow-Up Questions",
+     "text": "The chat knows the context: \"Too touristy, what's further south?\" Research through dialogue instead of guessing search terms."
+    }
+   ],
+   "merke": "Important decisions: open the sources and read them yourself.",
+   "bild": false
+  },
+  {
+   "n": 14,
+   "layout": "kacheln",
+   "kicker": "Cooking",
+   "titel": "Recipes from the Fridge: Photo and Rules",
+   "items": [
+    {
+     "kopf": "Photo of the Fridge",
+     "text": "Image AI recognizes feta, zucchini, eggs, and leftover rice."
+    },
+    {
+     "kopf": "Your Rules",
+     "text": "Vegetarian, in thirty minutes, one pan, no flour in the house."
+    },
+    {
+     "kopf": "Two to Three Options",
+     "text": "Each with a difficulty level and a time estimate."
+    }
+   ],
+   "merke": "A photo plus your rules gives you two to three recipe options.",
+   "bild": false
+  },
+  {
+   "n": 15,
+   "layout": "kacheln",
+   "kicker": "Cooking",
+   "titel": "Recipes from the Fridge: Refine and Check",
+   "items": [
+    {
+     "kopf": "Scale Portions",
+     "text": "Up to four people."
+    },
+    {
+     "kopf": "Shopping List",
+     "text": "Only for what is missing."
+    },
+    {
+     "kopf": "Weekly Plan",
+     "text": "Ask what to cook tomorrow from the leftovers."
+    },
+    {
+     "kopf": "Your Stove",
+     "text": "The AI doesn't know it: check times and quantities with common sense, especially the first time."
+    }
+   ],
+   "merke": "A thermometer and good common sense beat any AI figure.",
+   "bild": false
+  },
+  {
+   "n": 16,
+   "layout": "schritte",
+   "kicker": "Learning",
+   "titel": "Tutorial Videos: Search and Transcript",
+   "items": [
+    {
+     "kopf": "Gold Mine, Time Trap",
+     "text": "Ten twenty-minute videos for one Excel question."
+    },
+    {
+     "kopf": "Search Precisely",
+     "text": "Ask for properties: beginner, under fifteen minutes, with a practice file."
+    },
+    {
+     "kopf": "Transcript Trick",
+     "text": "Copy a YouTube transcript into the AI and have it summarized."
+    }
+   ],
+   "merke": "The transcript is the real lever.",
+   "bild": false
+  },
+  {
+   "n": 17,
+   "layout": "schritte",
+   "kicker": "Learning",
+   "titel": "Tutorial Videos: Chapters, Questions, Cross-Check",
+   "items": [
+    {
+     "kopf": "Chapters",
+     "text": "The AI builds chapters with timestamps without you pressing play."
+    },
+    {
+     "kopf": "Ask the Video",
+     "text": "\"Does the author explain swapping columns?\" The answer comes with a timestamp."
+    },
+    {
+     "kopf": "Cross-Check Two Videos",
+     "text": "What only video A explains, and where the explanations contradict each other."
+    }
+   ],
+   "merke": "Cross-checking two videos shows where they disagree, so you know what to verify.",
+   "bild": false
+  },
+  {
+   "n": 18,
+   "layout": "tabelle",
+   "kicker": "Pitfall",
+   "titel": "When AI Hallucinates: Facts and Rules",
+   "items": [
+    {
+     "kopf": "Invented Facts",
+     "text": "Opening hours, admission prices, and ferry times can sound perfectly plausible and still be made up."
+    },
+    {
+     "kopf": "Check Every Number",
+     "text": "Any number you book, you check against the source."
+    },
+    {
+     "kopf": "Outdated Rules",
+     "text": "Models have a knowledge cutoff; use web search and check the date of the source (Schengen 2023, Krka swimming ban 2021)."
+    }
+   ],
+   "merke": "A hallucination in travel costs real money or a whole day.",
+   "bild": false,
+   "spalten": [
+    "Pitfall",
+    "How to protect yourself"
+   ]
+  },
+  {
+   "n": 19,
+   "layout": "tabelle",
+   "kicker": "Pitfall",
+   "titel": "When AI Hallucinates: Who Books",
+   "items": [
+    {
+     "kopf": "Division of Labor",
+     "text": "The AI researches, plans, and compares; you do the binding booking yourself."
+    },
+    {
+     "kopf": "Save Proof",
+     "text": "Screenshot the booking confirmation, opening hours, and cancellation terms."
+    },
+    {
+     "kopf": "Proof Decides",
+     "text": "On site, the proof counts, not your memory of the chat history."
+    }
+   ],
+   "merke": "The AI researches; you book and keep the proof.",
+   "bild": false,
+   "spalten": [
+    "Pitfall",
+    "How to protect yourself"
+   ]
+  },
+  {
+   "n": 20,
+   "layout": "split",
+   "kicker": "Case study",
+   "titel": "The Croatia Adriatic Guide: The Regions",
+   "items": [
+    {
+     "kopf": "Fully AI-Researched",
+     "text": "A travel guide document for the Croatian Adriatic that follows the structure of this lesson."
+    },
+    {
+     "kopf": "Istria and Kvarner",
+     "text": "Venetian Istria with the Roman arena in Pula; Kvarner with Habsburg elegance."
+    },
+    {
+     "kopf": "Dalmatia and Dubrovnik",
+     "text": "Zadar and the Kornati islands, Split, Hvar and Vis, and Dubrovnik with the walls of Ston."
+    }
+   ],
+   "merke": "Five regions, each with its own character.",
+   "bild": false
+  },
+  {
+   "n": 21,
+   "layout": "split",
+   "kicker": "Case study",
+   "titel": "The Croatia Adriatic Guide: Tips and Practice",
+   "items": [
+    {
+     "kopf": "Insider Tips",
+     "text": "Cape Kamenjak, Sakarun Beach on Dugi Otok, and Nugal Beach behind Makarska, kept separate from the highlights."
+    },
+    {
+     "kopf": "Sources and Practice Block",
+     "text": "Research date, euro and Schengen since 2023, June and September, Jadrolinija ferries booked ahead, bura warning."
+    },
+    {
+     "kopf": "The Benchmark",
+     "text": "Build a document from chat histories that you take along on the trip."
+    }
+   ],
+   "merke": "That is the benchmark: a guide with sources and a practical block.",
+   "bild": false
+  },
+  {
+   "n": 22,
+   "layout": "schritte",
+   "kicker": "Your turn",
+   "titel": "Your Trip: The Framework",
+   "items": [
+    {
+     "kopf": "A Real Outing",
+     "text": "Not a fantasy destination: a weekend trip is enough."
+    },
+    {
+     "kopf": "The Framework",
+     "text": "Destination, duration, budget, travel month, and who is coming along."
+    },
+    {
+     "kopf": "Three Fixed Rules",
+     "text": "For example: no more than three hours of driving at a stretch, no booking pressure, a museum included."
+    }
+   ],
+   "merke": "Start with the framework of your next real trip.",
+   "bild": false
+  },
+  {
+   "n": 23,
+   "layout": "schritte",
+   "kicker": "Your turn",
+   "titel": "Your Trip: Variants and Guide",
+   "items": [
+    {
+     "kopf": "Three Variants",
+     "text": "Per stage: driving time, a highlight, and an insider tip; compare and choose one."
+    },
+    {
+     "kopf": "Two Details at the Source",
+     "text": "One driving time on Maps, one opening time on the official site: the checking is the exercise."
+    },
+    {
+     "kopf": "One-Page Guide",
+     "text": "A practical block with getting there, where to book, and a rain backup plan."
+    }
+   ],
+   "merke": "Framework, variants, cross-check: the workflow that makes AI a travel companion.",
+   "bild": false
+  }
+ ]
+}
