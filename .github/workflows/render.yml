@@ -1,0 +1,117 @@
+name: render
+# Renders narrated module videos: word timings (Whisper) -> Chrome frames -> MP4 -> technical check.
+# One job per module (matrix), timings and render run in the same job so finished modules do not wait for others.
+# No secrets, no write permissions. Network: package sources and the Whisper model download (Hugging Face) only.
+on:
+  workflow_dispatch:
+    inputs:
+      moduls:
+        description: "Module numbers (digits, commas, spaces) or the word all"
+        required: true
+        default: "120"
+        type: string
+      force_timings:
+        description: "Recompute word timings even if data/<N>/woerter.json exists"
+        required: false
+        default: false
+        type: boolean
+  workflow_call:
+    inputs:
+      moduls:
+        required: true
+        type: string
+      force_timings:
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      # Action pins are commit SHAs (tag shown in the comment).
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/setup-python@0b93645e9fea7318ecaed2b359559ac225c90a2b # v5.3.0
+        with:
+          python-version: "3.12"
+      - id: m
+        env:
+          MODULS: ${{ inputs.moduls }}
+        run: python tools/plan_matrix.py
+
+  module:
+    needs: plan
+    runs-on: ubuntu-latest        # public repo: 4 vCPU / 16 GB
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        module: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    concurrency:
+      group: render-${{ matrix.module }}
+      cancel-in-progress: false
+    env:
+      MODULE: ${{ matrix.module }}
+      FORCE: ${{ inputs.force_timings }}
+      HF_HOME: ${{ github.workspace }}/.hf
+      HF_HUB_DISABLE_TELEMETRY: "1"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/setup-python@0b93645e9fea7318ecaed2b359559ac225c90a2b # v5.3.0
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@39370e3970a6d050c480ffad4ff0ed4d3fdee5af # v4.1.0
+        with:
+          node-version: "22"
+      - name: System tools (ffmpeg, Roboto font, Chrome check)
+        run: |
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+          sudo apt-get install -y -qq fonts-roboto >/dev/null
+          command -v google-chrome >/dev/null || { echo "google-chrome missing on runner"; exit 1; }
+          google-chrome --version; ffmpeg -version | head -1; node --version
+      - name: Are timings needed?
+        id: need
+        run: |
+          if [ "$FORCE" = "true" ] || [ ! -f "data/$MODULE/woerter.json" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; else echo "run=false" >> "$GITHUB_OUTPUT"; fi
+      - name: Cache Whisper model
+        if: steps.need.outputs.run == 'true'
+        uses: actions/cache@1bd1e32a3bdc45362d1e726936510720a7c30a57 # v4.2.0
+        with:
+          path: .hf
+          key: whisper-small-int8-v1
+      - name: Install faster-whisper
+        if: steps.need.outputs.run == 'true'
+        run: pip install -r requirements.txt
+      - name: Word timings
+        run: |
+          args=""
+          [ "$FORCE" = "true" ] && args="--force"
+          python src/timings.py "data/$MODULE" "work/$MODULE" $args
+      - name: Build slides (HTML)
+        run: python src/build_html.py "data/$MODULE" "work/$MODULE"
+      - name: Render video
+        run: python src/animate.py "data/$MODULE" "work/$MODULE" "work/$MODULE/woerter.json" --workers 3
+      - name: Technical check
+        run: python tools/check_tech.py "work/$MODULE/Modul_${MODULE}_en_anim.mp4" "work/$MODULE/plan.json" "work/$MODULE/technik.json"
+      - name: Layout check (informational)
+        continue-on-error: true
+        run: node src/layout_test.js "$MODULE" "work/$MODULE/plan.json"
+      - name: Collect output
+        if: always()
+        run: |
+          mkdir -p "out/$MODULE"
+          cp -f work/$MODULE/*.mp4 work/$MODULE/technik.json work/$MODULE/woerter.json work/$MODULE/timings_report.json "out/$MODULE/" 2>/dev/null || true
+      - uses: actions/upload-artifact@b4b15b8c7c6ac21ea08fcf65892d2ee8f75cf882 # v4.4.3
+        if: always()
+        with:
+          name: module-${{ matrix.module }}
+          path: out/${{ matrix.module }}
+          retention-days: 3
+          if-no-files-found: warn
