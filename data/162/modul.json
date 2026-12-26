@@ -1,0 +1,448 @@
+{
+ "modul": 162,
+ "titel": "Multimodal and OCR: reading images and scans",
+ "theme": "orange",
+ "slides": [
+  {
+   "n": 1,
+   "layout": "titel",
+   "kicker": "Vision",
+   "titel": "Multimodal and OCR",
+   "unter": "Reading photos, scans, and PDFs, and knowing where it goes wrong.",
+   "pills": [
+    "Images",
+    "Scans",
+    "Checks"
+   ],
+   "merke": "",
+   "bild": true
+  },
+  {
+   "n": 2,
+   "layout": "statement",
+   "kicker": "Core idea",
+   "titel": "Text is not the only input",
+   "items": [
+    {
+     "kopf": "The principle",
+     "text": "A multimodal model takes more than text, for example images, scans, and PDF pages. OCR, short for optical character recognition, turns the letters in an image into machine-readable text. Combining the two lets a model read a receipt, a form, or a chart."
+    }
+   ],
+   "merke": "Reading is not the same as understanding. Check both.",
+   "bild": false
+  },
+  {
+   "n": 3,
+   "layout": "kacheln",
+   "kicker": "Terms",
+   "titel": "Four words you will meet",
+   "items": [
+    {
+     "kopf": "Modality",
+     "text": "A type of input, such as text, image, audio, or video."
+    },
+    {
+     "kopf": "OCR",
+     "text": "Recognizing printed or handwritten characters in an image."
+    },
+    {
+     "kopf": "Layout",
+     "text": "Where things sit on the page: columns, tables, headings."
+    },
+    {
+     "kopf": "Vision model",
+     "text": "A model that takes an image together with a text question."
+    }
+   ],
+   "merke": "Know which step does the reading and which step does the reasoning.",
+   "bild": false
+  },
+  {
+   "n": 4,
+   "layout": "vergleich",
+   "kicker": "Two routes",
+   "titel": "Classic OCR or a vision model",
+   "items": [
+    {
+     "kopf": "Classic OCR",
+     "text": "Reads characters, returns plain text with positions.",
+     "punkte": [
+      "Predictable",
+      "Weak on layout and meaning"
+     ]
+    },
+    {
+     "kopf": "Vision model",
+     "text": "Reads and interprets in one step, often with structure.",
+     "punkte": [
+      "Flexible",
+      "Can invent or smooth over"
+     ]
+    }
+   ],
+   "merke": "Predictable reading and flexible understanding are different strengths.",
+   "bild": false
+  },
+  {
+   "n": 5,
+   "layout": "schritte",
+   "kicker": "Pipeline",
+   "titel": "How a document reading works",
+   "items": [
+    {
+     "kopf": "Capture",
+     "text": "Take a clean image or a PDF page."
+    },
+    {
+     "kopf": "Prepare",
+     "text": "Straighten, crop, and raise the contrast where needed."
+    },
+    {
+     "kopf": "Read",
+     "text": "Recognize the text, with or without a model."
+    },
+    {
+     "kopf": "Structure",
+     "text": "Turn fields and tables into rows with a schema."
+    },
+    {
+     "kopf": "Check",
+     "text": "Compare the result with the image, and run the rules."
+    }
+   ],
+   "merke": "Each step can fail. Check after each one.",
+   "bild": false
+  },
+  {
+   "n": 6,
+   "layout": "kacheln",
+   "kicker": "Input quality",
+   "titel": "Quality decides more than the model",
+   "items": [
+    {
+     "kopf": "Blur",
+     "text": "A blurry photo produces wrong characters, even with a strong model."
+    },
+    {
+     "kopf": "Angle",
+     "text": "Skewed or curved pages are read less reliably."
+    },
+    {
+     "kopf": "Light",
+     "text": "Glare and shadows hide characters."
+    },
+    {
+     "kopf": "Resolution",
+     "text": "Small print needs more pixels. Rescan rather than guess."
+    }
+   ],
+   "merke": "Fix the image before you blame the model.",
+   "bild": false
+  },
+  {
+   "n": 7,
+   "layout": "tabelle",
+   "kicker": "Layout",
+   "titel": "Layout is part of the meaning",
+   "spalten": [
+    "Element",
+    "Risk when read as plain text"
+   ],
+   "items": [
+    {
+     "kopf": "Tables",
+     "text": "Columns get mixed up, and a total lands in the wrong row."
+    },
+    {
+     "kopf": "Two columns",
+     "text": "The text of the left column runs into the right column."
+    },
+    {
+     "kopf": "Footers",
+     "text": "Page numbers and disclaimers end up in the middle of the content."
+    },
+    {
+     "kopf": "Handwriting",
+     "text": "Notes in the margin look like part of the body."
+    }
+   ],
+   "merke": "Ask for the structure, and check it against the page.",
+   "bild": false
+  },
+  {
+   "n": 8,
+   "layout": "statement",
+   "kicker": "Prompting",
+   "titel": "Ask a precise question about the image",
+   "items": [
+    {
+     "kopf": "Rule",
+     "text": "Ask for named fields, such as supplier, date, and total, and say what to do when a field is unreadable. A question like what is in this image invites a long description and a guess."
+    }
+   ],
+   "merke": "Unreadable must be an allowed answer.",
+   "bild": false
+  },
+  {
+   "n": 9,
+   "layout": "code",
+   "kicker": "With code",
+   "titel": "Send one image and check the total",
+   "code": "node lab/receipt_read.js --dry-run\nnode lab/receipt_read.js --image my-receipt.jpg",
+   "items": [
+    {
+     "kopf": "Dry run",
+     "text": "Shows the request summary and the fields it asks for. No key, no image needed."
+    },
+    {
+     "kopf": "Live run",
+     "text": "Sends your own image to a hosted model endpoint (a free tier may be available), once you enter your key. Scale the image down to a small file first. Check the size limit of your endpoint before you upload."
+    },
+    {
+     "kopf": "Cross check",
+     "text": "The script adds the line items and compares them with the stated total."
+    }
+   ],
+   "merke": "Use your own image only, and only with data you may process.",
+   "bild": false
+  },
+  {
+   "n": 10,
+   "layout": "kacheln",
+   "kicker": "Typical errors",
+   "titel": "Four errors to expect",
+   "items": [
+    {
+     "kopf": "Similar characters",
+     "text": "Zero and the letter O, or one and the letter l, get swapped."
+    },
+    {
+     "kopf": "Plausible invention",
+     "text": "A missing digit is filled with a likely one."
+    },
+    {
+     "kopf": "Wrong row",
+     "text": "A value is read from the neighboring line of a table."
+    },
+    {
+     "kopf": "Missing part",
+     "text": "The bottom of the page is cut off and nobody notices."
+    }
+   ],
+   "merke": "Plausible is not the same as correct.",
+   "bild": false
+  },
+  {
+   "n": 11,
+   "layout": "bildkarten",
+   "kicker": "Pitfall",
+   "titel": "Pitfall: the smooth wrong number",
+   "items": [
+    {
+     "kopf": "What happens",
+     "text": "The total reads as a clean number that looks right, but the scan shows a different one."
+    },
+    {
+     "kopf": "Check",
+     "text": "Compare the number with the image yourself, at least for totals and dates."
+    },
+    {
+     "kopf": "Rule",
+     "text": "Numbers that drive money or decisions always get a second look."
+    }
+   ],
+   "merke": "Money and dates always get a human look.",
+   "bild": false
+  },
+  {
+   "n": 12,
+   "layout": "kacheln",
+   "kicker": "Cross checks",
+   "titel": "Checks a program can run",
+   "items": [
+    {
+     "kopf": "Sum",
+     "text": "Line items must add up to the total."
+    },
+    {
+     "kopf": "Format",
+     "text": "A date must be a real date, and an amount must be a number."
+    },
+    {
+     "kopf": "Range",
+     "text": "A value far outside the usual range is flagged."
+    },
+    {
+     "kopf": "Repeat",
+     "text": "The same document read twice should give the same result."
+    }
+   ],
+   "merke": "Rules catch what a reader cannot see in the output.",
+   "bild": false
+  },
+  {
+   "n": 13,
+   "layout": "vergleich",
+   "kicker": "Document questions",
+   "titel": "Questions about a page",
+   "items": [
+    {
+     "kopf": "Extraction",
+     "text": "Pull out fields into a table.",
+     "punkte": [
+      "Countable",
+      "Needs a schema"
+     ]
+    },
+    {
+     "kopf": "Question answering",
+     "text": "Ask a question, such as when a contract expires.",
+     "punkte": [
+      "Flexible",
+      "Answer needs a page reference"
+     ]
+    }
+   ],
+   "merke": "Ask for the page or field the answer comes from.",
+   "bild": false
+  },
+  {
+   "n": 14,
+   "layout": "statement",
+   "kicker": "Privacy",
+   "titel": "Scans contain personal data",
+   "items": [
+    {
+     "kopf": "Rule",
+     "text": "Scans of ID cards, contracts, and medical notes contain personal data. Use invented documents for practice. For real documents, check whether the tool may process them, and blur or remove what is not needed. When you send an image to a model endpoint, the image leaves your computer."
+    }
+   ],
+   "merke": "Practice with invented documents only.",
+   "bild": false
+  },
+  {
+   "n": 15,
+   "layout": "kacheln",
+   "kicker": "Accessibility",
+   "titel": "Another use: reading aloud",
+   "items": [
+    {
+     "kopf": "Screen readers",
+     "text": "Scanned pages without text cannot be read by a screen reader. OCR makes them readable."
+    },
+    {
+     "kopf": "Alt text",
+     "text": "A short description of a picture helps people who cannot see it. Check that it does not invent details."
+    },
+    {
+     "kopf": "Structure",
+     "text": "Headings and reading order matter as much as the words."
+    }
+   ],
+   "merke": "Structure makes text usable, not only readable.",
+   "bild": false
+  },
+  {
+   "n": 16,
+   "layout": "schritte",
+   "kicker": "Workflow",
+   "titel": "Scan, read, check, store",
+   "items": [
+    {
+     "kopf": "1 Scan",
+     "text": "One document per file, with a clear ID."
+    },
+    {
+     "kopf": "2 Read",
+     "text": "Ask for a fixed set of fields, and unreadable as an option."
+    },
+    {
+     "kopf": "3 Check",
+     "text": "Run the sum and date rules, and look at flagged rows."
+    },
+    {
+     "kopf": "4 Store",
+     "text": "Keep the source image next to the extracted row."
+    }
+   ],
+   "merke": "Keep the source next to every extracted value.",
+   "bild": false
+  },
+  {
+   "n": 17,
+   "layout": "tabelle",
+   "kicker": "Practice task 1",
+   "titel": "Test three image qualities",
+   "spalten": [
+    "Step",
+    "What to do"
+   ],
+   "items": [
+    {
+     "kopf": "Prepare",
+     "text": "Take one invented document, three photos: sharp, slightly blurred, and at an angle."
+    },
+    {
+     "kopf": "Read",
+     "text": "Run the same prompt on each photo."
+    },
+    {
+     "kopf": "Compare",
+     "text": "Note which fields survive and which do not."
+    }
+   ],
+   "merke": "The same document, three qualities: the difference teaches you the rule.",
+   "bild": false
+  },
+  {
+   "n": 18,
+   "layout": "statement",
+   "kicker": "Practice task 2",
+   "titel": "Find the layout error",
+   "items": [
+    {
+     "kopf": "Task",
+     "text": "Take a document with a table and two columns. Read it once as plain text and once with a field request. Write down one value that ended up in the wrong place, and the rule that would catch it."
+    }
+   ],
+   "merke": "Every layout error you find becomes a rule.",
+   "bild": false
+  },
+  {
+   "n": 19,
+   "layout": "bildkarten",
+   "kicker": "Pitfall",
+   "titel": "Pitfall: the missing page",
+   "items": [
+    {
+     "kopf": "What happens",
+     "text": "A multi-page PDF is sent as one image, or only the first page is read. The output looks complete."
+    },
+    {
+     "kopf": "Check",
+     "text": "Count the pages in the input and the pages in the output. The lab reads single .jpg or .png images, not PDF pages."
+    },
+    {
+     "kopf": "Rule",
+     "text": "Every page is accounted for, or the document is marked incomplete."
+    }
+   ],
+   "merke": "Count pages before you count fields.",
+   "bild": false
+  },
+  {
+   "n": 20,
+   "layout": "statement",
+   "kicker": "Summary",
+   "titel": "Read, structure, check",
+   "items": [
+    {
+     "kopf": "Take away",
+     "text": "A vision model can read images and scans, but image quality and layout decide much of the result. Ask for named fields, allow unreadable, check sums and dates, and keep the source next to every value. Money and dates always get a human look."
+    }
+   ],
+   "merke": "Reading is a skill you verify, not a feature you trust.",
+   "bild": false
+  }
+ ]
+}
