@@ -1,0 +1,59 @@
+[Folie 1]
+This module is about six practical recipes from the public Mistral cookbook. We do not copy the notebooks; we explain the ideas in our own words. You will see prompting, function calling, embeddings, retrieval, reading documents and extracting data. You need no programming background to follow the logic. Each recipe comes with a small exercise you can do on paper. You can pause after any recipe.
+
+[Folie 2]
+Here is the overview. The first two recipes are about prompting and function calling, which shape what the model does with text and tools. Recipes three and four cover embeddings and retrieval augmented generation, which find the right text before the model answers. Recipes five and six are about documents: reading PDFs and pulling structured data out of them. Each recipe is a pattern you can test on your own material.
+
+[Folie 3]
+Recipe one is prompting. The cookbook shows four everyday jobs. Classification sorts a message into your own categories. Summarising turns a long essay into a short report with questions and answers. Personalising writes a reply that fits one particular customer. Structuring uses clear instructions, examples and delimiters. A good prompt says what to do, with which material, and in which form. The cookbook itself is licensed under the MIT licence, which lets us build on the ideas with credit.
+
+[Folie 4]
+Three prompt tricks carry over to almost any task. Few-shot examples show the model two or three sample answers, so it copies the pattern. Delimiters mark the user text clearly, so it does not mix with your instructions. Step-by-step requests ask for facts first and conclusions second. The cookbook also tests an off-topic question, such as a question about the weather, to see whether the bot declines it. Test every prompt with a question it should refuse.
+
+[Folie 5]
+Recipe two is function calling, in four steps. First, you describe the tools: each function gets a name, a description and parameters in a schema. Second, the model picks a function and fills in the arguments, but it does not run anything itself. Third, your own code runs the function and sends the result back. Fourth, the model turns that result into a reply for the user. The model decides what to call; your system does the calling.
+
+[Folie 6]
+This table shows who does what. You define the tools. The model chooses the function based on the question. Your code runs the function against your own data, for example a payment table. The model writes the final answer from the returned result. The key point is that only your code touches your data. The model sees only what you send back, which keeps control where it belongs.
+
+[Folie 7]
+Recipe three is about embeddings. An embedding turns a text into a list of numbers. The example in the notebook uses one thousand twenty-four values for each text. Texts with similar meaning sit close together in that space. The notebook's vectors have length one, so cosine similarity, dot product and Euclidean distance rank the results in the same order. Embeddings measure closeness of meaning, not whether something is true. Think of the numbers as coordinates, and the meaning as the place they point to.
+
+[Folie 8]
+The notebook shows two uses. The first is similarity search: you compare a reference sentence with a list of sentences and rank them by distance. The second is paraphrase detection: you look for sentence pairs that say the same thing in other words. Two rules matter here. Use the same embedding model for storing and for querying. And treat a small distance as a hint, not as proof. Rank first, then decide with your own eyes.
+
+[Folie 9]
+Embedding models and chat models do different jobs. An embedding model returns vectors, not an answer. It is good for search and matching, and its output is a list of numbers. A chat model writes a readable answer from your input. It is good for summaries and replies, but it needs good context to be right. Often you need both: find with embeddings, then write with a chat model.
+
+[Folie 10]
+Recipe four is retrieval augmented generation, in four steps. First, split the document into chunks; the notebook uses pieces of two thousand forty-eight characters. Second, turn each chunk into a vector and store the vectors in an index. Third, embed the question and find the closest chunks. Fourth, send the question and the found chunks to a chat model, and ask for an answer based on them. RAG means finding first and writing second.
+
+[Folie 11]
+Four choices decide the quality of a RAG system. Chunk size matters: smaller chunks often match a question more precisely, while large chunks carry filler text. Overlap lets neighbouring chunks share a little text, so a sentence at a cut is not lost. The vector store should match your needs for speed, scale and cloud management. The notebook also mentions a method called HyDE, which embeds a hypothetical answer when the question fits the text poorly. Tune these with real questions, not guesses.
+
+[Folie 12]
+The model should answer from what was found, and nothing else. If nothing relevant turns up, the honest answer is that the document does not say. Your check is simple. For two or three answers, open the source chunk and compare the wording. RAG is only as good as the chunks it finds. If the retrieval is weak, the best writing in the world cannot fix the answer. It is a good habit to write down which chunk supports which statement in your answer.
+
+[Folie 13]
+Recipe five is reading a PDF from a link. First, put the document URL into your request. The notebook uses a pattern to find links in the text, and it assumes PDF files for simplicity. Second, the built-in OCR service turns the pages into text and markdown. Third, the model answers using that extracted text. Fourth, keep the message list, so that follow-up questions still refer to the same document. Reading a document is a step of its own, separate from answering about it.
+
+[Folie 14]
+A second variant shows OCR as a tool. The chat model first decides whether a message contains a link that needs reading. If it does, it calls an open-URL tool. That function runs OCR on the PDF or photo and returns the text. The model then answers with this text in front of it. The example handles PDFs and photos only; any other file type you add yourself. Tools let a plain chat model read files it cannot see by itself.
+
+[Folie 15]
+Recipe six turns documents into data using annotations. A document annotation gives one structured result for the whole document, based on a schema that you define. A box annotation describes one region, such as a chart or a figure. The notebook also shows word confidence: it colours words red below sixty percent, orange up to eighty and yellow up to ninety-five. The schema decides what you get back, so write it carefully.
+
+[Folie 16]
+Extracting data follows four steps. Define the fields you need, such as dates, names and totals. Run OCR on the PDF, either encoded or as a link. Pass your schema with the request, so the result comes back in that shape. Finally, compare the extracted values with the source page before you use them. Structured output is only as good as its check. Do not skip the check, even if the output looks neat and complete.
+
+[Folie 17]
+Before you trust extracted data, run four checks. First, a spot check: compare five random fields with the page. Second, look at words with low confidence scores first. Third, add up the line items and compare the sum with the stated total. Fourth, keep a link to the page and the region each value came from. Extraction saves typing, but it does not save checking. A table that looks tidy can still hide a wrong value, so the check is not optional.
+
+[Folie 18]
+Choosing between prompting and function calling is simple. Prompting is text in and text out; the model uses only what is in the prompt. It is good for classifying, summarising and replies, and needs no outside data. Function calling lets the model ask your code for data or actions. It is good for live status or lookups, and your code stays in control of execution. Add a tool only when the answer lives outside the prompt.
+
+[Folie 19]
+Four working habits help with every recipe. Start small: run a recipe on five examples before you scale up. Protect your keys: store the API key in an environment variable, never in code or in a shared file. Log inputs and outputs, because you need them to find out why an answer changed. And read the current documentation, since limits, prices and model options change over time. Keep these habits in a short note, so they stay with you after this module.
+
+[Folie 20]
+Your next step has three parts. The lab is a paper exercise with five of your own messages or texts. The self-test has six questions that check the key ideas of all six recipes. The cheat sheet is one page to keep next to your work. Practise the pattern on your own material, not only on the examples. That is where you learn what the recipes really do. Take your time with each part.

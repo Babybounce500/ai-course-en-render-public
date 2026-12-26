@@ -1,0 +1,508 @@
+{
+ "modul": 170,
+ "titel": "Six practical recipes from the Mistral cookbook",
+ "theme": "blau",
+ "slides": [
+  {
+   "n": 1,
+   "layout": "titel",
+   "kicker": "Module 170 - Cookbook handbook Mistral",
+   "titel": "Six practical recipes from the Mistral cookbook",
+   "unter": "Prompts, tools, embeddings, search and documents, explained in our own words.",
+   "pills": [
+    "Prompting",
+    "Tools",
+    "Search",
+    "Documents"
+   ],
+   "merke": "",
+   "bild": true
+  },
+  {
+   "n": 2,
+   "layout": "statement",
+   "kicker": "Overview",
+   "titel": "Six recipes, one path from question to answer",
+   "items": [
+    {
+     "kopf": "Recipes 1 and 2",
+     "text": "Prompting and function calling: how you steer what the model does with text and tools."
+    },
+    {
+     "kopf": "Recipes 3 and 4",
+     "text": "Embeddings and RAG: how you find the right text before the model answers."
+    },
+    {
+     "kopf": "Recipes 5 and 6",
+     "text": "Documents: how you read PDFs and pull structured data out of them."
+    }
+   ],
+   "merke": "Each recipe is a pattern you can test on your own material.",
+   "bild": false
+  },
+  {
+   "n": 3,
+   "layout": "schritte",
+   "kicker": "Recipe 1",
+   "titel": "Prompting covers four everyday jobs",
+   "items": [
+    {
+     "kopf": "Classify",
+     "text": "Sort a message into one of your own categories."
+    },
+    {
+     "kopf": "Summarise",
+     "text": "Turn a long text into a short report with questions and answers."
+    },
+    {
+     "kopf": "Personalise",
+     "text": "Write a reply that fits the question of one particular customer."
+    },
+    {
+     "kopf": "Structure",
+     "text": "Use clear instructions, examples and delimiters in every prompt."
+    }
+   ],
+   "merke": "A good prompt says what to do, with which material, and in which form.",
+   "bild": false
+  },
+  {
+   "n": 4,
+   "layout": "kacheln",
+   "kicker": "Recipe 1",
+   "titel": "Three prompt tricks that carry over to any task",
+   "items": [
+    {
+     "kopf": "Few-shot examples",
+     "text": "Show two or three example answers so the model copies the pattern."
+    },
+    {
+     "kopf": "Delimiters",
+     "text": "Mark the user text clearly, for example with quotes or tags, so it does not mix with your instructions."
+    },
+    {
+     "kopf": "Step by step",
+     "text": "Ask for small steps: first the facts, then the conclusion."
+    },
+    {
+     "kopf": "Off-topic test",
+     "text": "Send a question outside the scope and check that the bot declines it."
+    }
+   ],
+   "merke": "Test every prompt with a question it should refuse.",
+   "bild": false
+  },
+  {
+   "n": 5,
+   "layout": "schritte",
+   "kicker": "Recipe 2",
+   "titel": "Function calling in four steps",
+   "items": [
+    {
+     "kopf": "Describe the tools",
+     "text": "You list the functions with a name, a description and parameters in a schema."
+    },
+    {
+     "kopf": "Model proposes a call",
+     "text": "The model picks a function and fills in the arguments, but does not run it."
+    },
+    {
+     "kopf": "Your code runs it",
+     "text": "Your program executes the function and sends the result back."
+    },
+    {
+     "kopf": "Model answers",
+     "text": "The model turns the result into a reply for the user."
+    }
+   ],
+   "merke": "The model decides what to call; your system does the calling.",
+   "bild": false
+  },
+  {
+   "n": 6,
+   "layout": "tabelle",
+   "kicker": "Recipe 2",
+   "titel": "Who does what in a function call",
+   "spalten": [
+    "Step",
+    "Who does it"
+   ],
+   "items": [
+    {
+     "kopf": "Define tools",
+     "text": "You, as a schema with name, description and parameters."
+    },
+    {
+     "kopf": "Choose function",
+     "text": "The model, based on the user's question."
+    },
+    {
+     "kopf": "Run function",
+     "text": "Your code, against your own data, such as a payment table."
+    },
+    {
+     "kopf": "Final answer",
+     "text": "The model, using the returned result."
+    }
+   ],
+   "merke": "Only your code touches your data; the model sees only what you send back.",
+   "bild": false
+  },
+  {
+   "n": 7,
+   "layout": "statement",
+   "kicker": "Recipe 3",
+   "titel": "Embeddings turn meaning into numbers",
+   "items": [
+    {
+     "kopf": "Vector",
+     "text": "Each text becomes a list of numbers; the notebook example uses 1024 values per text."
+    },
+    {
+     "kopf": "Distance",
+     "text": "Texts with similar meaning lie close together in that space."
+    },
+    {
+     "kopf": "Normalised",
+     "text": "The notebook's vectors have length one, so cosine similarity, dot product and Euclidean distance rank results the same way."
+    }
+   ],
+   "merke": "Embeddings measure closeness of meaning, not truth.",
+   "bild": false
+  },
+  {
+   "n": 8,
+   "layout": "kacheln",
+   "kicker": "Recipe 3",
+   "titel": "Two uses from the notebook",
+   "items": [
+    {
+     "kopf": "Similarity search",
+     "text": "Compare a reference sentence with a list of sentences and rank them by distance."
+    },
+    {
+     "kopf": "Paraphrase detection",
+     "text": "Find sentence pairs that say the same thing in other words."
+    },
+    {
+     "kopf": "Same model on both sides",
+     "text": "Store and query with the same embedding model, or the distances mean little."
+    },
+    {
+     "kopf": "Reading the scores",
+     "text": "A small distance is a hint, not proof; check the top results yourself."
+    }
+   ],
+   "merke": "Rank first, then decide with your own eyes.",
+   "bild": false
+  },
+  {
+   "n": 9,
+   "layout": "vergleich",
+   "kicker": "Recipe 3",
+   "titel": "Embedding model or chat model?",
+   "items": [
+    {
+     "kopf": "Embedding model",
+     "text": "Returns vectors, not an answer.",
+     "punkte": [
+      "Good for search and matching",
+      "Output is a list of numbers"
+     ]
+    },
+    {
+     "kopf": "Chat model",
+     "text": "Writes a readable answer from your input.",
+     "punkte": [
+      "Good for summaries and replies",
+      "Needs good context to be right"
+     ]
+    }
+   ],
+   "merke": "Often you need both: find with embeddings, write with a chat model.",
+   "bild": false
+  },
+  {
+   "n": 10,
+   "layout": "schritte",
+   "kicker": "Recipe 4",
+   "titel": "RAG in four steps",
+   "items": [
+    {
+     "kopf": "Split",
+     "text": "Cut the document into chunks; the notebook uses chunks of 2048 characters."
+    },
+    {
+     "kopf": "Embed and store",
+     "text": "Turn each chunk into a vector and keep the vectors in an index."
+    },
+    {
+     "kopf": "Retrieve",
+     "text": "Embed the question, then find the closest chunks."
+    },
+    {
+     "kopf": "Answer",
+     "text": "Send the question and the found chunks to a chat model and ask for an answer based on them."
+    }
+   ],
+   "merke": "RAG means finding first, writing second.",
+   "bild": false
+  },
+  {
+   "n": 11,
+   "layout": "kacheln",
+   "kicker": "Recipe 4",
+   "titel": "Four choices that decide quality",
+   "items": [
+    {
+     "kopf": "Chunk size",
+     "text": "Smaller chunks often match a question more precisely; large ones carry filler text."
+    },
+    {
+     "kopf": "Overlap",
+     "text": "Neighbouring chunks can share some text, so a sentence at a cut is not lost."
+    },
+    {
+     "kopf": "Vector store",
+     "text": "Choose by speed, scale, cloud management and open or closed source."
+    },
+    {
+     "kopf": "Question wording",
+     "text": "The notebook mentions HyDE: embed a hypothetical answer when the question matches the text poorly."
+    }
+   ],
+   "merke": "Tune chunks and retrieval with real questions, not guesses.",
+   "bild": false
+  },
+  {
+   "n": 12,
+   "layout": "statement",
+   "kicker": "Recipe 4",
+   "titel": "The model answers from what was found",
+   "items": [
+    {
+     "kopf": "Found text",
+     "text": "The retrieved chunks are the only source the answer should use."
+    },
+    {
+     "kopf": "Missing text",
+     "text": "If nothing relevant is found, the honest answer is that the document does not say."
+    },
+    {
+     "kopf": "Your check",
+     "text": "Open the source chunk for two or three answers and compare."
+    }
+   ],
+   "merke": "RAG is only as good as the chunks it finds.",
+   "bild": false
+  },
+  {
+   "n": 13,
+   "layout": "schritte",
+   "kicker": "Recipe 5",
+   "titel": "Reading a PDF from a link",
+   "items": [
+    {
+     "kopf": "Put the link in",
+     "text": "Add the document URL to your request; the notebook uses a pattern to find links in the text."
+    },
+    {
+     "kopf": "Built-in OCR",
+     "text": "The service turns the pages into text and markdown."
+    },
+    {
+     "kopf": "Answer from text",
+     "text": "The model answers using the extracted text."
+    },
+    {
+     "kopf": "Follow-up questions",
+     "text": "Keep the message list, so follow-up questions use the same document."
+    }
+   ],
+   "merke": "Reading a document is a separate step from answering about it.",
+   "bild": false
+  },
+  {
+   "n": 14,
+   "layout": "kacheln",
+   "kicker": "Recipe 5",
+   "titel": "OCR as a tool for any chat model",
+   "items": [
+    {
+     "kopf": "Decide",
+     "text": "The chat model checks whether a message contains a link that needs reading."
+    },
+    {
+     "kopf": "Open-URL tool",
+     "text": "A function runs OCR on the PDF or image and returns the text."
+    },
+    {
+     "kopf": "Answer",
+     "text": "The model answers with that text in front of it."
+    },
+    {
+     "kopf": "Limits",
+     "text": "The example handles PDFs and photos only; other file types you add yourself."
+    }
+   ],
+   "merke": "Tools let a plain chat model read files it cannot see by itself.",
+   "bild": false
+  },
+  {
+   "n": 15,
+   "layout": "tabelle",
+   "kicker": "Recipe 6",
+   "titel": "Annotations turn documents into data",
+   "spalten": [
+    "Annotation",
+    "What it returns"
+   ],
+   "items": [
+    {
+     "kopf": "Document annotation",
+     "text": "One structured result for the whole document, based on a schema you define."
+    },
+    {
+     "kopf": "Box annotation",
+     "text": "A description for one region, such as a chart or figure."
+    },
+    {
+     "kopf": "Word confidence",
+     "text": "Scores per word; the notebook colours words red below 60 percent, orange up to 80, yellow up to 95."
+    },
+    {
+     "kopf": "Your schema",
+     "text": "The fields you need, with names and types, written by you."
+    }
+   ],
+   "merke": "The schema decides what you get back.",
+   "bild": false
+  },
+  {
+   "n": 16,
+   "layout": "schritte",
+   "kicker": "Recipe 6",
+   "titel": "Extract data in four steps",
+   "items": [
+    {
+     "kopf": "Define fields",
+     "text": "List the fields you need, such as dates, names and totals."
+    },
+    {
+     "kopf": "Run OCR",
+     "text": "Send the PDF, either encoded or as a link."
+    },
+    {
+     "kopf": "Request annotation",
+     "text": "Pass your schema so the result comes back in that shape."
+    },
+    {
+     "kopf": "Check",
+     "text": "Compare the extracted values with the source page before you use them."
+    }
+   ],
+   "merke": "Structured output is only as good as its check.",
+   "bild": false
+  },
+  {
+   "n": 17,
+   "layout": "kacheln",
+   "kicker": "Recipe 6",
+   "titel": "Four checks before you trust extracted data",
+   "items": [
+    {
+     "kopf": "Spot check",
+     "text": "Compare five random fields with the page."
+    },
+    {
+     "kopf": "Low confidence",
+     "text": "Look at words with low scores first."
+    },
+    {
+     "kopf": "Totals",
+     "text": "Add up the line items and compare them with the stated total."
+    },
+    {
+     "kopf": "Source",
+     "text": "Keep a link to the page and the region each value came from."
+    }
+   ],
+   "merke": "Extraction saves typing, not checking.",
+   "bild": false
+  },
+  {
+   "n": 18,
+   "layout": "vergleich",
+   "kicker": "Choosing",
+   "titel": "Prompting or function calling?",
+   "items": [
+    {
+     "kopf": "Prompting",
+     "text": "Text in, text out; the model uses only what is in the prompt.",
+     "punkte": [
+      "Good for classifying, summarising, replies",
+      "No outside data needed"
+     ]
+    },
+    {
+     "kopf": "Function calling",
+     "text": "The model asks your code for data or actions.",
+     "punkte": [
+      "Good for live status or lookups",
+      "Your code stays in control of execution"
+     ]
+    }
+   ],
+   "merke": "Add a tool only when the answer lives outside the prompt.",
+   "bild": false
+  },
+  {
+   "n": 19,
+   "layout": "kacheln",
+   "kicker": "Working habits",
+   "titel": "Four working habits for any recipe",
+   "items": [
+    {
+     "kopf": "Start small",
+     "text": "Run each recipe on five examples before you scale up."
+    },
+    {
+     "kopf": "Protect keys",
+     "text": "Store the API key in an environment variable, never in code or in a shared file."
+    },
+    {
+     "kopf": "Log inputs and outputs",
+     "text": "You need them to find out why an answer changed."
+    },
+    {
+     "kopf": "Read current docs",
+     "text": "Limits, prices and model options change; check the current documentation."
+    }
+   ],
+   "merke": "Test, log, and check the current documentation.",
+   "bild": false
+  },
+  {
+   "n": 20,
+   "layout": "statement",
+   "kicker": "Next step",
+   "titel": "Do the lab, then the self-test",
+   "items": [
+    {
+     "kopf": "Lab",
+     "text": "Work through the paper exercise with five of your own messages or texts."
+    },
+    {
+     "kopf": "Self-test",
+     "text": "Six questions check the key ideas of all six recipes."
+    },
+    {
+     "kopf": "Cheat sheet",
+     "text": "One page to keep next to your work."
+    }
+   ],
+   "merke": "Practise the pattern on your own material.",
+   "bild": false
+  }
+ ]
+}
