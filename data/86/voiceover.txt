@@ -1,0 +1,75 @@
+[Folie 1]
+Welcome to the deep dive on Kimi Code and Qwen Code. Two coding agents that work in the terminal and in V S Code. We go through four parts: Understanding, Staying Safe, Extending, and Working. At the end, you will have a checklist for a safe start.
+
+[Folie 2]
+Both agents follow the same approach. They understand the task, call tools, read the result, and plan the next step. What they are really allowed to do is decided by approvals, hooks, and the sandbox. Instructions alone are just requests.
+
+[Folie 3]
+Part one: Understanding. Installation, sign-in, interfaces, and costs.
+
+[Folie 4]
+Both agents work directly in the project folder. You describe the goal, the agent reads files, calls tools, and runs commands. What it may do depends on your approvals and settings. That includes the terminal, V S Code, skills, MCP, hooks, and sub-agents.
+
+[Folie 5]
+Here is the comparison at a glance. Kimi Code comes from Moonshot AI, Qwen Code from Alibaba. Kimi starts with slash login, Qwen with slash auth. Kimi bills through a membership or a separate API, Qwen through a subscription, a Coding Plan, or the standard API. What's special about Kimi is video input and its plugin ecosystem. For Qwen, it's provider freedom and agent teams.
+
+[Folie 6]
+Both run in the terminal. For V S Code, Kimi has an official extension, while Qwen offers its companion as a preview. Kimi also talks to Zed and JetBrains through the Agent Client Protocol. Qwen ships with desktop, web, daemon, and SDKs. And Qwen can also use local models and your own providers, while Kimi is billed through its cloud.
+
+[Folie 7]
+Important before installation: both download a script from the internet and run it with irm and iex. Read the URL and the contents before you run it. Qwen Code also goes through npm, which requires Node.js twenty-two or newer.
+
+[Folie 8]
+Here's how to start both. With Kimi Code, you run the installation script in PowerShell, start kimi in the project folder, and sign in with slash login, using Kimi OAuth or an API key. With Qwen Code, you start qwen and use slash auth to choose your subscription, the cloud, a provider, or local models. The exact commands are on the slide.
+
+[Folie 9]
+What does it cost? Kimi offers the plans Plus, Pro, Max, and Ultra, roughly fifteen to one hundred ninety-nine U S dollars a month, depending on billing. On top of that comes the separate API, billed by usage. For Qwen, there is the Plus or Pro subscription. The Coding Plan Pro costs fifty U S dollars a month, and the standard API is billed by model and region. Local models and your own providers work without a subscription.
+
+[Folie 10]
+Part two: Staying Safe. This is what decides how safely you work with both agents.
+
+[Folie 11]
+The protection mechanisms compared. Both agents know hooks and sub-agents. Kimi uses lifecycle hooks for approvals, while Qwen comes with approval modes and sandboxing. For sub-agents, Kimi works in parallel with coder, explore, and plan, while Qwen uses agent teams and isolated worktrees. In V S Code, you check changes with Kimi in the native diff view, and with Qwen using diff and auto-accept.
+
+[Folie 12]
+Here's how to start safely. Begin in a test project with a test account. Check installation scripts, plugins, and MCP servers at the source. Set the approvals so they ask first. And always review changes yourself in the diff view. Avoid API keys in chats or logs, auto-accept with unreviewed code, and a first start with production data.
+
+[Folie 13]
+Hooks are programs that the agent itself starts at fixed points in time. Kimi offers lifecycle hooks for approvals and automation. Qwen has hooks alongside MCP and L S P. Which events exist and whether a hook can block is in the respective documentation. Check that for your version.
+
+[Folie 14]
+Sessions and local data. With Kimi Code, configuration, session history, and logs are stored locally in your user folder. With slash sessions, you pick a session to continue. Slash compact shrinks the context, and slash fork branches off a copy. Qwen Code offers sessions across terminal, desktop, web, and V S Code. Check the documentation to see where Qwen stores its data.
+
+[Folie 15]
+Hooks, skills, and plugins run with your full permissions. Read every hook, skill, and MCP server in an unfamiliar project before you trust the folder. Use auto-accept and auto-approve only with trusted code. And check the data flow to the provider and the privacy notice before you use it for real work.
+
+[Folie 16]
+Part three: Extending. Video, plugins, agent teams, and local models.
+
+[Folie 17]
+Kimi Code brings its own plugin ecosystem. You can add screen recordings or demo clips to the chat and have them analyzed. You install skills and plugins from a marketplace or GitHub, and you can have the trust level displayed. With slash MCP config, you add servers within the conversation. And the sub-agents coder, explore, and plan work in parallel.
+
+[Folie 18]
+Qwen Code is open and versatile. Agent teams and isolated worktrees help with parallel work. Skills and auto-memory load project information automatically. MCP, hooks, and L S P connect tools and code navigation. Browser use, plan mode, approval modes, and sandboxing round out the package. Qwen was originally based on the Gemini CLI.
+
+[Folie 19]
+Extending without risk. For skills, check where they come from and what they contain. For MCP servers, check their permissions and credentials. For hooks, check the code, because it runs with your permissions. For plugins, check the trust level and the scripts they include. Connect only what the task really needs. Officially curated does not mean risk-free.
+
+[Folie 20]
+A few commands for everyday use. In Kimi, you add servers with slash MCP config and authenticate them in the conversation. With slash sessions, you continue a session. In Qwen, you choose your account or provider with slash auth. In both agents, type a slash, and the menu shows what your version can do.
+
+[Folie 21]
+Part four: Working. V S Code, costs, and choosing safely.
+
+[Folie 22]
+In V S Code, there are two extensions. The official Kimi extension is free and uses the native diff view. It shares configuration, login, and sessions with the C L I through a shared environment variable. The Qwen companion is a preview with diff, auto-accept, and parallel sessions. Do not open the same session in the terminal and in the editor at the same time.
+
+[Folie 23]
+Watch out for quotas. Kimi Membership uses a shared credit pool, and usage is measured in tokens. On Plus and higher plans, there is a rolling five-hour limit, and unused credits expire. The Qwen Coding Plan counts actual model calls, not prompts. Quotas reset every five hours, weekly, and monthly. A simple task can use five to ten calls, and a complex one thirty or more.
+
+[Folie 24]
+Which agent suits you? Choose Kimi Code if you use a membership or a separate API, need video input, plugins, and hooks, and work with the official V S Code extension. Choose Qwen Code if open source, multiple providers, local models, agent teams, and several interfaces matter to you. Both are coding agents, not automatically safe automations.
+
+[Folie 25]
+Last, the checklist. Start only in a test project with a test account. Check scripts, plugins, and servers at the source. Never put API keys into chats or logs. Keep approvals set to ask, and use auto-accept only with trusted code. Check the data flow and the privacy notice. And check every result yourself. Thanks for listening.
+

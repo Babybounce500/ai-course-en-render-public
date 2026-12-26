@@ -1,0 +1,619 @@
+{
+ "modul": 86,
+ "titel": "Kimi Code and Qwen Code Deep Dive",
+ "theme": "violett",
+ "slides": [
+  {
+   "n": 1,
+   "layout": "titel",
+   "kicker": "Deep dive",
+   "titel": "Kimi Code and Qwen Code",
+   "unter": "Two coding agents that work in the terminal and in VS Code.",
+   "pills": [
+    "Understanding",
+    "Staying Safe",
+    "Extending",
+    "Working"
+   ],
+   "merke": "",
+   "bild": false
+  },
+  {
+   "n": 2,
+   "layout": "schritte",
+   "kicker": "How they work",
+   "titel": "More than a chat with file access",
+   "items": [
+    {
+     "kopf": "Understand",
+     "text": "They understand the task."
+    },
+    {
+     "kopf": "Call tools",
+     "text": "They call tools and read the result."
+    },
+    {
+     "kopf": "Plan",
+     "text": "They plan the next step."
+    },
+    {
+     "kopf": "Limits",
+     "text": "What they may really do is decided by approvals, hooks, and the sandbox."
+    },
+    {
+     "kopf": "Just requests",
+     "text": "Instructions alone are just requests."
+    }
+   ],
+   "merke": "Only approvals, hooks, and the sandbox enforce what an agent may do.",
+   "bild": false
+  },
+  {
+   "n": 3,
+   "layout": "statement",
+   "kicker": "Part 1 of 4",
+   "titel": "Part 1: Understanding",
+   "items": [
+    {
+     "kopf": "Part one:",
+     "text": "Understanding. Installation, sign-in, interfaces, and costs."
+    }
+   ],
+   "merke": "Know how each agent is installed, signed in, and billed.",
+   "bild": false
+  },
+  {
+   "n": 4,
+   "layout": "kacheln",
+   "kicker": "Working folder",
+   "titel": "Both agents work in the project folder",
+   "items": [
+    {
+     "kopf": "Project folder",
+     "text": "Both agents work directly in the project folder."
+    },
+    {
+     "kopf": "Your goal",
+     "text": "You describe the goal. The agent reads files, calls tools, and runs commands."
+    },
+    {
+     "kopf": "Approvals",
+     "text": "What it may do depends on your approvals and settings."
+    },
+    {
+     "kopf": "Included",
+     "text": "That includes the terminal, VS Code, skills, MCP, hooks, and sub-agents."
+    }
+   ],
+   "merke": "Your approvals and settings decide what the agent may do.",
+   "bild": false
+  },
+  {
+   "n": 5,
+   "layout": "tabelle",
+   "kicker": "Comparison",
+   "titel": "At a glance",
+   "items": [
+    {
+     "kopf": "Origin",
+     "text": "Kimi Code comes from Moonshot AI. Qwen Code comes from Alibaba."
+    },
+    {
+     "kopf": "Sign-in",
+     "text": "Kimi starts with /login. Qwen starts with /auth."
+    },
+    {
+     "kopf": "Billing",
+     "text": "Kimi: membership or separate API. Qwen: subscription, Coding Plan, or standard API."
+    },
+    {
+     "kopf": "Strength",
+     "text": "Kimi: video input and its plugin ecosystem. Qwen: provider freedom and agent teams."
+    }
+   ],
+   "spalten": [
+    "Topic",
+    "Kimi Code and Qwen Code"
+   ],
+   "merke": "Kimi leans toward video and plugins, Qwen toward providers and teams.",
+   "bild": false
+  },
+  {
+   "n": 6,
+   "layout": "vergleich",
+   "kicker": "Interfaces",
+   "titel": "Interfaces at a glance",
+   "items": [
+    {
+     "kopf": "Kimi Code",
+     "text": "Runs in the terminal, with an official VS Code extension.",
+     "punkte": [
+      "Talks to Zed and JetBrains through the Agent Client Protocol",
+      "Billed through its cloud"
+     ]
+    },
+    {
+     "kopf": "Qwen Code",
+     "text": "Runs in the terminal, with a VS Code companion in preview.",
+     "punkte": [
+      "Desktop, web, daemon, and SDKs",
+      "Local models and your own providers"
+     ]
+    }
+   ],
+   "merke": "Check which surfaces each agent supports before you choose one.",
+   "bild": false
+  },
+  {
+   "n": 7,
+   "layout": "statement",
+   "kicker": "Before you install",
+   "titel": "Read installation scripts first",
+   "items": [
+    {
+     "kopf": "Before installing:",
+     "text": "Both download a script from the internet and run it with irm and iex. Read the URL and the contents before you run it."
+    }
+   ],
+   "merke": "Qwen Code also goes through npm and needs Node.js 22 or newer.",
+   "bild": false
+  },
+  {
+   "n": 8,
+   "layout": "code",
+   "kicker": "Getting started",
+   "titel": "Install and start",
+   "items": [
+    {
+     "kopf": "Kimi Code",
+     "text": "Run the installation script in PowerShell, then start kimi in the project folder."
+    },
+    {
+     "kopf": "Sign in",
+     "text": "Use /login with Kimi OAuth or an API key."
+    },
+    {
+     "kopf": "Qwen Code",
+     "text": "Start qwen, then use /auth to choose a subscription, the cloud, a provider, or local models."
+    }
+   ],
+   "code": "# Kimi Code: PowerShell, check the script first\nirm https://code.kimi.com/kimi-code/install.ps1 | iex\nkimi    # in the project folder, then type /login\n# Qwen Code: PowerShell, check the script first\n$u = \"https://qwen-code-assets.os-cn-hangzhou.aliyuncs.com/\" +\n     \"installation/install-qwen-standalone.ps1\"\nirm $u | iex\nqwen    # then type /auth",
+   "merke": "Start each agent in the project folder, then choose how it signs in.",
+   "bild": false
+  },
+  {
+   "n": 9,
+   "layout": "tabelle",
+   "kicker": "Costs",
+   "titel": "Costs in detail",
+   "items": [
+    {
+     "kopf": "Kimi plans",
+     "text": "Plus, Pro, Max, and Ultra, roughly 15 to 199 US dollars a month, depending on billing."
+    },
+    {
+     "kopf": "Kimi API",
+     "text": "The separate API is billed by usage."
+    },
+    {
+     "kopf": "Qwen plans",
+     "text": "Plus or Pro subscription."
+    },
+    {
+     "kopf": "Coding Plan Pro",
+     "text": "50 US dollars a month. The standard API is billed by model and region."
+    },
+    {
+     "kopf": "Local",
+     "text": "Local models and your own providers work without a subscription."
+    }
+   ],
+   "spalten": [
+    "Option",
+    "Cost"
+   ],
+   "merke": "Costs depend on the plan, the API, and how each one is billed.",
+   "bild": false
+  },
+  {
+   "n": 10,
+   "layout": "statement",
+   "kicker": "Part 2 of 4",
+   "titel": "Part 2: Staying Safe",
+   "items": [
+    {
+     "kopf": "Part two:",
+     "text": "Staying Safe. This is what decides how safely you work with both agents."
+    }
+   ],
+   "merke": "Approvals, hooks, and reviews decide how safely you work.",
+   "bild": false
+  },
+  {
+   "n": 11,
+   "layout": "tabelle",
+   "kicker": "Protection",
+   "titel": "Protection mechanisms compared",
+   "items": [
+    {
+     "kopf": "Approvals",
+     "text": "Kimi: lifecycle hooks for approvals. Qwen: approval modes and sandboxing."
+    },
+    {
+     "kopf": "Sub-agents",
+     "text": "Kimi: coder, explore, and plan in parallel. Qwen: agent teams and isolated worktrees."
+    },
+    {
+     "kopf": "Changes in VS Code",
+     "text": "Kimi: native diff view. Qwen: diff and auto-accept."
+    }
+   ],
+   "merke": "Both agents know hooks and sub-agents, but they differ in approvals.",
+   "bild": false,
+   "spalten": [
+    "Area",
+    "Kimi Code and Qwen Code"
+   ]
+  },
+  {
+   "n": 12,
+   "layout": "schritte",
+   "kicker": "Safe start",
+   "titel": "Starting safely, common mistakes",
+   "items": [
+    {
+     "kopf": "Test first",
+     "text": "Begin in a test project with a test account."
+    },
+    {
+     "kopf": "Check sources",
+     "text": "Check installation scripts, plugins, and MCP servers at the source."
+    },
+    {
+     "kopf": "Set approvals",
+     "text": "Set approvals so they ask first."
+    },
+    {
+     "kopf": "Review",
+     "text": "Always review changes yourself in the diff view."
+    },
+    {
+     "kopf": "Avoid",
+     "text": "Avoid API keys in chats or logs, auto-accept with unreviewed code, and a first start with production data."
+    }
+   ],
+   "merke": "Review every change yourself, and start with a test account.",
+   "bild": false
+  },
+  {
+   "n": 13,
+   "layout": "kacheln",
+   "kicker": "Hooks",
+   "titel": "Hooks: programs at fixed points in time",
+   "items": [
+    {
+     "kopf": "What they are",
+     "text": "Programs that the agent itself starts at fixed points in time."
+    },
+    {
+     "kopf": "Kimi Code",
+     "text": "Lifecycle hooks for approvals and automation."
+    },
+    {
+     "kopf": "Qwen Code",
+     "text": "Hooks alongside MCP and LSP."
+    }
+   ],
+   "merke": "Check which events exist and whether a hook can block, for your version.",
+   "bild": false
+  },
+  {
+   "n": 14,
+   "layout": "code",
+   "kicker": "Sessions",
+   "titel": "Sessions and local data",
+   "items": [
+    {
+     "kopf": "Local data",
+     "text": "With Kimi Code, configuration, session history, and logs are stored locally in your user folder."
+    },
+    {
+     "kopf": "Session commands",
+     "text": "With /sessions, you pick a session to continue. /compact shrinks the context, and /fork branches off a copy."
+    },
+    {
+     "kopf": "Qwen Code",
+     "text": "Sessions run across terminal, desktop, web, and VS Code. Check where it stores its data."
+    }
+   ],
+   "code": "# Kimi Code: default folder ~/.kimi-code/\n/sessions    # pick a session and continue it\n/compact     # shrink the context\n/fork        # branch off a copy of the session\n# Alternative path: KIMI_CODE_HOME",
+   "merke": "Kimi keeps its data locally, while Qwen's location needs checking.",
+   "bild": false
+  },
+  {
+   "n": 15,
+   "layout": "kacheln",
+   "kicker": "Full permissions",
+   "titel": "Hooks, skills, and plugins run with your permissions",
+   "items": [
+    {
+     "kopf": "Full rights",
+     "text": "Hooks, skills, and plugins run with your full permissions."
+    },
+    {
+     "kopf": "Read first",
+     "text": "Read every hook, skill, and MCP server in an unfamiliar project before you trust the folder."
+    },
+    {
+     "kopf": "Trusted code",
+     "text": "Use auto-accept and auto-approve only with trusted code."
+    },
+    {
+     "kopf": "Data flow",
+     "text": "Check the data flow to the provider and the privacy notice before real work."
+    }
+   ],
+   "merke": "Check each agent's data flow before you use it for real work.",
+   "bild": false
+  },
+  {
+   "n": 16,
+   "layout": "statement",
+   "kicker": "Part 3 of 4",
+   "titel": "Part 3: Extending",
+   "items": [
+    {
+     "kopf": "Part three:",
+     "text": "Extending. Video, plugins, agent teams, and local models."
+    }
+   ],
+   "merke": "Extensions add reach, so check each one before you trust it.",
+   "bild": false
+  },
+  {
+   "n": 17,
+   "layout": "kacheln",
+   "kicker": "Kimi Code",
+   "titel": "Kimi Code: the plugin ecosystem",
+   "items": [
+    {
+     "kopf": "Video input",
+     "text": "Add screen recordings or demo clips to the chat, and have them analyzed."
+    },
+    {
+     "kopf": "Plugins",
+     "text": "Install skills and plugins from a marketplace or GitHub, and show the trust level."
+    },
+    {
+     "kopf": "MCP config",
+     "text": "With /mcp-config, add servers within the conversation."
+    },
+    {
+     "kopf": "Sub-agents",
+     "text": "The sub-agents coder, explore, and plan work in parallel."
+    }
+   ],
+   "merke": "Video input and plugins set Kimi Code apart from Qwen.",
+   "bild": false
+  },
+  {
+   "n": 18,
+   "layout": "tabelle",
+   "kicker": "Qwen Code",
+   "titel": "Qwen Code: open and versatile",
+   "items": [
+    {
+     "kopf": "Parallel work",
+     "text": "Agent teams and isolated worktrees."
+    },
+    {
+     "kopf": "Memory",
+     "text": "Skills and auto-memory load project information automatically."
+    },
+    {
+     "kopf": "Tools",
+     "text": "MCP, hooks, and LSP connect tools and code navigation."
+    },
+    {
+     "kopf": "Control",
+     "text": "Browser use, plan mode, approval modes, and sandboxing."
+    }
+   ],
+   "spalten": [
+    "Area",
+    "What it offers"
+   ],
+   "merke": "Qwen Code was originally based on the Gemini CLI.",
+   "bild": false
+  },
+  {
+   "n": 19,
+   "layout": "schritte",
+   "kicker": "Checklist",
+   "titel": "Extending without risk",
+   "items": [
+    {
+     "kopf": "Skills",
+     "text": "Check where they come from and what they contain."
+    },
+    {
+     "kopf": "MCP servers",
+     "text": "Check their permissions and credentials."
+    },
+    {
+     "kopf": "Hooks",
+     "text": "Check the code, because it runs with your permissions."
+    },
+    {
+     "kopf": "Plugins",
+     "text": "Check the trust level and the scripts they include."
+    },
+    {
+     "kopf": "Connect less",
+     "text": "Connect only what the task really needs."
+    }
+   ],
+   "merke": "Curated does not mean safe, so check every extension yourself.",
+   "bild": false
+  },
+  {
+   "n": 20,
+   "layout": "code",
+   "kicker": "Commands",
+   "titel": "Everyday commands",
+   "items": [
+    {
+     "kopf": "Kimi Code",
+     "text": "Add servers with /mcp-config, and authenticate them in the conversation."
+    },
+    {
+     "kopf": "Sessions",
+     "text": "With /sessions, you continue a session."
+    },
+    {
+     "kopf": "Qwen Code",
+     "text": "With /auth, you choose your account or provider."
+    }
+   ],
+   "code": "# Kimi Code\n/mcp-config   # add and authenticate MCP servers\n/sessions     # continue a session\n# Qwen Code\n/auth         # choose account, cloud, provider, or local",
+   "merke": "Type a slash to see the commands your version offers.",
+   "bild": false
+  },
+  {
+   "n": 21,
+   "layout": "statement",
+   "kicker": "Part 4 of 4",
+   "titel": "Part 4: Working",
+   "items": [
+    {
+     "kopf": "Part four:",
+     "text": "Working. VS Code, costs, and choosing safely."
+    }
+   ],
+   "merke": "Work in VS Code, watch the quotas, and choose the agent that fits.",
+   "bild": false
+  },
+  {
+   "n": 22,
+   "layout": "vergleich",
+   "kicker": "VS Code",
+   "titel": "VS Code: two extensions",
+   "items": [
+    {
+     "kopf": "Kimi Code",
+     "text": "The official extension is free and uses the native diff view.",
+     "punkte": [
+      "Shares configuration, login, and sessions with the CLI",
+      "Through a shared environment variable, KIMI_CODE_HOME"
+     ]
+    },
+    {
+     "kopf": "Qwen Code",
+     "text": "The companion is a preview.",
+     "punkte": [
+      "Diff view and auto-accept",
+      "Parallel sessions"
+     ]
+    }
+   ],
+   "merke": "Do not open the same session in the terminal and in the editor at once.",
+   "bild": false
+  },
+  {
+   "n": 23,
+   "layout": "tabelle",
+   "kicker": "Quotas",
+   "titel": "Requests and quotas",
+   "items": [
+    {
+     "kopf": "Kimi membership",
+     "text": "A shared credit pool, measured in tokens."
+    },
+    {
+     "kopf": "Kimi limit",
+     "text": "Plus and higher: a rolling five-hour limit. Unused credits expire."
+    },
+    {
+     "kopf": "Qwen Coding Plan",
+     "text": "Counts actual model calls, not prompts."
+    },
+    {
+     "kopf": "Qwen resets",
+     "text": "Quotas reset every five hours, weekly, and monthly."
+    },
+    {
+     "kopf": "Calls per task",
+     "text": "A simple task can use five to ten calls, a complex one thirty or more."
+    }
+   ],
+   "spalten": [
+    "Topic",
+    "What counts"
+   ],
+   "merke": "Limits, resets, and expiring credits decide how far you get.",
+   "bild": false
+  },
+  {
+   "n": 24,
+   "layout": "vergleich",
+   "kicker": "Choosing",
+   "titel": "Which agent fits?",
+   "items": [
+    {
+     "kopf": "Kimi Code",
+     "text": "Choose Kimi Code if these fit you.",
+     "punkte": [
+      "Membership or a separate API",
+      "Video input, plugins, and hooks",
+      "Official VS Code extension"
+     ]
+    },
+    {
+     "kopf": "Qwen Code",
+     "text": "Choose Qwen Code if these matter to you.",
+     "punkte": [
+      "Open source and several providers",
+      "Local models",
+      "Agent teams and several interfaces"
+     ]
+    }
+   ],
+   "merke": "Neither agent is safe by default, so checks still come first.",
+   "bild": false
+  },
+  {
+   "n": 25,
+   "layout": "schritte",
+   "kicker": "Checklist",
+   "titel": "Safe start with both",
+   "items": [
+    {
+     "kopf": "Test project",
+     "text": "Start only in a test project with a test account."
+    },
+    {
+     "kopf": "Sources",
+     "text": "Check scripts, plugins, and servers at the source."
+    },
+    {
+     "kopf": "API keys",
+     "text": "Never put API keys into chats or logs."
+    },
+    {
+     "kopf": "Approvals",
+     "text": "Keep approvals set to ask, and use auto-accept only with trusted code."
+    },
+    {
+     "kopf": "Data flow",
+     "text": "Check the data flow and the privacy notice."
+    },
+    {
+     "kopf": "Results",
+     "text": "Check every result yourself."
+    }
+   ],
+   "merke": "Test first, check the source, and keep approvals on ask.",
+   "bild": false
+  }
+ ]
+}
