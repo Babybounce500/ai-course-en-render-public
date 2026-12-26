@@ -1,0 +1,59 @@
+[Folie 1]
+This module presents seven practical recipes from a public cookbook of examples for a major AI provider. The recipes cover prompts, routing, documents, budgets, agents, evaluations and hosted checks. We explain each one in plain words, without code. You do not need to be a programmer. The goal is to show you how to test an idea before you rely on it in your work. If you are new to this topic, work through the recipes in order.
+
+[Folie 2]
+Let us start with what a cookbook is. A cookbook recipe is a short example that solves one concrete task. It shows a method, not a finished product. Good recipes also say how you can check whether they work, and what they cost or where they can fail. Read every recipe in that spirit. Take the method, adapt it to your case, and then test it on your own material.
+
+[Folie 3]
+Here is a simple way to use any recipe in four steps. First, pick the task that matches your problem. Second, write down what a good result looks like, before you run anything. Third, try the method on a handful of realistic or invented cases. Fourth, keep the recipe only if your checks pass. A recipe is worth using only after a test on your own cases, because the example was not written for your situation.
+
+[Folie 4]
+Recipe one is about prompting. The example keeps the same question and the same facts, and it changes only the style instruction. Four styles are compared: professional, efficient, fact-based and exploratory. The lesson is simple. Change one thing at a time, so you know what caused a difference. Before you reuse any answer, read it and check it for accuracy, because a pleasant style can hide a wrong statement. Write the four answers next to each other to see the differences.
+
+[Folie 5]
+Recipe two is about routing. Imagine a customer message that must go to one of four support queues. The model is asked to choose one label from a fixed list, and it can also give a confidence number between zero and one. The table shows the parts. The message is the input, the choices are the queues, and human review is the fallback when no usable answer comes back. Remember that your application decides what happens with the label.
+
+[Folie 6]
+The routing recipe has limits, and you should know them. Four queues cover only the cases you planned for. Messages outside the plan need an other choice or a separate scope check. The example has only ten labelled messages, so it shows the workflow but cannot prove accuracy. Definitions also decide the edge cases. A forgotten app passcode and a blocked card PIN should go to different places, so write those definitions as carefully as you write the code.
+
+[Folie 7]
+Recipe three is about documents. A vision model can read images of forms, charts, floor plans and even handwriting. The trick is to ask for specific fields, values or boxes, not for a general summary. Ask for a value you can check. Then compare the result with values you already know from the test document. Finally, review every new document for private information before you send it anywhere, because a picture often contains more than you intended.
+
+[Folie 8]
+Compare two ways to judge one result. The first is gut feeling. The answer sounds convincing, and nothing has been checked against known facts. The second is a reference check. The answer is compared with values you already know, and the same checks run on every attempt. A check with known values tells you more than one impressive answer, and that is the habit this recipe teaches. Write the known values down before you run the check, not afterwards.
+
+[Folie 9]
+Recipe four is about budgets. The controller works in four steps. It reserves the largest cost a request could reach. It records the actual cost of the tokens after the call. It releases the unused part of the reservation. And a second request that no longer fits the budget is blocked. A budget that is checked before the call prevents surprises after it, which is exactly the point of this pattern.
+
+[Folie 10]
+A budget in code is not an account limit. The script counts only the costs it knows about, and it does not enforce the spending limit of your account. Check the current price list before you use any rate in a live run, because prices change. And remember the timeout effect. A request that timed out may still be running and still be charged. Check the price list and your account limits before you trust a budget.
+
+[Folie 11]
+Recipe five is about agents. Imagine a support agent that answers order questions. The example compares three ways to run it. The full record gives the agent all order data. The compact record gives a shorter version. The routed version sends eligible tickets to a smaller model, and keeps the others with the larger one. All three versions answer the same set of test tickets, so you can compare them fairly.
+
+[Folie 12]
+The agent comparison only makes sense if quality stays high. A reply must pass every check. A cheaper reply that fails is no saving at all. Read each failing reply and its grader note before you decide. The example tool is read-only. It can read a record, but it cannot issue refunds, change accounts or contact customers. That limit is a good design choice, and you should copy it in your own tools when you can.
+
+[Folie 13]
+Recipe six is about evaluations for a voice agent. The idea is to replay the same calls each time. Define in advance which tool the assistant must call, and with which arguments. Then check the tool arguments, even when the outcome looks right. A spoken answer that sounds correct but uses the wrong tool still fails. After each prompt change, run the same cases again and compare the results, so that you see whether a change really helps.
+
+[Folie 14]
+The evaluation recipe offers three test types. In the crawl test, a caller reads text lines, and the test asks whether the right tool was chosen. In the walk test, saved audio plays once per case, so every prompt version hears exactly the same input. In the run test, two sessions simulate a complete call with mock tool results, and a grader checks the dialogue. Choose the test that matches the question you want answered.
+
+[Folie 15]
+Recipe seven is about a hosted check. A script processes three small invented orders. First, run it locally, and check the row, column and missing-value counts in the report. Then run the same script in an isolated container, with outbound network access switched off. Compare the two results before you rely on the hosted run. Finally, delete the temporary container and the uploaded skill, even when an error occurs. Verification comes before trust.
+
+[Folie 16]
+The working habits matter more than any single recipe. Build a small test set for your own use case. Collect about ten realistic inputs, and write the expected outcome for each one. Define the pass rule before you run anything, so you cannot move the goalposts later. Keep the test set private, and use invented or permitted data only. Run the test again after every change to the model, the prompt or the rules. A small test set you understand is worth more than a benchmark you cannot check.
+
+[Folie 17]
+Prices and models change, so take care with them. The logic of a recipe, such as reserve, record and release, or test before you rely on it, stays valid. Prices, available models and their limits change. Before you use any number from an example, check the current documentation of the provider. The example is a snapshot of one moment, and it is only a starting point for your own calculation.
+
+[Folie 18]
+Every recipe in this module uses invented cases, fictional orders, tickets and documents. Keep that habit in your own work. Put keys into your environment, never into files or shell commands you share. Remove generated result folders after your review. Check every new input for personal or confidential information before it leaves your computer. Treat each test file as data that may contain something private, because it often does. Share test files only after you have removed anything personal.
+
+[Folie 19]
+Let us summarise the seven recipes. Prompting and routing teach you to change one instruction at a time, and to define labels and scope before you trust an output. Documents and costs teach you to check values against reference points, and to reserve a budget before each call. Agents and evaluations teach you to compare variants on the same cases and to inspect every failure. Every recipe ends with a test on your own cases.
+
+[Folie 20]
+Your next step is small. This week, pick one of the seven recipes that matches your work. Write down one check and its expected result. Run the check on a few cases, and note what happens. Then show the result to a colleague before you rely on it. Start small, check, and only then widen the use. That is how a cookbook becomes a working tool in your own practice.

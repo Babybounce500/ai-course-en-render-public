@@ -1,0 +1,495 @@
+{
+ "modul": 171,
+ "titel": "Seven practical recipes from the OpenAI Cookbook",
+ "theme": "blau",
+ "slides": [
+  {
+   "n": 1,
+   "layout": "titel",
+   "kicker": "Module 171 - Cookbook handbook OpenAI",
+   "titel": "Seven practical recipes from the OpenAI Cookbook",
+   "unter": "Prompts, routing, checks and costs, explained without code.",
+   "pills": [
+    "Prompts",
+    "Checks",
+    "Costs"
+   ],
+   "merke": "",
+   "bild": true
+  },
+  {
+   "n": 2,
+   "layout": "statement",
+   "kicker": "Overview",
+   "titel": "A cookbook shows how, not only what",
+   "items": [
+    {
+     "kopf": "Recipe",
+     "text": "A short example that solves one concrete task."
+    },
+    {
+     "kopf": "Test",
+     "text": "Each recipe says how you can check whether it works."
+    },
+    {
+     "kopf": "Limits",
+     "text": "Each recipe names its costs, limits and risks."
+    }
+   ],
+   "merke": "Read a recipe as a method you can test, not as a finished product.",
+   "bild": false
+  },
+  {
+   "n": 3,
+   "layout": "schritte",
+   "kicker": "How to use this module",
+   "titel": "Use a recipe in four steps",
+   "items": [
+    {
+     "kopf": "Pick the task",
+     "text": "Choose the recipe that matches your problem."
+    },
+    {
+     "kopf": "Define a test",
+     "text": "Write down what a good result looks like."
+    },
+    {
+     "kopf": "Run a small trial",
+     "text": "Try it on a few realistic or invented cases first."
+    },
+    {
+     "kopf": "Decide with data",
+     "text": "Keep the recipe only if your checks pass."
+    }
+   ],
+   "merke": "A recipe is worth using only after a test on your own cases.",
+   "bild": false
+  },
+  {
+   "n": 4,
+   "layout": "kacheln",
+   "kicker": "Recipe 1: prompting",
+   "titel": "Same question, different style instructions",
+   "items": [
+    {
+     "kopf": "Fixed content",
+     "text": "Keep the question and the facts the same in every trial."
+    },
+    {
+     "kopf": "Style as variable",
+     "text": "Change only the instruction about tone or structure."
+    },
+    {
+     "kopf": "Four styles",
+     "text": "Professional, efficient, fact-based and exploratory styles are compared."
+    },
+    {
+     "kopf": "Read before reuse",
+     "text": "Check each answer for accuracy before you reuse the text."
+    }
+   ],
+   "merke": "Change one thing at a time, so you know what caused the difference.",
+   "bild": false
+  },
+  {
+   "n": 5,
+   "layout": "tabelle",
+   "kicker": "Recipe 2: routing",
+   "titel": "Routing: pick one label from a fixed list",
+   "spalten": [
+    "Element",
+    "Role in the recipe"
+   ],
+   "items": [
+    {
+     "kopf": "Message",
+     "text": "The text to be sorted, for example a customer question."
+    },
+    {
+     "kopf": "Choices",
+     "text": "A fixed list of queues, for example card fees or account access."
+    },
+    {
+     "kopf": "Confidence",
+     "text": "A number from 0 to 1, usable as a threshold once you have tested it."
+    },
+    {
+     "kopf": "Human review",
+     "text": "The fallback when no usable answer comes back."
+    }
+   ],
+   "merke": "Your application decides what happens with the label, not the model alone.",
+   "bild": false
+  },
+  {
+   "n": 6,
+   "layout": "statement",
+   "kicker": "Recipe 2: careful use",
+   "titel": "Four queues cover only what you planned for",
+   "items": [
+    {
+     "kopf": "Scope",
+     "text": "Add an other choice or a scope check for messages outside the plan."
+    },
+    {
+     "kopf": "Examples",
+     "text": "Ten labelled examples show the workflow; they cannot prove accuracy."
+    },
+    {
+     "kopf": "Edge cases",
+     "text": "Definitions decide: a forgotten app passcode and a blocked card PIN go to different places."
+    }
+   ],
+   "merke": "Write the queue definitions as carefully as you write the code.",
+   "bild": false
+  },
+  {
+   "n": 7,
+   "layout": "kacheln",
+   "kicker": "Recipe 3: documents",
+   "titel": "Reading forms and charts with a vision model",
+   "items": [
+    {
+     "kopf": "Inputs",
+     "text": "Images of forms, charts, floor plans or handwriting can be sent with text."
+    },
+    {
+     "kopf": "Targets",
+     "text": "Ask for specific fields, values or boxes, not a general summary."
+    },
+    {
+     "kopf": "Reference values",
+     "text": "Compare results with values you already know from the test document."
+    },
+    {
+     "kopf": "Sensitive data",
+     "text": "Review new documents for private information before you send them."
+    }
+   ],
+   "merke": "Check extracted values against the source image before you use them.",
+   "bild": false
+  },
+  {
+   "n": 8,
+   "layout": "vergleich",
+   "kicker": "Recipe 3: checks",
+   "titel": "Gut feeling versus a reference check",
+   "items": [
+    {
+     "kopf": "Gut feeling",
+     "text": "The answer sounds convincing.",
+     "punkte": [
+      "One impressive answer",
+      "No known reference values"
+     ]
+    },
+    {
+     "kopf": "Reference check",
+     "text": "The answer is compared with known values.",
+     "punkte": [
+      "Known values from the test file",
+      "The same checks on every run"
+     ]
+    }
+   ],
+   "merke": "A check with known values tells you more than one impressive answer.",
+   "bild": false
+  },
+  {
+   "n": 9,
+   "layout": "kacheln",
+   "kicker": "Recipe 4: budget",
+   "titel": "Reserve the maximum cost before each call",
+   "items": [
+    {
+     "kopf": "Reserve",
+     "text": "Before a request, set aside the largest cost it could reach."
+    },
+    {
+     "kopf": "Record",
+     "text": "After the call, record the actual cost of the tokens used."
+    },
+    {
+     "kopf": "Release",
+     "text": "Give back the unused part of the reservation."
+    },
+    {
+     "kopf": "Block",
+     "text": "A second request that no longer fits the budget is refused."
+    }
+   ],
+   "merke": "A budget checked before the call prevents surprises after it.",
+   "bild": false
+  },
+  {
+   "n": 10,
+   "layout": "statement",
+   "kicker": "Recipe 4: limits",
+   "titel": "A budget in code is not an account limit",
+   "items": [
+    {
+     "kopf": "Own rules",
+     "text": "The script counts only the costs it knows about; it does not enforce your account limit."
+    },
+    {
+     "kopf": "Rates",
+     "text": "Check the current price list before you use any rate in a live run."
+    },
+    {
+     "kopf": "Timeouts",
+     "text": "A timed-out request may still be running and still be charged."
+    }
+   ],
+   "merke": "Check the current price list and your account limits before you trust a budget.",
+   "bild": false
+  },
+  {
+   "n": 11,
+   "layout": "kacheln",
+   "kicker": "Recipe 5: agents",
+   "titel": "Compare three ways to run one support agent",
+   "items": [
+    {
+     "kopf": "Full record",
+     "text": "The agent gets all order data for each ticket."
+    },
+    {
+     "kopf": "Compact record",
+     "text": "The agent gets a shorter version of the same data."
+    },
+    {
+     "kopf": "Routed",
+     "text": "Eligible tickets go to a smaller model; the rest stay with the larger one."
+    },
+    {
+     "kopf": "Same tickets",
+     "text": "All three versions answer the same set of test tickets."
+    }
+   ],
+   "merke": "Compare variants on the same tickets; a saving means little if the answers fail.",
+   "bild": false
+  },
+  {
+   "n": 12,
+   "layout": "statement",
+   "kicker": "Recipe 5: checks",
+   "titel": "Find failures before you accept savings",
+   "items": [
+    {
+     "kopf": "Two checks",
+     "text": "A reply must pass every check; a cheaper reply that fails is no saving."
+    },
+    {
+     "kopf": "Failure review",
+     "text": "Read each failing reply and its grader note before you decide."
+    },
+    {
+     "kopf": "Read-only tool",
+     "text": "The example tool only reads records; it cannot issue refunds or change accounts."
+    }
+   ],
+   "merke": "A cheaper setup is only better if it keeps the quality you need.",
+   "bild": false
+  },
+  {
+   "n": 13,
+   "layout": "schritte",
+   "kicker": "Recipe 6: evals",
+   "titel": "Test a voice agent with fixed calls",
+   "items": [
+    {
+     "kopf": "Fixed inputs",
+     "text": "Replay the same recorded or scripted calls each time."
+    },
+    {
+     "kopf": "Expected action",
+     "text": "Define which tool the assistant must call, and with which arguments."
+    },
+    {
+     "kopf": "Review the arguments",
+     "text": "Check the tool arguments even when the outcome looks right."
+    },
+    {
+     "kopf": "Compare changes",
+     "text": "Run the same cases after each prompt change and compare."
+    }
+   ],
+   "merke": "Fixed test cases show whether a change helps or only feels better.",
+   "bild": false
+  },
+  {
+   "n": 14,
+   "layout": "kacheln",
+   "kicker": "Recipe 6: test types",
+   "titel": "Three ways to test a voice agent",
+   "items": [
+    {
+     "kopf": "Crawl",
+     "text": "A caller reads text lines; the test asks whether the right tool was chosen."
+    },
+    {
+     "kopf": "Walk",
+     "text": "Saved audio plays once per case, so every prompt version hears the same input."
+    },
+    {
+     "kopf": "Run",
+     "text": "Two sessions simulate a call with mock tool results; a grader checks the dialogue."
+    }
+   ],
+   "merke": "Choose the test that matches the question you want answered.",
+   "bild": false
+  },
+  {
+   "n": 15,
+   "layout": "tabelle",
+   "kicker": "Recipe 7: hosted check",
+   "titel": "Verify a script's results before you trust them",
+   "spalten": [
+    "Step",
+    "What to check"
+   ],
+   "items": [
+    {
+     "kopf": "Local run",
+     "text": "Run the script on three small invented rows first."
+    },
+    {
+     "kopf": "Expected counts",
+     "text": "Check row, column and missing-value counts in the report."
+    },
+    {
+     "kopf": "Hosted run",
+     "text": "Run the same script in an isolated container with outbound network access switched off."
+    },
+    {
+     "kopf": "Cleanup",
+     "text": "Delete the temporary container and the uploaded skill, even when errors occur."
+    }
+   ],
+   "merke": "Compare the hosted result with the local result before you rely on it.",
+   "bild": false
+  },
+  {
+   "n": 16,
+   "layout": "kacheln",
+   "kicker": "Working habits",
+   "titel": "Build a small test set for your own use case",
+   "items": [
+    {
+     "kopf": "Ten cases",
+     "text": "Collect realistic inputs and write the expected outcome for each."
+    },
+    {
+     "kopf": "Clear pass rule",
+     "text": "Define what counts as a pass before you run anything."
+    },
+    {
+     "kopf": "Keep it private",
+     "text": "Use invented or permitted data; keep sensitive records out of the test folder."
+    },
+    {
+     "kopf": "Repeat",
+     "text": "Run the test again after every change to the model, the prompt or the rules."
+    }
+   ],
+   "merke": "A small test set you understand is worth more than a benchmark you cannot check.",
+   "bild": false
+  },
+  {
+   "n": 17,
+   "layout": "vergleich",
+   "kicker": "Costs and models",
+   "titel": "Prices and models change; check them yourself",
+   "items": [
+    {
+     "kopf": "What changes",
+     "text": "Prices, available models and limits.",
+     "punkte": [
+      "Prices per token",
+      "Model names and limits"
+     ]
+    },
+    {
+     "kopf": "What stays",
+     "text": "The logic of the recipe.",
+     "punkte": [
+      "Reserve, record, release",
+      "Test before you rely on it"
+     ]
+    }
+   ],
+   "merke": "Take the logic from the recipe and check current prices and models in the official documentation.",
+   "bild": false
+  },
+  {
+   "n": 18,
+   "layout": "kacheln",
+   "kicker": "Ethics and data",
+   "titel": "Use invented or permitted data only",
+   "items": [
+    {
+     "kopf": "Invented cases",
+     "text": "The recipes use fictional orders, tickets and documents."
+    },
+    {
+     "kopf": "Keys stay private",
+     "text": "Put keys into your environment, never into files or shell commands you share."
+    },
+    {
+     "kopf": "Delete outputs",
+     "text": "Remove generated result folders after your review."
+    },
+    {
+     "kopf": "Sensitive content",
+     "text": "Check new inputs for personal or confidential information."
+    }
+   ],
+   "merke": "Treat every test file as data that may contain something private.",
+   "bild": false
+  },
+  {
+   "n": 19,
+   "layout": "statement",
+   "kicker": "Summary",
+   "titel": "Seven recipes, one method",
+   "items": [
+    {
+     "kopf": "Prompting and routing",
+     "text": "Change one instruction at a time; define labels and scope before you trust output."
+    },
+    {
+     "kopf": "Documents and costs",
+     "text": "Check values against references; reserve budgets before each call."
+    },
+    {
+     "kopf": "Agents and evals",
+     "text": "Compare variants on the same cases and inspect every failure."
+    }
+   ],
+   "merke": "Every recipe ends with a test on your own cases.",
+   "bild": false
+  },
+  {
+   "n": 20,
+   "layout": "schritte",
+   "kicker": "Next step",
+   "titel": "Try one recipe on a small case this week",
+   "items": [
+    {
+     "kopf": "Choose",
+     "text": "Pick one of the seven recipes that matches your work."
+    },
+    {
+     "kopf": "Measure",
+     "text": "Write down one check and its expected result."
+    },
+    {
+     "kopf": "Share",
+     "text": "Show the result to a colleague before you rely on it."
+    }
+   ],
+   "merke": "Start small, check, then widen the use.",
+   "bild": false
+  }
+ ]
+}
