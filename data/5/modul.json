@@ -1,0 +1,1140 @@
+{
+ "modul": 5,
+ "titel": "Be visible: posts people share",
+ "theme": "violett",
+ "slides": [
+  {
+   "n": 1,
+   "layout": "titel",
+   "kicker": "Module 5",
+   "titel": "Be visible: posts people share",
+   "unter": "Your own experience is the material. The AI helps you shape it, and the content stays yours.",
+   "pills": [
+    "Ideas",
+    "Posts",
+    "Images",
+    "Campaigns"
+   ],
+   "merke": "",
+   "bild": true
+  },
+  {
+   "n": 2,
+   "layout": "schritte",
+   "kicker": "Goals",
+   "titel": "Four things you take away",
+   "items": [
+    {
+     "kopf": "Share what works",
+     "text": "What makes people watch something and pass it on."
+    },
+    {
+     "kopf": "Tools that help",
+     "text": "Which tools take work off your hands."
+    },
+    {
+     "kopf": "One workflow",
+     "text": "Text, image and text recognition, connected into one workflow."
+    },
+    {
+     "kopf": "Proven approaches",
+     "text": "Approaches you can adopt right away."
+    }
+   ],
+   "merke": "Goal: a two-week plan and your first three drafts. Regular and usable beats shiny and rare.",
+   "bild": false
+  },
+  {
+   "n": 3,
+   "layout": "vergleich",
+   "kicker": "Channels",
+   "titel": "Choose one main channel",
+   "items": [
+    {
+     "kopf": "Business customers",
+     "text": "Often a professional network is the right place.",
+     "punkte": [
+      "Ask your last ten customers where they look",
+      "Then pick one main channel and at most one more"
+     ]
+    },
+    {
+     "kopf": "Local private customers",
+     "text": "Rather an image platform and your business listing in map search.",
+     "punkte": [
+      "Your business listing is often forgotten",
+      "Image platform for visual posts"
+     ]
+    }
+   ],
+   "merke": "You do not need to be everywhere. That is the most common beginner mistake.",
+   "bild": false
+  },
+  {
+   "n": 4,
+   "layout": "kacheln",
+   "kicker": "Ingredients",
+   "titel": "Viral cannot be planned, its ingredients can",
+   "items": [
+    {
+     "kopf": "A feeling",
+     "text": "Relief, amazement or a smile."
+    },
+    {
+     "kopf": "A surprise",
+     "text": "For example what was revealed when the old wall was opened."
+    },
+    {
+     "kopf": "A benefit",
+     "text": "Something you can apply tomorrow."
+    },
+    {
+     "kopf": "The right moment",
+     "text": "For example heating tips before the first frost."
+    }
+   ],
+   "merke": "Think of a moment from last week when a customer reacted with amazement or relief. That is your first post.",
+   "bild": false
+  },
+  {
+   "n": 5,
+   "layout": "statement",
+   "kicker": "Video",
+   "titel": "Authentic beats polished",
+   "items": [
+    {
+     "kopf": "A small phone video.",
+     "text": "A slightly shaky smartphone video that explains in thirty seconds why a seal is leaking often seems more credible than a high-gloss production. Good light at the window and understandable sound are enough at first."
+    }
+   ],
+   "merke": "Not on camera? Show your hands and the workpiece. Ask everyone recognizable for consent, including employees.",
+   "bild": false
+  },
+  {
+   "n": 6,
+   "layout": "kacheln",
+   "kicker": "Building blocks",
+   "titel": "Word, image and the story between them",
+   "items": [
+    {
+     "kopf": "The word",
+     "text": "The AI is strong at organizing and formulating."
+    },
+    {
+     "kopf": "The image",
+     "text": "The AI provides moods and illustrations."
+    },
+    {
+     "kopf": "The story",
+     "text": "The AI needs you, because it was not there."
+    },
+    {
+     "kopf": "Your workflow",
+     "text": "Speak for two minutes about what happened, have a draft made, then cross out the brochure sentences."
+    }
+   ],
+   "merke": "Try that with the moment you just wrote down.",
+   "bild": false
+  },
+  {
+   "n": 7,
+   "layout": "code",
+   "kicker": "First sentence",
+   "titel": "Ask for options, not for a post",
+   "code": "Here is my note. Write three different\nopening sentences: a question, a surprising\nfact from my note, and a typical mistake.",
+   "prompt": true,
+   "items": [
+    {
+     "kopf": "Choose",
+     "text": "Then you pick the opening that fits your note."
+    },
+    {
+     "kopf": "Set the tone",
+     "text": "Add an example from your own pen: this is how I usually write."
+    },
+    {
+     "kopf": "Quotes",
+     "text": "Models like to attribute sentences to famous people. Without a verified source, no quote goes in."
+    }
+   ],
+   "merke": "The first sentence decides whether someone keeps reading.",
+   "bild": false
+  },
+  {
+   "n": 8,
+   "layout": "statement",
+   "kicker": "Now you",
+   "titel": "Write one post in three parts",
+   "items": [
+    {
+     "kopf": "Your post.",
+     "text": "One message, not three. A few keywords your people really search for. A clear invitation. Structure: first sentence, two to three sentences of benefit, invitation. Read it aloud and shorten where you stumble."
+    }
+   ],
+   "merke": "Would you stop scrolling yourself? If not, change the first sentence.",
+   "bild": false
+  },
+  {
+   "n": 9,
+   "layout": "kacheln",
+   "kicker": "Image AI",
+   "titel": "Illustrations are fine, real photos for your work",
+   "items": [
+    {
+     "kopf": "General topics",
+     "text": "For a topic such as Winter Check, an illustration is fine."
+    },
+    {
+     "kopf": "Your work",
+     "text": "Your team and your references always get real photos."
+    },
+    {
+     "kopf": "Hands, text, logos",
+     "text": "Watch for them in generated images. That is where embarrassing mistakes happen."
+    },
+    {
+     "kopf": "Could look real?",
+     "text": "Then label it."
+    }
+   ],
+   "merke": "An image that could be taken for a real photo gets a label.",
+   "bild": false
+  },
+  {
+   "n": 10,
+   "layout": "code",
+   "kicker": "Image prompt",
+   "titel": "Four details for a good image prompt",
+   "code": "Describe what is visible, the style, the light and mood,\nthe camera height, and what the image is for.",
+   "prompt": true,
+   "items": [
+    {
+     "kopf": "Style",
+     "text": "Name it: photo, watercolor or drawing."
+    },
+    {
+     "kopf": "Purpose",
+     "text": "A portrait for a story needs a different layout than a wide header."
+    },
+    {
+     "kopf": "Change one thing",
+     "text": "Generate, then change only the lighting. Changing everything hides what made the difference."
+    }
+   ],
+   "merke": "Write the prompt with the four details, then change one thing at a time.",
+   "bild": false
+  },
+  {
+   "n": 11,
+   "layout": "tabelle",
+   "kicker": "Planning tools",
+   "titel": "Start simple before you subscribe",
+   "spalten": [
+    "Option",
+    "When it fits"
+   ],
+   "items": [
+    {
+     "kopf": "Table and planning",
+     "text": "Try the simple version for two weeks, with the planning feature many platforms include."
+    },
+    {
+     "kopf": "Management tool",
+     "text": "Only when the simple version really slows you down, for example with several people on several channels."
+    },
+    {
+     "kopf": "Before you sign up",
+     "text": "Check the cost per month, where your data is stored and whether you can get your drafts back out."
+    }
+   ],
+   "merke": "The simple version first. Compare costs and data location before you buy.",
+   "bild": false
+  },
+  {
+   "n": 12,
+   "layout": "schritte",
+   "kicker": "Editorial plan",
+   "titel": "Two fixed days beat six random posts",
+   "items": [
+    {
+     "kopf": "Protection",
+     "text": "The plan protects you from the blank page. Six posts a week is rarely sustainable."
+    },
+    {
+     "kopf": "Two fixed days",
+     "text": "For example a practical tip on Tuesday and a look behind the scenes on Friday."
+    },
+    {
+     "kopf": "Monthly hour",
+     "text": "Gather topics from your idea list and have drafts created."
+    },
+    {
+     "kopf": "Enter the dates",
+     "text": "Put the dates into the plan."
+    }
+   ],
+   "merke": "Two posts that actually run beat seven that end after nine days.",
+   "bild": false
+  },
+  {
+   "n": 13,
+   "layout": "statement",
+   "kicker": "Stories",
+   "titel": "Tell true stories, not lists of services",
+   "items": [
+    {
+     "kopf": "Problem, path, lesson.",
+     "text": "Family with a cold bath in January. The cause was a valve that had been sticking for years. Tip: turn all valves on and off once in the fall. Tell only true cases, with permission, and without names."
+    }
+   ],
+   "merke": "Let the AI shorten and organize, but do not add dramatic details.",
+   "bild": false
+  },
+  {
+   "n": 14,
+   "layout": "kacheln",
+   "kicker": "Storyboard",
+   "titel": "A four-box sheet before you film",
+   "items": [
+    {
+     "kopf": "Beginning",
+     "text": "What is seen and what is heard at the start."
+    },
+    {
+     "kopf": "Problem",
+     "text": "What goes wrong, seen and heard."
+    },
+    {
+     "kopf": "Solution",
+     "text": "How the problem is solved, seen and heard."
+    },
+    {
+     "kopf": "Invitation",
+     "text": "What the viewer is invited to do, seen and heard."
+    }
+   ],
+   "merke": "Have the AI suggest the boxes and cross out what you cannot film. A pen is enough to start.",
+   "bild": false
+  },
+  {
+   "n": 15,
+   "layout": "schritte",
+   "kicker": "Keywords",
+   "titel": "Find keywords people actually use",
+   "items": [
+    {
+     "kopf": "Search your topic",
+     "text": "Enter it on your platform and look at the suggested terms."
+    },
+    {
+     "kopf": "Mix the terms",
+     "text": "Some general, some specialized, and at least one local term."
+    },
+    {
+     "kopf": "Save the list",
+     "text": "Keep it, and ask the assistant for ideas."
+    },
+    {
+     "kopf": "Verify",
+     "text": "Check in the search whether suggested terms are really used."
+    }
+   ],
+   "merke": "Five fitting keywords beat thirty random ones.",
+   "bild": false
+  },
+  {
+   "n": 16,
+   "layout": "kacheln",
+   "kicker": "Campaigns",
+   "titel": "Formats that like to spread",
+   "items": [
+    {
+     "kopf": "Participation",
+     "text": "Like the ice bucket challenge: fun, imitation and a good cause together."
+    },
+    {
+     "kopf": "Small version",
+     "text": "For example: Show us your ugliest cable drawer."
+    },
+    {
+     "kopf": "Memes",
+     "text": "The images behind them often belong to someone, and advertising faces stricter standards."
+    },
+    {
+     "kopf": "Fit",
+     "text": "Does humor suit your business? A funeral director and an ice cream parlor have different leeway."
+    }
+   ],
+   "merke": "The small version is enough. Ask whether the humor fits your business.",
+   "bild": false
+  },
+  {
+   "n": 17,
+   "layout": "tabelle",
+   "kicker": "Interest",
+   "titel": "Find out what people want right now",
+   "spalten": [
+    "Source",
+    "What it shows"
+   ],
+   "items": [
+    {
+     "kopf": "Search trend analysis",
+     "text": "A free starting point: at what time of year a term is searched. Plan two to three weeks ahead."
+    },
+    {
+     "kopf": "Paid tools",
+     "text": "Show what is frequently shared."
+    },
+    {
+     "kopf": "Your phone",
+     "text": "Write down every customer question for one week."
+    }
+   ],
+   "merke": "Customer questions are topics with proven demand, without any analysis software.",
+   "bild": false
+  },
+  {
+   "n": 18,
+   "layout": "schritte",
+   "kicker": "Chain",
+   "titel": "From material to scheduled post",
+   "items": [
+    {
+     "kopf": "Material in",
+     "text": "A voice note, a photo, even an old flyer that text recognition makes readable."
+    },
+    {
+     "kopf": "Drafts",
+     "text": "The assistant turns the material into drafts. An image tool adds graphics if needed."
+    },
+    {
+     "kopf": "Review",
+     "text": "You review the drafts and schedule them."
+    },
+    {
+     "kopf": "Do it by hand first",
+     "text": "Run the path three times by hand, then automate what repeats."
+    }
+   ],
+   "merke": "The approval stays with you, even if the rest eventually runs on its own.",
+   "bild": false
+  },
+  {
+   "n": 19,
+   "layout": "vergleich",
+   "kicker": "Measuring",
+   "titel": "Hearts are not the same as inquiries",
+   "items": [
+    {
+     "kopf": "Hearts",
+     "text": "Many reactions can look good and still bring no calls.",
+     "punkte": [
+      "A hundred thumbs and zero calls",
+      "Do not let hearts blind you"
+     ]
+    },
+    {
+     "kopf": "Inquiries",
+     "text": "A post with few reactions that brings two inquiries is more valuable.",
+     "punkte": [
+      "Once a month: who saw it, reacted, reached out",
+      "Ask new customers how they found you"
+     ]
+    }
+   ],
+   "merke": "Write the answers down. Asking directly is old-fashioned and unbeatable in accuracy.",
+   "bild": false
+  },
+  {
+   "n": 20,
+   "layout": "statement",
+   "kicker": "A/B test",
+   "titel": "Compare one point, not everything",
+   "items": [
+    {
+     "kopf": "Two versions.",
+     "text": "They differ in only one point, for example the first sentence. Schedule them on the same weekday in two different weeks and write the numbers side by side. With few views, chance can decide."
+    }
+   ],
+   "merke": "Repeat the comparison a few times before you turn it into a rule.",
+   "bild": false
+  },
+  {
+   "n": 21,
+   "layout": "code",
+   "kicker": "Brainstorming",
+   "titel": "Ask follow-up questions, not just one",
+   "code": "I am a painting contractor in a small town.\nMy customers are mainly homeowners over fifty.\nGive me twenty topics that concern them.",
+   "prompt": true,
+   "items": [
+    {
+     "kopf": "Round two",
+     "text": "Which of these fit autumn?"
+    },
+    {
+     "kopf": "Round three",
+     "text": "Regarding topic three: what objections do people have?"
+    },
+    {
+     "kopf": "Your filter",
+     "text": "Only take ideas you can speak about from experience."
+    }
+   ],
+   "merke": "The first suggestions are usually run-of-the-mill. It gets good in the third round.",
+   "bild": false
+  },
+  {
+   "n": 22,
+   "layout": "code",
+   "kicker": "Video script",
+   "titel": "Script first, then time it",
+   "code": "Thirty seconds, I am standing in the workshop.\nTopic: maintaining a bicycle chain.\nWrite me the spoken text and what is shown.",
+   "prompt": true,
+   "items": [
+    {
+     "kopf": "Time it",
+     "text": "Read the text aloud and time it, written text always seems shorter."
+    },
+    {
+     "kopf": "Own words",
+     "text": "Rephrase it, otherwise it sounds read aloud."
+    },
+    {
+     "kopf": "Subtitles",
+     "text": "Many watch without sound, so subtitles are part of the video."
+    }
+   ],
+   "merke": "Record the first sentence three times and keep the best take.",
+   "bild": false
+  },
+  {
+   "n": 23,
+   "layout": "schritte",
+   "kicker": "Campaign",
+   "titel": "A campaign is a goal over time",
+   "items": [
+    {
+     "kopf": "Audience",
+     "text": "For example landlords in town."
+    },
+    {
+     "kopf": "Message",
+     "text": "Check smoke detectors in time."
+    },
+    {
+     "kopf": "Content and schedule",
+     "text": "One tip, a short video, a checklist. Three weeks, two posts per week."
+    },
+    {
+     "kopf": "Measurement",
+     "text": "The number of inquiries about this topic."
+    }
+   ],
+   "merke": "If you cannot state the goal in one sentence, the campaign is not fully thought through yet.",
+   "bild": false
+  },
+  {
+   "n": 24,
+   "layout": "kacheln",
+   "kicker": "Reach",
+   "titel": "Four levers for more reach",
+   "items": [
+    {
+     "kopf": "Touch or surprise",
+     "text": "Posts that touch or surprise people."
+    },
+    {
+     "kopf": "Keywords",
+     "text": "The right keywords."
+    },
+    {
+     "kopf": "Partnerships",
+     "text": "For example with the shop next door that has the same customers. It costs nothing."
+    },
+    {
+     "kopf": "Consistency",
+     "text": "Respond to every comment, ideally on the same day."
+    }
+   ],
+   "merke": "Now choose a neighboring business with which you could create a joint post.",
+   "bild": false
+  },
+  {
+   "n": 25,
+   "layout": "vergleich",
+   "kicker": "Influencers",
+   "titel": "Local people beat big platforms",
+   "items": [
+    {
+     "kopf": "Big platforms",
+     "text": "Too big and correspondingly expensive for most small businesses.",
+     "punkte": [
+      "Platforms that find influencers and handle the process",
+      "Look instead for people from your region"
+     ]
+    },
+    {
+     "kopf": "Local voices",
+     "text": "People who already write voluntarily about you or your field.",
+     "punkte": [
+      "Clarify in writing: what, by when, who gets what",
+      "Clarify labeling and who may use the images"
+     ]
+    }
+   ],
+   "merke": "Afterwards track inquiries, for example with your own voucher code, not just views.",
+   "bild": false
+  },
+  {
+   "n": 26,
+   "layout": "statement",
+   "kicker": "Live",
+   "titel": "A twenty-minute open office hour",
+   "items": [
+    {
+     "kopf": "Go live.",
+     "text": "You do not need a show. Announce it three days ahead and collect questions so there is no silence. Test sound, lighting and connection. Check the background: no customer documents, no license plates, no people who were not asked."
+    }
+   ],
+   "merke": "Cut out the best answers afterward. That is material for weeks.",
+   "bild": false
+  },
+  {
+   "n": 27,
+   "layout": "schritte",
+   "kicker": "Style",
+   "titel": "Your design makes it yours",
+   "items": [
+    {
+     "kopf": "Add your design",
+     "text": "Your colors, fonts and text in a design program. Image generators often mess up type."
+    },
+    {
+     "kopf": "Templates",
+     "text": "Build two or three templates and reuse them."
+    },
+    {
+     "kopf": "Cover the name",
+     "text": "Can you still tell the post is yours? Then you have a style."
+    }
+   ],
+   "merke": "It can be simple. The main thing is that it stays consistent.",
+   "bild": false
+  },
+  {
+   "n": 28,
+   "layout": "kacheln",
+   "kicker": "Tool connection",
+   "titel": "Connect planning to your boards",
+   "items": [
+    {
+     "kopf": "Ideas on demand",
+     "text": "Topic ideas for your target audience, with captions and hashtags."
+    },
+    {
+     "kopf": "Interfaces",
+     "text": "Tools such as Trello or Asana, so new suggestions land in your boards."
+    },
+    {
+     "kopf": "Review",
+     "text": "Drafts collect in your editorial plan, and you review them before approval."
+    }
+   ],
+   "merke": "Save time in everyday life, while you keep the approval.",
+   "bild": false
+  },
+  {
+   "n": 29,
+   "layout": "schritte",
+   "kicker": "Five habits",
+   "titel": "Five habits that take you far",
+   "items": [
+    {
+     "kopf": "Respond",
+     "text": "Respond to people."
+    },
+    {
+     "kopf": "Stay consistent",
+     "text": "Keep your appearance consistent."
+    },
+    {
+     "kopf": "Current topics",
+     "text": "Pick up current topics when they fit."
+    },
+    {
+     "kopf": "Check the numbers",
+     "text": "Check them regularly."
+    },
+    {
+     "kopf": "Less, but useful",
+     "text": "Deliver less, but something useful."
+    }
+   ],
+   "merke": "Before every post, ask what the reader gets. New devices becomes: how to spot a clogged pipe early.",
+   "bild": false
+  },
+  {
+   "n": 30,
+   "layout": "kacheln",
+   "kicker": "Participation",
+   "titel": "Make participation a tiny step",
+   "items": [
+    {
+     "kopf": "Low threshold",
+     "text": "Uploading a photo is easy, a dance video is hard."
+    },
+    {
+     "kopf": "Name, rule, end",
+     "text": "A short name, a clear rule and an end date."
+    },
+    {
+     "kopf": "Start with regulars",
+     "text": "Ask a few regular customers to join in at the start."
+    },
+    {
+     "kopf": "Moderation",
+     "text": "Decide beforehand who reviews and deletes inappropriate contributions."
+    }
+   ],
+   "merke": "If participation stays small, that is normal and no drama. Write down what you learned.",
+   "bild": false
+  },
+  {
+   "n": 31,
+   "layout": "vergleich",
+   "kicker": "Customer voices",
+   "titel": "Ask customers for their own photo",
+   "items": [
+    {
+     "kopf": "Ask kindly",
+     "text": "For example with a card after the job: send us a photo of how it looks now.",
+     "punkte": [
+      "Get explicit permission before publishing",
+      "State where it will appear"
+     ]
+    },
+    {
+     "kopf": "Off-limits",
+     "text": "Bought or self-written reviews are not allowed.",
+     "punkte": [
+      "Rewards must be openly disclosed",
+      "Contest terms clear in advance"
+     ]
+    }
+   ],
+   "merke": "People believe their customers' own words more than any ad.",
+   "bild": false
+  },
+  {
+   "n": 32,
+   "layout": "schritte",
+   "kicker": "Testing",
+   "titel": "Your own rulebook from small tests",
+   "items": [
+    {
+     "kopf": "Keep a list",
+     "text": "What did I compare, what came out, what do I keep?"
+    },
+    {
+     "kopf": "Build a rulebook",
+     "text": "After a few months, questions at the start may work better for you than statements."
+    },
+    {
+     "kopf": "Trust your numbers",
+     "text": "Do not rely on general tips. The only numbers that apply to you are yours."
+    }
+   ],
+   "merke": "Bakers may be awake at six in the morning. Your own numbers decide.",
+   "bild": false
+  },
+  {
+   "n": 33,
+   "layout": "statement",
+   "kicker": "Planning",
+   "titel": "Plan backward from the goal",
+   "items": [
+    {
+     "kopf": "Five answers.",
+     "text": "What should be different afterward? Which single message should stick? Which feeling fits? When is your audience receptive, and who could help carry it? Expect that the big breakthrough may not happen."
+    }
+   ],
+   "merke": "Even then it was a clean campaign from which you learn.",
+   "bild": false
+  },
+  {
+   "n": 34,
+   "layout": "vergleich",
+   "kicker": "Partners",
+   "titel": "Several partners, one topic",
+   "items": [
+    {
+     "kopf": "Coordination",
+     "text": "Several partners push a topic at the same time. The price is coordination.",
+     "punkte": [
+      "Same facts for everyone",
+      "Each speaks in their own words"
+     ]
+    },
+    {
+     "kopf": "Real engagement",
+     "text": "Look at the comments: real conversations, or hearts from strange accounts?",
+     "punkte": [
+      "A small, genuine community beats a large silent number",
+      "Paid posts clearly marked as advertising"
+     ]
+    }
+   ],
+   "merke": "Read-out advertising copy is seen through immediately.",
+   "bild": false
+  },
+  {
+   "n": 35,
+   "layout": "statement",
+   "kicker": "Now you",
+   "titel": "Build your one-page campaign",
+   "items": [
+    {
+     "kopf": "Your sheet.",
+     "text": "At the top: target audience, message and how you recognize success. Below: four posts with date and format. Note where the AI helps. Add one idea for sharing. Then show it to someone from your target audience."
+    }
+   ],
+   "merke": "A fresh pair of eyes finds in one minute what you overlook yourself.",
+   "bild": false
+  },
+  {
+   "n": 36,
+   "layout": "vergleich",
+   "kicker": "Third-party content",
+   "titel": "Share others' content with your view",
+   "items": [
+    {
+     "kopf": "Contextualize",
+     "text": "Recommending third-party content is a service to your people.",
+     "punkte": [
+      "Add what it means for your customers",
+      "Link to the source and cite it"
+     ]
+    },
+    {
+     "kopf": "Do not copy",
+     "text": "Do not copy third-party texts or images.",
+     "punkte": [
+      "Link to the original instead",
+      "Read the original before passing it on"
+     ]
+    }
+   ],
+   "merke": "Summaries sometimes twist exactly the decisive clause.",
+   "bild": false
+  },
+  {
+   "n": 37,
+   "layout": "code",
+   "kicker": "Current trends",
+   "titel": "Ask for sources, then check them",
+   "code": "What is currently being discussed in my industry?\nName a source with a date for each point.",
+   "prompt": true,
+   "items": [
+    {
+     "kopf": "Web search needed",
+     "text": "A language model does not know yesterday on its own. You need an assistant with web search."
+    },
+    {
+     "kopf": "Open the sources",
+     "text": "Does it really say there what is claimed?"
+    },
+    {
+     "kopf": "Fit your clients",
+     "text": "Take over only what you can supplement with your own expertise."
+    }
+   ],
+   "merke": "Not every trend is yours.",
+   "bild": false
+  },
+  {
+   "n": 38,
+   "layout": "statement",
+   "kicker": "Reach checklist",
+   "titel": "Five questions, and one above them",
+   "items": [
+    {
+     "kopf": "Checklist.",
+     "text": "Is it authentic, touching, useful, easy to share, and at the right time? Three of five is already good. The question above all: can I still show this with a clear conscience in five years?"
+    }
+   ],
+   "merke": "No reach boost is worth exposing someone.",
+   "bild": false
+  },
+  {
+   "n": 39,
+   "layout": "kacheln",
+   "kicker": "Image AI",
+   "titel": "Graphics from a written description",
+   "items": [
+    {
+     "kopf": "Quick ideas",
+     "text": "Try various ideas and styles in a short time, even without design training."
+    },
+    {
+     "kopf": "Choose the motif",
+     "text": "Pick the one that best conveys your message."
+    },
+    {
+     "kopf": "Terms of use",
+     "text": "Check the tool's terms before you post anything."
+    },
+    {
+     "kopf": "Label it",
+     "text": "Check whether third-party brands or people are recognizable, and label AI-generated images."
+    }
+   ],
+   "merke": "Check the terms, the people shown and the labeling before anything goes out.",
+   "bild": false
+  },
+  {
+   "n": 40,
+   "layout": "schritte",
+   "kicker": "Image rules",
+   "titel": "Three rules for better images",
+   "items": [
+    {
+     "kopf": "Be specific",
+     "text": "Not nice office, but bright office with wooden table, plant on the left, morning light."
+    },
+    {
+     "kopf": "Say what you do not want",
+     "text": "For example no text in the image and no people."
+    },
+    {
+     "kopf": "Give a direction",
+     "text": "For example: like a calm magazine photograph."
+    },
+    {
+     "kopf": "Change only the detail",
+     "text": "If a result almost fits, describe only the change instead of starting over."
+    }
+   ],
+   "merke": "Do not demand imitation of living artists or third-party brands.",
+   "bild": false
+  },
+  {
+   "n": 41,
+   "layout": "code",
+   "kicker": "Now you",
+   "titel": "Write an image prompt for your topic",
+   "code": "Main subject: ...\nEnvironment: ...\nMood: ...\nStyle: ...",
+   "prompt": true,
+   "items": [
+    {
+     "kopf": "Generate",
+     "text": "Generate the image, then write down what deviates."
+    },
+    {
+     "kopf": "One change",
+     "text": "Change exactly one specification and generate again."
+    },
+    {
+     "kopf": "Three rounds",
+     "text": "After three rounds you see how the tool reacts to your words."
+    }
+   ],
+   "merke": "The weird attempts teach others which phrasings are misleading.",
+   "bild": false
+  },
+  {
+   "n": 42,
+   "layout": "kacheln",
+   "kicker": "Four checks",
+   "titel": "Before an image goes out",
+   "items": [
+    {
+     "kopf": "Hands and faces",
+     "text": "Do they look right?"
+    },
+    {
+     "kopf": "Gibberish text",
+     "text": "Is there any nonsense text anywhere?"
+    },
+    {
+     "kopf": "Logos",
+     "text": "Is there a logo that does not belong to you?"
+    },
+    {
+     "kopf": "Real photo?",
+     "text": "Would someone mistake this for a real photo?"
+    }
+   ],
+   "merke": "This check takes twenty seconds and saves you a lot of trouble.",
+   "bild": false
+  },
+  {
+   "n": 43,
+   "layout": "vergleich",
+   "kicker": "Text and image",
+   "titel": "Text and image tell the same story",
+   "items": [
+    {
+     "kopf": "Text first",
+     "text": "Write the text first, then ask for an image motif that explains the post at a glance.",
+     "punkte": [
+      "Adjust the text to what is actually visible",
+      "Ask for an image brief without text"
+     ]
+    },
+    {
+     "kopf": "Alt text",
+     "text": "People who cannot see images need a short description of the motif.",
+     "punkte": [
+      "Platforms provide a field for it",
+      "Takes half a minute"
+     ]
+    }
+   ],
+   "merke": "Half a minute for alt text is well spent.",
+   "bild": false
+  },
+  {
+   "n": 44,
+   "layout": "schritte",
+   "kicker": "Where to use it",
+   "titel": "Practice in this order",
+   "items": [
+    {
+     "kopf": "Individual posts",
+     "text": "First ten good individual posts."
+    },
+    {
+     "kopf": "A short series",
+     "text": "Then a series on one topic."
+    },
+    {
+     "kopf": "Your style",
+     "text": "Along the way you find your style almost incidentally."
+    },
+    {
+     "kopf": "Brand strategy last",
+     "text": "Starting with the big strategy means weeks over papers. Posts bring feedback."
+    }
+   ],
+   "merke": "Feedback is the best raw material for any strategy.",
+   "bild": false
+  },
+  {
+   "n": 45,
+   "layout": "statement",
+   "kicker": "Avatar videos",
+   "titel": "An artificial speaker for explainers",
+   "items": [
+    {
+     "kopf": "Typed text, spoken.",
+     "text": "You type a text and an artificial person speaks it, also in other languages. Useful for instructions that change often. For trust, your own face is usually stronger. Label such videos as AI-generated and have translations checked."
+    }
+   ],
+   "merke": "Never impersonate a real person without explicit permission.",
+   "bild": false
+  },
+  {
+   "n": 46,
+   "layout": "tabelle",
+   "kicker": "Slides",
+   "titel": "From bullet points to slides",
+   "spalten": [
+    "Step",
+    "What you do"
+   ],
+   "items": [
+    {
+     "kopf": "Outline",
+     "text": "Give a clear outline, one idea per page."
+    },
+    {
+     "kopf": "Your work",
+     "text": "Shorten, add examples from your business, check figures, swap unsuitable images."
+    },
+    {
+     "kopf": "Confidential",
+     "text": "Do not upload confidential documents just to make slides from them."
+    }
+   ],
+   "merke": "A draft you do not touch looks like a thousand others.",
+   "bild": false
+  },
+  {
+   "n": 47,
+   "layout": "statement",
+   "kicker": "Now you",
+   "titel": "A product photo in a template",
+   "items": [
+    {
+     "kopf": "Your template.",
+     "text": "Take a photo of a product or work result, remove the background, and place it in a simple template with your color and one line of text. Fifteen minutes the first time, three afterward. Check the free features and the template terms."
+    }
+   ],
+   "merke": "Which features are free changes, so check beforehand.",
+   "bild": false
+  },
+  {
+   "n": 48,
+   "layout": "kacheln",
+   "kicker": "Moving images",
+   "titel": "Choose tools as needed",
+   "items": [
+    {
+     "kopf": "Do you lack video?",
+     "text": "A good photo with text may be enough."
+    },
+    {
+     "kopf": "Test with a real topic",
+     "text": "Use the free tier, not gimmicks."
+    },
+    {
+     "kopf": "Three questions",
+     "text": "Did it save time? Does it look like us? Am I allowed to use it commercially?"
+    }
+   ],
+   "merke": "Two nos mean the tool gets tossed out again.",
+   "bild": false
+  },
+  {
+   "n": 49,
+   "layout": "schritte",
+   "kicker": "Automation",
+   "titel": "Automation with good judgment",
+   "items": [
+    {
+     "kopf": "Low risk",
+     "text": "Scheduling posts at fixed times, and publishing a video in several formats."
+    },
+    {
+     "kopf": "Emails",
+     "text": "Advertising only with consent, always with an unsubscribe link."
+    },
+    {
+     "kopf": "Chatbots",
+     "text": "Identify as AI and hand over to you in unclear cases."
+    },
+    {
+     "kopf": "Complaints",
+     "text": "Never automate replies to complaints. A person wants to be heard by a person."
+    }
+   ],
+   "merke": "Automating is allowed. Check every step against consent and disclosure.",
+   "bild": false
+  },
+  {
+   "n": 50,
+   "layout": "statement",
+   "kicker": "Checklist",
+   "titel": "Six questions before you publish",
+   "items": [
+    {
+     "kopf": "Before you publish.",
+     "text": "Do I have the rights to everything visible? Do the people shown consent? Does it need an AI label? Is every claim correct and backed up? Is advertising recognizable? Is the legal notice correct?"
+    }
+   ],
+   "merke": "This is not legal advice, but it catches most mistakes.",
+   "bild": false
+  }
+ ]
+}
