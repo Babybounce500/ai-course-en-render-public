@@ -1,0 +1,65 @@
+[Folie 1]
+In this module you build a working routine for AI. The question is not whether a model can write something. The question is what you give it, how you check the result, and what you are willing to sign. You will leave with a checklist you can use from tomorrow on, built around your own examples.
+
+[Folie 2]
+Many people feel that AI takes work off their hands, and in part it does. It writes the first version, reformats the notes, and proposes options. But the person who sends the email, signs the report, or presents the figures still answers for them. Speed changes the work. It does not change who is accountable.
+
+[Folie 3]
+Before you open the tool, answer four questions. What must the result do for the reader? Which part is drafting work, and which part needs your judgment? What form must it take? And how will you check it? The first three make the request clear. The fourth one decides whether you can use the answer at all.
+
+[Folie 4]
+A useful rule is to hand over labour and keep decisions. Drafts, reformatting, and lists of options are good candidates, because a mistake is cheap and you see it quickly. Decisions about people, promises made in your name, and final figures are different. Here your experience and your signature are needed, and the model should only prepare the material.
+
+[Folie 5]
+Large requests such as write my report or analyse all these files produce vague results. Start with one sentence that states the goal. Then split the work into steps that each give you something you can see and judge. Mark the steps that need your judgment, and send the others one at a time. Small steps are easier to check, and a wrong step is easier to repair.
+
+[Folie 6]
+A brief for real work has three parts. The context tells the model who will read the result and why it exists. The task says what to do with which material. The form says how the output must look, for example its length, language, and structure. The prompt module of this course explains the wording in detail. This module is about what a brief must contain for work that others will rely on.
+
+[Folie 7]
+Here is a template you can keep. Write the context first, then paste the exact material and mark it as the source. Name the task with one verb and one result. Describe the form, including what to leave out. Finally, tell the model to name missing information instead of guessing. Keep the template in a text file and adapt it for each new task.
+
+[Folie 8]
+Words like good, professional, or engaging mean different things to different people. Replace them with concrete instructions. Say three bullet points in plain sentences. Paste one output you like and explain what makes it good. Name what must stay out, such as personal names, invented numbers, or jargon. And let the model ask open questions before it answers.
+
+[Folie 9]
+A fluent answer looks finished, and that is exactly the danger. The tone of a text says nothing about whether its facts are right. Treat every output as a draft of unknown reliability. Before anyone relies on it, check the parts that matter: the names, the numbers, the dates, and the claims that someone will act on.
+
+[Folie 10]
+Sort every claim in the output into two groups. Claims with a source you can open are easy to check: compare the wording with the source, and check the date and context. Claims without a source are unverified, even when they sound sure. Either find a source for them or remove them. A claim you cannot trace back is not a result. It is a guess.
+
+[Folie 11]
+A common failure looks like precision. The model writes a figure with two decimals, a percentage, or an exact amount, and it may never have seen the real value. Open the original, find the figure there, and note where you found it. If you cannot find it, the number is a placeholder. Mark it as one, or remove it before the text leaves your desk.
+
+[Folie 12]
+Four quick checks catch most problems. Open two of the sources and read the passage yourself. Recalculate totals and percentages in a spreadsheet, not in your head and not left to the model. Ask the model to argue against its own answer, and compare the two versions. Finally, ask which information it would need to be sure. A counter-check finds weak points, but it does not prove that the answer is right.
+
+[Folie 13]
+When a model sorts or extracts many items, check a sample. Pick ten items at random, not the first ten, because the first ones are often the easiest. Compare each with its source. Count the errors and note their type. Then decide. If the errors share a pattern, fix the brief and run the batch again. If they are rare and harmless, accept the batch. If they touch what matters, do the rest by hand.
+
+[Folie 14]
+Not every result needs the same check. An internal brainstorm can be read quickly, and you drop anything odd. A customer email or a summary needs a full read, plus a check of every name, date, and number. Anything touching money, law, health, or decisions about people needs every claim checked against a source, and ideally a second pair of eyes. The higher the cost of an error, the more checking it needs.
+
+[Folie 15]
+Before you paste anything, pause for three questions. Does the text contain personal data about customers, staff, or patients? Do your employer's or client's rules allow this tool for that kind of data? And can you use an invented or anonymised example instead? Often the task works just as well with a made-up name. Remove everything the task does not need, every time.
+
+[Folie 16]
+A common mistake is not malice but speed. Someone pastes a client file into a tool the organisation never checked, because it was quicker than the approved one. Use only the tools your organisation has approved for that kind of data. If none of them fits, ask before you paste. Speed is never a reason to skip that question.
+
+[Folie 17]
+Whatever you send carries your name, whether or not a model wrote the first version. You carry the consequences of every sentence in it. If your organisation asks for a note on AI use, add it plainly. Never present unchecked output as your own verified research. The note answers how the text was made. Ownership answers whether it is true, and that answer is always yours.
+
+[Folie 18]
+Some tasks need a different tool, or your own judgment first. Facts that change often, or that exist only inside your organisation, are not reliably held in a model's memory. Assessments of colleagues, applicants, or customers need context and fairness that a model cannot check for you. And long exact calculations belong in a spreadsheet. Use the model around these tasks, for drafts and questions, not as the final answer.
+
+[Folie 19]
+Most failures come from five habits. Requests that are too big. Briefs that are too thin. First answers that go out without a second look. Calm, fluent text that is trusted because of its tone. And results that nobody can later trace back to a check. None of these needs a special talent to fix. Each one has a simple counter in the routine on the next slide.
+
+[Folie 20]
+Here is the routine in five steps. Write the goal in one sentence. Split the task and mark the steps that need your judgment. Fill in the brief with context, task, and form, and remove personal data before anything goes into a tool. Check the result by sampling, opening the sources, recalculating the numbers, and running a counter-check. Then decide, adjust, and sign with your name. Keep this list next to your keyboard for the first month.
+
+[Folie 21]
+Three exercises make the routine yours. First, take a request you sent last week and rewrite it with the four questions and a complete brief. Second, run a batch of your own work and check ten random items against their sources. Third, list three results from your week and rate each one as low, medium, or high risk, with the check it needs. Use invented or anonymised data for all three.
+
+[Folie 22]
+To sum up, hand over the labour and keep the judgment. Decide what you hand over. Write a brief with context, task, and form. Check results through samples and sources. Protect personal data before anything goes into a tool. And stand behind what you send. Working competently with AI is a routine you can learn, not a talent you either have or lack.

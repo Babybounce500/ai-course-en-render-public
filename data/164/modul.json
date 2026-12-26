@@ -1,0 +1,501 @@
+{
+ "modul": 164,
+ "titel": "Working Competently with AI",
+ "theme": "blau",
+ "slides": [
+  {
+   "n": 1,
+   "layout": "titel",
+   "kicker": "Module 164 - Working habits",
+   "titel": "Working competently with AI",
+   "unter": "Decide what you hand over, check what comes back, and sign for the result.",
+   "pills": [
+    "Hand over",
+    "Check",
+    "Own it"
+   ],
+   "merke": "",
+   "bild": true
+  },
+  {
+   "n": 2,
+   "layout": "statement",
+   "kicker": "Core idea",
+   "titel": "AI speeds up the draft, not your responsibility",
+   "items": [
+    {
+     "kopf": "The principle",
+     "text": "A model can produce a draft in seconds. The person who sends it, decides on it, or presents it stays responsible for every claim in it. Speed moves the work; it does not move the accountability."
+    }
+   ],
+   "merke": "If you would not defend a sentence in a meeting, do not send it.",
+   "bild": false
+  },
+  {
+   "n": 3,
+   "layout": "kacheln",
+   "kicker": "Before you start",
+   "titel": "Four questions before every task",
+   "items": [
+    {
+     "kopf": "Goal",
+     "text": "What must the result do for the reader, in one sentence?"
+    },
+    {
+     "kopf": "Share",
+     "text": "Which part is drafting, and which part needs your judgment?"
+    },
+    {
+     "kopf": "Shape",
+     "text": "What must the output look like: length, format, language, audience?"
+    },
+    {
+     "kopf": "Proof",
+     "text": "How will you know the result is right before anyone relies on it?"
+    }
+   ],
+   "merke": "If you cannot answer the fourth question, the task is not ready yet.",
+   "bild": false
+  },
+  {
+   "n": 4,
+   "layout": "vergleich",
+   "kicker": "Division of labour",
+   "titel": "What you hand over and what you keep",
+   "items": [
+    {
+     "kopf": "Hand over",
+     "text": "Work where a mistake is cheap and easy to see.",
+     "punkte": [
+      "First drafts of text",
+      "Reformatting notes into a table",
+      "Lists of options to think about"
+     ]
+    },
+    {
+     "kopf": "Keep",
+     "text": "Work where a mistake has a cost or needs your experience.",
+     "punkte": [
+      "Decisions about people",
+      "Commitments made in your name",
+      "Final figures you have not checked"
+     ]
+    }
+   ],
+   "merke": "Hand over the labour, keep the decision.",
+   "bild": false
+  },
+  {
+   "n": 5,
+   "layout": "schritte",
+   "kicker": "Cut the task",
+   "titel": "Cut big tasks into pieces",
+   "items": [
+    {
+     "kopf": "Goal",
+     "text": "Write the goal of the whole task in one sentence."
+    },
+    {
+     "kopf": "Split",
+     "text": "Break it into steps that each produce one visible result."
+    },
+    {
+     "kopf": "Mark",
+     "text": "Mark every step that needs your judgment."
+    },
+    {
+     "kopf": "Hand over",
+     "text": "Send only the drafting steps, one request at a time."
+    }
+   ],
+   "merke": "One request, one result. Big requests produce vague results.",
+   "bild": false
+  },
+  {
+   "n": 6,
+   "layout": "statement",
+   "kicker": "The brief",
+   "titel": "A brief gives context, task, and form",
+   "items": [
+    {
+     "kopf": "Three parts",
+     "text": "Context says who the reader is and why the text exists. The task says what to do with which material. The form says how the output must look. Leave out what you do not need, but never leave out the form."
+    }
+   ],
+   "merke": "The prompt module of this course explains the wording. Here the content of a brief matters.",
+   "bild": false
+  },
+  {
+   "n": 7,
+   "layout": "tabelle",
+   "kicker": "Template",
+   "titel": "A brief you can reuse",
+   "spalten": [
+    "Part",
+    "What to write"
+   ],
+   "items": [
+    {
+     "kopf": "Context",
+     "text": "Reader, purpose, and what they already know."
+    },
+    {
+     "kopf": "Material",
+     "text": "The exact text or data, pasted or attached and marked as the source."
+    },
+    {
+     "kopf": "Task",
+     "text": "One verb and one result: summarise, sort, draft, compare."
+    },
+    {
+     "kopf": "Form",
+     "text": "Length, language, structure, and what to leave out."
+    },
+    {
+     "kopf": "Gaps",
+     "text": "Tell the model to name missing information instead of guessing."
+    }
+   ],
+   "merke": "Save the brief as a text file and adjust it for each task.",
+   "bild": false
+  },
+  {
+   "n": 8,
+   "layout": "kacheln",
+   "kicker": "Examples",
+   "titel": "Show, do not only describe",
+   "items": [
+    {
+     "kopf": "Concrete words",
+     "text": "Say \"three bullets, plain sentences\" instead of \"make it good\"."
+    },
+    {
+     "kopf": "One sample",
+     "text": "Paste one output you like and say what makes it good."
+    },
+    {
+     "kopf": "Exclusions",
+     "text": "Name what must stay out, such as names, invented numbers, or jargon."
+    },
+    {
+     "kopf": "Questions",
+     "text": "Ask the model to list open questions before it answers."
+    }
+   ],
+   "merke": "A good example does more work than three adjectives.",
+   "bild": false
+  },
+  {
+   "n": 9,
+   "layout": "statement",
+   "kicker": "Results",
+   "titel": "Every result is a draft until you check it",
+   "items": [
+    {
+     "kopf": "Status",
+     "text": "A fluent answer looks finished. Its tone says nothing about whether its facts are right. Treat each output as a draft of unknown reliability until you have checked the parts that matter."
+    }
+   ],
+   "merke": "Fluent is not the same as correct.",
+   "bild": false
+  },
+  {
+   "n": 10,
+   "layout": "vergleich",
+   "kicker": "Sources",
+   "titel": "Sourced claims and unsourced claims",
+   "items": [
+    {
+     "kopf": "With a source",
+     "text": "You can open it and find the claim there.",
+     "punkte": [
+      "Compare the wording with the source",
+      "Check the date and the context"
+     ]
+    },
+    {
+     "kopf": "Without a source",
+     "text": "The model states it from memory or from nothing.",
+     "punkte": [
+      "Treat it as unverified",
+      "Find a source or drop the claim"
+     ]
+    }
+   ],
+   "merke": "No source you can open means no claim you can use.",
+   "bild": false
+  },
+  {
+   "n": 11,
+   "layout": "bildkarten",
+   "kicker": "Pitfall",
+   "titel": "Pitfall: the plausible number",
+   "items": [
+    {
+     "kopf": "What happens",
+     "text": "The model writes a figure that looks exact, such as a percentage or an amount, and it may never have seen the real value."
+    },
+    {
+     "kopf": "Check",
+     "text": "Open the original, find the figure there, and note the page or cell."
+    },
+    {
+     "kopf": "Rule",
+     "text": "A number without a source you can open is a placeholder, not a fact."
+    }
+   ],
+   "merke": "Mark every number you have not checked as a placeholder.",
+   "bild": false
+  },
+  {
+   "n": 12,
+   "layout": "kacheln",
+   "kicker": "Quick checks",
+   "titel": "Four quick checks before you use a result",
+   "items": [
+    {
+     "kopf": "Source",
+     "text": "Open two of the sources and read the passage yourself."
+    },
+    {
+     "kopf": "Arithmetic",
+     "text": "Recalculate every total and percentage in a spreadsheet."
+    },
+    {
+     "kopf": "Counter-check",
+     "text": "Ask the model to argue against its own answer, then compare the two."
+    },
+    {
+     "kopf": "Gap",
+     "text": "Ask which information it would need to be sure."
+    }
+   ],
+   "merke": "The counter-check finds weak points. It does not prove the answer.",
+   "bild": false
+  },
+  {
+   "n": 13,
+   "layout": "schritte",
+   "kicker": "Sampling",
+   "titel": "Check a batch by sampling",
+   "items": [
+    {
+     "kopf": "Draw",
+     "text": "Pick ten items at random, not the first ten."
+    },
+    {
+     "kopf": "Compare",
+     "text": "Check each one against its source or your own label."
+    },
+    {
+     "kopf": "Count",
+     "text": "Note every error and its type, such as an invented value or a wrong label."
+    },
+    {
+     "kopf": "Decide",
+     "text": "Accept the batch, fix the brief and rerun it, or do the rest by hand."
+    }
+   ],
+   "merke": "Ten checked items tell you more than a confident sentence.",
+   "bild": false
+  },
+  {
+   "n": 14,
+   "layout": "tabelle",
+   "kicker": "Risk",
+   "titel": "Match the depth of the check to the risk",
+   "spalten": [
+    "Risk",
+    "Minimum check"
+   ],
+   "items": [
+    {
+     "kopf": "Low: internal brainstorm",
+     "text": "Quick read, and drop anything odd."
+    },
+    {
+     "kopf": "Medium: customer email or summary",
+     "text": "Read it fully and check every name, date, and number."
+    },
+    {
+     "kopf": "High: money, law, health, or people",
+     "text": "Check every claim against a source, and have a second person review it."
+    }
+   ],
+   "merke": "The higher the cost of an error, the more checking it needs.",
+   "bild": false
+  },
+  {
+   "n": 15,
+   "layout": "statement",
+   "kicker": "Privacy",
+   "titel": "Before you paste, check what you share",
+   "items": [
+    {
+     "kopf": "Ask first",
+     "text": "Does the text contain personal data about customers, staff, or patients? Do the rules of your employer or client allow this tool for that data? Can you use an invented or anonymised example instead?"
+    }
+   ],
+   "merke": "Remove what the task does not need, every time.",
+   "bild": false
+  },
+  {
+   "n": 16,
+   "layout": "bildkarten",
+   "kicker": "Pitfall",
+   "titel": "Pitfall: the tool nobody approved",
+   "items": [
+    {
+     "kopf": "What happens",
+     "text": "Someone pastes a client file into a tool the organisation never checked, because it was faster."
+    },
+    {
+     "kopf": "Check",
+     "text": "Use only the tools your organisation has approved for that kind of data. If none fits, ask before you paste."
+    },
+    {
+     "kopf": "Rule",
+     "text": "Speed is never a reason to skip the question."
+    }
+   ],
+   "merke": "The convenient tool is not automatically the allowed tool.",
+   "bild": false
+  },
+  {
+   "n": 17,
+   "layout": "statement",
+   "kicker": "Responsibility",
+   "titel": "You own what you send",
+   "items": [
+    {
+     "kopf": "Ownership",
+     "text": "Your name goes under the result, so you carry the consequences of every sentence in it. If your organisation requires a note on AI use, add it. Never present unchecked output as your own verified research."
+    }
+   ],
+   "merke": "Disclose the tool when the rules ask for it. Own the content always.",
+   "bild": false
+  },
+  {
+   "n": 18,
+   "layout": "bildkarten",
+   "kicker": "Limits",
+   "titel": "Where AI is the wrong first tool",
+   "items": [
+    {
+     "kopf": "Recent or local facts",
+     "text": "Events, rules, or figures that change often, or that exist only inside your organisation."
+    },
+    {
+     "kopf": "Judgment about people",
+     "text": "Assessments of colleagues, applicants, or customers, where fairness and context matter."
+    },
+    {
+     "kopf": "Exact calculation",
+     "text": "Long arithmetic or precise tables, where a spreadsheet is more reliable."
+    }
+   ],
+   "merke": "Use AI for drafts around these tasks, not as the final answer.",
+   "bild": false
+  },
+  {
+   "n": 19,
+   "layout": "kacheln",
+   "kicker": "Failure patterns",
+   "titel": "Five habits that cause most failures",
+   "items": [
+    {
+     "kopf": "Too big",
+     "text": "One request asks for everything at once."
+    },
+    {
+     "kopf": "Too thin",
+     "text": "The brief has no context, no form, and no example."
+    },
+    {
+     "kopf": "Taken as is",
+     "text": "The first answer goes out without a second look."
+    },
+    {
+     "kopf": "Trusted tone",
+     "text": "A calm, fluent text is read as a checked text."
+    },
+    {
+     "kopf": "No proof",
+     "text": "Later, nobody can say how the result was checked."
+    }
+   ],
+   "merke": "Each habit has a fix in the routine on the next slide.",
+   "bild": false
+  },
+  {
+   "n": 20,
+   "layout": "schritte",
+   "kicker": "Your routine",
+   "titel": "A five-step routine for every task",
+   "items": [
+    {
+     "kopf": "Goal",
+     "text": "Write the goal in one sentence."
+    },
+    {
+     "kopf": "Split",
+     "text": "Cut the task into steps and mark the ones that need your judgment."
+    },
+    {
+     "kopf": "Brief",
+     "text": "Fill in context, task, and form, and remove personal data first."
+    },
+    {
+     "kopf": "Check",
+     "text": "Sample, open the sources, recalculate the numbers, run a counter-check."
+    },
+    {
+     "kopf": "Sign",
+     "text": "Decide, adjust, and stand behind the result with your name."
+    }
+   ],
+   "merke": "Keep this list next to your keyboard for the first month.",
+   "bild": false
+  },
+  {
+   "n": 21,
+   "layout": "tabelle",
+   "kicker": "Practice",
+   "titel": "Three exercises with your own material",
+   "spalten": [
+    "Exercise",
+    "What to do"
+   ],
+   "items": [
+    {
+     "kopf": "1. Rewrite a request",
+     "text": "Take one request you sent last week and rewrite it with the four questions and a complete brief."
+    },
+    {
+     "kopf": "2. Sample ten",
+     "text": "Run one batch of your own work and check ten random items against the source."
+    },
+    {
+     "kopf": "3. Rate your risk",
+     "text": "List three results from your week, rate each as low, medium, or high, and name the check it needs."
+    }
+   ],
+   "merke": "Use invented or anonymised data for the exercises.",
+   "bild": false
+  },
+  {
+   "n": 22,
+   "layout": "statement",
+   "kicker": "Summary",
+   "titel": "Hand over the labour, keep the judgment",
+   "items": [
+    {
+     "kopf": "Take away",
+     "text": "Decide what you hand over, write a brief with context, task, and form, check results through samples and sources, protect personal data, and stand behind what you send."
+    }
+   ],
+   "merke": "Competent work with AI is a routine, not a talent.",
+   "bild": false
+  }
+ ]
+}
