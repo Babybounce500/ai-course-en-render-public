@@ -1,0 +1,1044 @@
+{
+ "modul": 10,
+ "titel": "From idea to a measured decision",
+ "theme": "tuerkis",
+ "slides": [
+  {
+   "n": 1,
+   "layout": "titel",
+   "kicker": "Module 10",
+   "titel": "From idea to a measured decision",
+   "unter": "Find where AI creates value, then run one process for four weeks with real numbers and decide at the end.",
+   "pills": [
+    "Value",
+    "Pilot",
+    "Metrics",
+    "Decision"
+   ],
+   "merke": "",
+   "bild": true
+  },
+  {
+   "n": 2,
+   "layout": "kacheln",
+   "kicker": "Goals",
+   "titel": "Four goals for this module",
+   "items": [
+    {
+     "kopf": "Estimate honestly",
+     "text": "Where AI saves time or improves quality."
+    },
+    {
+     "kopf": "Choose tools",
+     "text": "Suitable for the task, the data and the budget."
+    },
+    {
+     "kopf": "Plan with a metric",
+     "text": "With a metric and a person responsible."
+    },
+    {
+     "kopf": "Dare to decide",
+     "text": "Even against a project you have already put hours into."
+    }
+   ],
+   "merke": "Set the standard before you start. Whoever has put hours in likes to be right.",
+   "bild": false
+  },
+  {
+   "n": 3,
+   "layout": "statement",
+   "kicker": "Value",
+   "titel": "A tool alone is not value yet",
+   "items": [
+    {
+     "kopf": "Value is a smaller annoyance.",
+     "text": "Value appears when a specific annoyance gets smaller: the answer arrives the same day, the quote is faster, less falls through the cracks. Ask: what would a customer notice if you started with AI tomorrow?"
+    }
+   ],
+   "merke": "If the answer is 'nothing', an internal relief is fine too.",
+   "bild": false
+  },
+  {
+   "n": 4,
+   "layout": "statement",
+   "kicker": "Business models",
+   "titel": "Four paths, one question",
+   "items": [
+    {
+     "kopf": "Who pays, and why you?",
+     "text": "Service, subscription, license or shared revenue. Each path comes down to the same question: who pays for it, and why specifically with you?"
+    }
+   ],
+   "merke": "Test before you build: ask five people in your target audience about their problem, without selling your idea.",
+   "bild": false
+  },
+  {
+   "n": 5,
+   "layout": "schritte",
+   "kicker": "Growth",
+   "titel": "Grow in stages",
+   "items": [
+    {
+     "kopf": "Cost ceiling first",
+     "text": "Set the cost ceiling first, then the advertising."
+    },
+    {
+     "kopf": "One step at a time",
+     "text": "One area, one customer group, one location."
+    },
+    {
+     "kopf": "Next only when ready",
+     "text": "The next one comes only once it works in the current one."
+    },
+    {
+     "kopf": "Plan follow-ups",
+     "text": "Who answers the follow-up questions when things go well?"
+    }
+   ],
+   "merke": "What fits ten cases can get stuck at a thousand, for example in support.",
+   "bild": false
+  },
+  {
+   "n": 6,
+   "layout": "kacheln",
+   "kicker": "Sustainability",
+   "titel": "Three things carry an undertaking",
+   "items": [
+    {
+     "kopf": "Works reliably",
+     "text": "Grade your idea honestly on each point."
+    },
+    {
+     "kopf": "Runs without a manual",
+     "text": "It can be operated by people who did not build it."
+    },
+    {
+     "kopf": "Someone maintains it",
+     "text": "Someone keeps developing it further."
+    }
+   ],
+   "merke": "The weakest one decides. Ask what happens if no one touches it for four weeks.",
+   "bild": false
+  },
+  {
+   "n": 7,
+   "layout": "vergleich",
+   "kicker": "Tool groups",
+   "titel": "None of these replaces your control",
+   "items": [
+    {
+     "kopf": "Text and images",
+     "text": "Assistants for text, generators for motifs.",
+     "punkte": [
+      "Read every text through",
+      "Check hands, writing and details in images"
+     ]
+    },
+    {
+     "kopf": "Text recognition",
+     "text": "Turns paper into text, and it makes mistakes.",
+     "punkte": [
+      "Do spot checks on documents",
+      "Part of the cost of using the tool"
+     ]
+    }
+   ],
+   "merke": "Label images that could be mistaken for a real photo of your work when they are not one.",
+   "bild": false
+  },
+  {
+   "n": 8,
+   "layout": "schritte",
+   "kicker": "Costs",
+   "titel": "Price per use, not per month",
+   "items": [
+    {
+     "kopf": "Calculate one process",
+     "text": "What does a single process cost in fees?"
+    },
+    {
+     "kopf": "Compare",
+     "text": "What do you take in for it? If both are close, you have work, not a business."
+    },
+    {
+     "kopf": "Set warnings",
+     "text": "Thresholds, so you do not learn about the cost from the monthly bill."
+    }
+   ],
+   "merke": "A popular offer costs you more the better it goes.",
+   "bild": false
+  },
+  {
+   "n": 9,
+   "layout": "statement",
+   "kicker": "Online retail",
+   "titel": "Test against a control group",
+   "items": [
+    {
+     "kopf": "Recommendations and ads.",
+     "text": "Recommendations, answered questions and advertising all use data about people. You need a legal basis, often consent, and must say an automated system responds. Test one group with the function and one without."
+    }
+   ],
+   "merke": "Only a control group shows whether the function or the season raised revenue.",
+   "bild": false
+  },
+  {
+   "n": 10,
+   "layout": "kacheln",
+   "kicker": "Advertising",
+   "titel": "Many ads quickly is not good ads",
+   "items": [
+    {
+     "kopf": "Variants",
+     "text": "AI designs several variants quickly. Speed alone does not make them good."
+    },
+    {
+     "kopf": "One change per test",
+     "text": "Change only one thing, such as the headline."
+    },
+    {
+     "kopf": "Define success first",
+     "text": "Measure inquiries, not just clicks."
+    },
+    {
+     "kopf": "Stay correct",
+     "text": "Every statement in the ad must be true."
+    }
+   ],
+   "merke": "An invented 'only today' or invented praise is not clever, but impermissible.",
+   "bild": false
+  },
+  {
+   "n": 11,
+   "layout": "vergleich",
+   "kicker": "Data analysis",
+   "titel": "Patterns, forecasts and simple lists",
+   "items": [
+    {
+     "kopf": "Patterns",
+     "text": "Analysis finds patterns, including ones that do not exist.",
+     "punkte": [
+      "Forecasts are estimates with uncertainty",
+      "A smaller data set means more uncertainty"
+     ]
+    },
+    {
+     "kopf": "Start simple",
+     "text": "A clean list often beats a forecast.",
+     "punkte": [
+      "Which service brings in how much?",
+      "Which customers come back?"
+     ]
+    }
+   ],
+   "merke": "If you try a forecast, write it down and compare it later with reality.",
+   "bild": false
+  },
+  {
+   "n": 12,
+   "layout": "tabelle",
+   "kicker": "Tools",
+   "titel": "Choose tools by your bottleneck",
+   "spalten": [
+    "Task",
+    "Choose by"
+   ],
+   "items": [
+    {
+     "kopf": "Texts",
+     "text": "Assistants. Choose by your bottleneck, not by popularity."
+    },
+    {
+     "kopf": "Images",
+     "text": "Generators for motifs and drafts."
+    },
+    {
+     "kopf": "Workflows",
+     "text": "Tools that connect the steps."
+    },
+    {
+     "kopf": "Existing plans",
+     "text": "Check whether the feature is already included before you subscribe."
+    }
+   ],
+   "merke": "Keep a list of subscriptions with price and last use. Cancel anything untouched for two months.",
+   "bild": false
+  },
+  {
+   "n": 13,
+   "layout": "statement",
+   "kicker": "Plans",
+   "titel": "Enterprise or business plan",
+   "items": [
+    {
+     "kopf": "Read what applies.",
+     "text": "Enterprise plans bring more management and contractual data protection commitments. Small businesses often find a suitable business plan below that. Check whether training uses your inputs, how long data is stored, and where."
+    }
+   ],
+   "merke": "Run a pilot with one use case. Decide after the trial, not after the sales slide.",
+   "bild": false
+  },
+  {
+   "n": 14,
+   "layout": "schritte",
+   "kicker": "Extraction",
+   "titel": "Document extraction in four stations",
+   "items": [
+    {
+     "kopf": "Capture",
+     "text": "Automatic extraction pays off when volume is high."
+    },
+    {
+     "kopf": "Review",
+     "text": "A person checks the result. This step must never be missing."
+    },
+    {
+     "kopf": "Transfer",
+     "text": "The checked data moves into the target system."
+    },
+    {
+     "kopf": "File",
+     "text": "The document ends up filed where it belongs."
+    }
+   ],
+   "merke": "Measure time and error rate before and after. Liability for misread numbers belongs in the contract.",
+   "bild": false
+  },
+  {
+   "n": 15,
+   "layout": "kacheln",
+   "kicker": "Connections",
+   "titel": "Build the chain from few links",
+   "items": [
+    {
+     "kopf": "Few, understood links",
+     "text": "Every connection is a point that can break."
+    },
+    {
+     "kopf": "Approval before outward",
+     "text": "Set an approval before anything goes outward."
+    },
+    {
+     "kopf": "Consistent appearance",
+     "text": "Define colors, tone and examples once, and pass them along."
+    }
+   ],
+   "merke": "A consistent appearance has more impact than any additional tool.",
+   "bild": false
+  },
+  {
+   "n": 16,
+   "layout": "statement",
+   "kicker": "Expansion",
+   "titel": "Reach is technical, customers are not",
+   "items": [
+    {
+     "kopf": "Answer before you expand.",
+     "text": "Large cloud providers make global reach technically possible, but they do not bring customers. Which language do you offer support in, which law applies, and who is reachable?"
+    }
+   ],
+   "merke": "For most, delivering more to existing customers is a better next step than foreign markets.",
+   "bild": false
+  },
+  {
+   "n": 17,
+   "layout": "schritte",
+   "kicker": "Starting point",
+   "titel": "Start inside your own business",
+   "items": [
+    {
+     "kopf": "Summaries",
+     "text": "Help with summarizing meetings, finding documents and scheduling jobs."
+    },
+    {
+     "kopf": "No risk to customers",
+     "text": "You test without risk to customers and know the processes."
+    },
+    {
+     "kopf": "Find the pain point",
+     "text": "Pick the process that is complained about most often."
+    }
+   ],
+   "merke": "The experience you gather later makes you credible when you help others.",
+   "bild": false
+  },
+  {
+   "n": 18,
+   "layout": "statement",
+   "kicker": "Brand",
+   "titel": "Your brand comes from reliable delivery",
+   "items": [
+    {
+     "kopf": "Consistency is not identity.",
+     "text": "AI creates texts and images that fit together, but your brand does not arise from that. It arises from what you reliably deliver. Show real work with real photos, with the permission of those involved."
+    }
+   ],
+   "merke": "Label generated images where someone might mistake them for real. Trust is hard to build and quick to lose.",
+   "bild": false
+  },
+  {
+   "n": 19,
+   "layout": "schritte",
+   "kicker": "Content",
+   "titel": "Content that brings customers",
+   "items": [
+    {
+     "kopf": "Target audience",
+     "text": "Understand who you are writing for."
+    },
+    {
+     "kopf": "Search terms",
+     "text": "Know the terms your audience uses."
+    },
+    {
+     "kopf": "Channels",
+     "text": "Publish on channels that suit them."
+    },
+    {
+     "kopf": "Reach you",
+     "text": "State clearly how people can reach you."
+    }
+   ],
+   "merke": "Answer one question thoroughly each week. After three months, do more of what generated inquiries.",
+   "bild": false
+  },
+  {
+   "n": 20,
+   "layout": "statement",
+   "kicker": "Digital products",
+   "titel": "Built once, but nothing sells itself",
+   "items": [
+    {
+     "kopf": "People pay for experience.",
+     "text": "Guides, courses and AI software are tempting. The buyer can write what AI writes in ten minutes.People pay for experience, vetted templates and results. Paid courses with support may need approval under the distance-learning protection law."
+    }
+   ],
+   "merke": "Clarify this question before your first sale.",
+   "bild": false
+  },
+  {
+   "n": 21,
+   "layout": "kacheln",
+   "kicker": "Personal data",
+   "titel": "Pre-sorting inquiries and personal data",
+   "items": [
+    {
+     "kopf": "Minimal data",
+     "text": "Take only what you really need."
+    },
+    {
+     "kopf": "Rights of people",
+     "text": "Access, objection and deletion apply to them."
+    },
+    {
+     "kopf": "Disclose bots",
+     "text": "A chatbot that pre-qualifies says so and offers a human."
+    },
+    {
+     "kopf": "Humans decide",
+     "text": "Do not exclude anyone automatically in matters that carry weight."
+    }
+   ],
+   "merke": "Sorting inquiries processes people's data, so their rights apply from the start.",
+   "bild": false
+  },
+  {
+   "n": 22,
+   "layout": "statement",
+   "kicker": "Niche",
+   "titel": "A narrow niche beats a broad idea",
+   "items": [
+    {
+     "kopf": "Find a niche first.",
+     "text": "Your own benefit can become an offering: find a niche, develop a solution, enter the market, expand. Not 'AI for companies', but 'proposal templates for painting businesses', an invented example."
+    }
+   ],
+   "merke": "The narrower the niche, the easier it is to find conversation partners. Broaden once early customers are satisfied.",
+   "bild": false
+  },
+  {
+   "n": 23,
+   "layout": "vergleich",
+   "kicker": "Image generators",
+   "titel": "Motifs are fine, logos need a human",
+   "items": [
+    {
+     "kopf": "Image generators",
+     "text": "Good for moods and drafts, with a recognizable style.",
+     "punkte": [
+      "Check the terms of use of your plan",
+      "Discard images that resemble brands or real people"
+     ]
+    },
+    {
+     "kopf": "Your logo",
+     "text": "Purely AI images are hard to protect as your own work.",
+     "punkte": [
+      "A human is the better choice for a logo",
+      "Use the generator for drafts and moods"
+     ]
+    }
+   ],
+   "merke": "Check terms and resemblance before every use, for example with Midjourney images.",
+   "bild": false
+  },
+  {
+   "n": 24,
+   "layout": "kacheln",
+   "kicker": "Video",
+   "titel": "Videos with artificial speakers",
+   "items": [
+    {
+     "kopf": "Training courses",
+     "text": "Adjust the text and regenerate the video when content changes."
+    },
+    {
+     "kopf": "Label them",
+     "text": "Never recreate a real person without their express consent."
+    },
+    {
+     "kopf": "Your own face",
+     "text": "For customer outreach, a smartphone video often works better."
+    },
+    {
+     "kopf": "Ask your customers",
+     "text": "Try both and ask which they prefer."
+    }
+   ],
+   "merke": "Synthetic speakers suit training that changes often. Your own face suits outreach.",
+   "bild": false
+  },
+  {
+   "n": 25,
+   "layout": "statement",
+   "kicker": "Your project",
+   "titel": "Write your one-sentence project",
+   "items": [
+    {
+     "kopf": "Three parts.",
+     "text": "Which process improves, how you measure it, and by when you decide. Example: 'Quotes should be ready in half the time, measured in minutes per item, decision in four weeks.' Write your own sentence now."
+    }
+   ],
+   "merke": "If it does not fit on one line, the project is still too big.",
+   "bild": false
+  },
+  {
+   "n": 26,
+   "layout": "statement",
+   "kicker": "Example",
+   "titel": "An invented painter",
+   "items": [
+    {
+     "kopf": "Four staff, eight quotes a week.",
+     "text": "Each quote takes three-quarters of an hour. The assistant drafts from a template, and the master painter checks the prices. The AI does not calculate. Now take your own three facts: who, what and how often?"
+    }
+   ],
+   "merke": "Only the business is invented. The method is the one you use for your own process.",
+   "bild": false
+  },
+  {
+   "n": 27,
+   "layout": "schritte",
+   "kicker": "Baseline",
+   "titel": "Measure the baseline first",
+   "items": [
+    {
+     "kopf": "Time it",
+     "text": "For one week, measure the minutes each process takes."
+    },
+    {
+     "kopf": "Count errors",
+     "text": "Errors or follow-up questions per ten cases."
+    },
+    {
+     "kopf": "Include rework",
+     "text": "What the effort costs today, including rework."
+    },
+    {
+     "kopf": "Do not estimate",
+     "text": "Most people are far off with their estimates, in one direction or the other."
+    }
+   ],
+   "merke": "Without these numbers, later you can only make claims.",
+   "bild": false
+  },
+  {
+   "n": 28,
+   "layout": "kacheln",
+   "kicker": "Roles",
+   "titel": "Three roles, even if you work alone",
+   "items": [
+    {
+     "kopf": "Decides",
+     "text": "One person decides."
+    },
+    {
+     "kopf": "Checks",
+     "text": "One checks professionally whether the results are correct."
+    },
+    {
+     "kopf": "Technology",
+     "text": "One takes care of access and technology."
+    }
+   ],
+   "merke": "Working alone? Find someone who asks after four weeks: 'And, was it worth it?'",
+   "bild": false
+  },
+  {
+   "n": 29,
+   "layout": "schritte",
+   "kicker": "Week one",
+   "titel": "Week one: preparation",
+   "items": [
+    {
+     "kopf": "Describe the process",
+     "text": "Write it step by step, exactly as it works today."
+    },
+    {
+     "kopf": "Collect templates",
+     "text": "Gather examples and remove names and amounts that do not belong."
+    },
+    {
+     "kopf": "Check permission",
+     "text": "Clarify whether your tool may process this data."
+    }
+   ],
+   "merke": "The week feels like nothing is happening. It decides whether week two succeeds.",
+   "bild": false
+  },
+  {
+   "n": 30,
+   "layout": "schritte",
+   "kicker": "Week two",
+   "titel": "Week two: build and test",
+   "items": [
+    {
+     "kopf": "Ten test cases",
+     "text": "Write the instructions or skill, with ten cases and expected results."
+    },
+    {
+     "kopf": "Run and fix",
+     "text": "Note the errors, make targeted changes, and run it again."
+    },
+    {
+     "kopf": "Two tricky cases",
+     "text": "Include two tricky cases in the test set."
+    },
+    {
+     "kopf": "Good enough",
+     "text": "Stop when it is good for everyday use, not when it is perfect."
+    }
+   ],
+   "merke": "It will never be perfect.",
+   "bild": false
+  },
+  {
+   "n": 31,
+   "layout": "kacheln",
+   "kicker": "Week three",
+   "titel": "Week three: real cases, checked",
+   "items": [
+    {
+     "kopf": "Check every result",
+     "text": "You check each result before it goes out."
+    },
+    {
+     "kopf": "Count",
+     "text": "Time, corrections and failures."
+    },
+    {
+     "kopf": "Daily question",
+     "text": "Ask the team briefly what annoyed them, and take notes."
+    },
+    {
+     "kopf": "Keep the old method",
+     "text": "If it gets stuck on a hectic day, no one should be stuck."
+    }
+   ],
+   "merke": "The most honest answers come when you do not defend yourself, but take notes.",
+   "bild": false
+  },
+  {
+   "n": 32,
+   "layout": "schritte",
+   "kicker": "Week four",
+   "titel": "Week four: evaluate and decide",
+   "items": [
+    {
+     "kopf": "Compare",
+     "text": "Put the new numbers next to the starting value, including tool costs, checking time and maintenance."
+    },
+    {
+     "kopf": "Decide",
+     "text": "Expand, change or end it."
+    },
+    {
+     "kopf": "Justify",
+     "text": "Write the decision down with a one-sentence reason."
+    }
+   ],
+   "merke": "'We'll see how it goes' is not a decision, but the start of a forgotten automation.",
+   "bild": false
+  },
+  {
+   "n": 33,
+   "layout": "statement",
+   "kicker": "Example",
+   "titel": "Before and after, as an assumption",
+   "items": [
+    {
+     "kopf": "Eight quotes, six hours.",
+     "text": "At forty-five minutes each, that is six hours. If it drops to twenty minutes per quote, it is two hours forty. But setup, maintenance and fees are still missing, and it might end up at thirty minutes."
+    }
+   ],
+   "merke": "That is why the slide says: measure it yourself.",
+   "bild": false
+  },
+  {
+   "n": 34,
+   "layout": "kacheln",
+   "kicker": "Costs",
+   "titel": "Costs have three drawers",
+   "items": [
+    {
+     "kopf": "One-time",
+     "text": "Setup, testing and training."
+    },
+    {
+     "kopf": "Ongoing",
+     "text": "License, consumption and the time for reviewing."
+    },
+    {
+     "kopf": "Often forgotten",
+     "text": "Rework when a model or program changes."
+    }
+   ],
+   "merke": "Write a number in each drawer, even a rough one. An estimate can be corrected, a missing number cannot.",
+   "bild": false
+  },
+  {
+   "n": 35,
+   "layout": "statement",
+   "kicker": "Counter-calculation",
+   "titel": "Does it still pay after the stress test?",
+   "items": [
+    {
+     "kopf": "Assume and deduct.",
+     "text": "Assume three hours and twenty minutes remain per week, valued at your hourly rate. Deduct the license fee and half an hour of maintenance. Then halve the savings: if it still pays, continue. If it pays only in the best case, be cautious."
+    }
+   ],
+   "merke": "Ask what you will actually do with the time you gain.",
+   "bild": false
+  },
+  {
+   "n": 36,
+   "layout": "schritte",
+   "kicker": "People",
+   "titel": "A project succeeds with people",
+   "items": [
+    {
+     "kopf": "Say what it is for",
+     "text": "Be open about what the AI is intended for and what it is not."
+    },
+    {
+     "kopf": "Involve the doers",
+     "text": "Whoever does the process today knows the exceptions."
+    },
+    {
+     "kopf": "Thank error reports",
+     "text": "Whoever reports a mistake gets thanks, not eye-rolling."
+    },
+    {
+     "kopf": "Involve representatives",
+     "text": "Involve employee representatives early where co-determination rights apply."
+    }
+   ],
+   "merke": "Ask early whether there is a works council or whether performance data is recorded.",
+   "bild": false
+  },
+  {
+   "n": 37,
+   "layout": "statement",
+   "kicker": "Failure",
+   "titel": "Ending a trial is not a failure",
+   "items": [
+    {
+     "kopf": "Find the cause.",
+     "text": "Were the data unusable, the process unclear, the tool unsuitable, or did no one want to take part? Write three sentences about it, then take the next process from your Module 6 list."
+    }
+   ],
+   "merke": "Knowing this after four weeks is better than knowing it after a year.",
+   "bild": false
+  },
+  {
+   "n": 38,
+   "layout": "kacheln",
+   "kicker": "Success",
+   "titel": "If it worked, secure it",
+   "items": [
+    {
+     "kopf": "Secure it",
+     "text": "Coverage, instructions and an emergency path."
+    },
+    {
+     "kopf": "One more only",
+     "text": "Then exactly one more process, not five."
+    },
+    {
+     "kopf": "Monthly spot checks",
+     "text": "Quality can decline when prices, services or models change."
+    }
+   ],
+   "merke": "Enter this appointment now, before the enthusiasm fades.",
+   "bild": false
+  },
+  {
+   "n": 39,
+   "layout": "statement",
+   "kicker": "One page",
+   "titel": "Everything on one page",
+   "items": [
+    {
+     "kopf": "Your roadmap.",
+     "text": "At the top: goal, metric and deadline. In the middle: steps, responsibilities and risks. At the bottom: the decision and the next date. It is not a document for filing, but a page you can see."
+    }
+   ],
+   "merke": "If something changes, cross it out and write next to it. That is project work, not a flaw.",
+   "bild": false
+  },
+  {
+   "n": 40,
+   "layout": "schritte",
+   "kicker": "Roadmap",
+   "titel": "Three stages, in this order",
+   "items": [
+    {
+     "kopf": "Now",
+     "text": "One task in four weeks."
+    },
+    {
+     "kopf": "Then",
+     "text": "A second one related to the first, such as follow-up emails after offers."
+    },
+    {
+     "kopf": "Later",
+     "text": "Connections between programs, once the foundation works."
+    }
+   ],
+   "merke": "Resist starting at stage three. It looks most impressive and fails most expensively.",
+   "bild": false
+  },
+  {
+   "n": 41,
+   "layout": "kacheln",
+   "kicker": "Priorities",
+   "titel": "Order your ideas by time saved and effort",
+   "items": [
+    {
+     "kopf": "Big gain, easy setup",
+     "text": "Do these first. They save a lot, need little effort and can cause little harm."
+    },
+    {
+     "kopf": "Big effort, small gain",
+     "text": "Eliminate these entirely."
+    },
+    {
+     "kopf": "Everything else",
+     "text": "Keep them as options for later."
+    }
+   ],
+   "merke": "Eliminating creates space.",
+   "bild": false
+  },
+  {
+   "n": 42,
+   "layout": "tabelle",
+   "kicker": "Honest table",
+   "titel": "A table that shows the bad values too",
+   "spalten": [
+    "Column",
+    "What to enter"
+   ],
+   "items": [
+    {
+     "kopf": "Task",
+     "text": "The process, in one line."
+    },
+    {
+     "kopf": "Minutes",
+     "text": "Before and after."
+    },
+    {
+     "kopf": "Errors",
+     "text": "Including the bad values, especially those."
+    },
+    {
+     "kopf": "Review time",
+     "text": "What checking costs."
+    }
+   ],
+   "merke": "A table where everything shines, no one will believe, least of all you in six months.",
+   "bild": false
+  },
+  {
+   "n": 43,
+   "layout": "statement",
+   "kicker": "Flashcard",
+   "titel": "Three lines on approval",
+   "items": [
+    {
+     "kopf": "Drafts, approval, never.",
+     "text": "Without approval: drafts and proposals. With approval: sending, changing and publishing. Never automatic: paying, deleting and decisions about people."
+    }
+   ],
+   "merke": "These three lines protect you on the day someone wants to automate everything 'just quickly'.",
+   "bild": false
+  },
+  {
+   "n": 44,
+   "layout": "schritte",
+   "kicker": "Monthly review",
+   "titel": "A thirty-minute monthly review",
+   "items": [
+    {
+     "kopf": "What went well?",
+     "text": "Look at what worked."
+    },
+    {
+     "kopf": "What went wrong?",
+     "text": "Look at what did not."
+    },
+    {
+     "kopf": "What did it cost?",
+     "text": "Check the numbers against the starting value."
+    },
+    {
+     "kopf": "One next step",
+     "text": "Decide on a single next step, not ten."
+    }
+   ],
+   "merke": "If you work alone, book it with yourself. This half hour keeps your process alive.",
+   "bild": false
+  },
+  {
+   "n": 45,
+   "layout": "kacheln",
+   "kicker": "Knowledge",
+   "titel": "Keep knowledge out of one head",
+   "items": [
+    {
+     "kopf": "One place",
+     "text": "Templates and workflows are kept in one location."
+    },
+    {
+     "kopf": "Share tricks",
+     "text": "A short round every two weeks, where someone shows a trick."
+    },
+    {
+     "kopf": "Two people",
+     "text": "At least two people understand the setup."
+    }
+   ],
+   "merke": "Imagine the builder is gone tomorrow. What would come to a standstill? Document that first.",
+   "bild": false
+  },
+  {
+   "n": 46,
+   "layout": "statement",
+   "kicker": "Service",
+   "titel": "Before you sell it as a service",
+   "items": [
+    {
+     "kopf": "Evidence, offer, legal side.",
+     "text": "First the evidence from your own operation, then a clear offer with what you deliver and what you do not, then contract, data protection, liability and trade license. Courses and training also need a check under distance-learning law."
+    }
+   ],
+   "merke": "Get advice before money flows. Afterwards, it is more expensive.",
+   "bild": false
+  },
+  {
+   "n": 47,
+   "layout": "vergleich",
+   "kicker": "Honesty",
+   "titel": "Honest offers are the smarter business",
+   "items": [
+    {
+     "kopf": "Say what you measured",
+     "text": "Name the circumstances under which a result holds.",
+     "punkte": [
+      "Say where AI falls short",
+      "No promises beyond your measurements"
+     ]
+    },
+    {
+     "kopf": "References",
+     "text": "Show them only if they are genuine.",
+     "punkte": [
+      "You have written permission",
+      "Some assignments go to those who promise more"
+     ]
+    }
+   ],
+   "merke": "The customers who stay are those whose expectations you have met.",
+   "bild": false
+  },
+  {
+   "n": 48,
+   "layout": "schritte",
+   "kicker": "Next seven days",
+   "titel": "Your next seven days",
+   "items": [
+    {
+     "kopf": "Day one",
+     "text": "Choose a process and measure the baseline."
+    },
+    {
+     "kopf": "Day three",
+     "text": "Build the first template and test it on invented cases."
+    },
+    {
+     "kopf": "Day seven",
+     "text": "Look at the result and decide whether to continue or change."
+    }
+   ],
+   "merke": "Schedule the three days now, with a time. A resolution without a time is just a wish.",
+   "bild": false
+  },
+  {
+   "n": 49,
+   "layout": "statement",
+   "kicker": "Last exercise",
+   "titel": "Goal, metric and decision date on paper",
+   "items": [
+    {
+     "kopf": "Sign it.",
+     "text": "Write down goal, metric and decision date on a sheet of paper. Name the person who may follow up, sign it, and send that person a photo of it."
+    }
+   ],
+   "merke": "The course becomes a promise to someone, and we usually keep promises better than resolutions.",
+   "bild": false
+  },
+  {
+   "n": 50,
+   "layout": "kacheln",
+   "kicker": "The end",
+   "titel": "You have reached the end",
+   "items": [
+    {
+     "kopf": "What you can do",
+     "text": "Write good prompts, review results and build workflows."
+    },
+    {
+     "kopf": "What to keep",
+     "text": "Start small, measure honestly, share what works."
+    },
+    {
+     "kopf": "Enter the start date",
+     "text": "The tools will keep changing. This attitude stays useful."
+    }
+   ],
+   "merke": "Enter the start date now.",
+   "bild": false
+  }
+ ]
+}
