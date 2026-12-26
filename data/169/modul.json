@@ -1,0 +1,520 @@
+{
+ "modul": 169,
+ "titel": "Cookbook handbook Gemini: eight practical recipes",
+ "theme": "blau",
+ "slides": [
+  {
+   "n": 1,
+   "layout": "titel",
+   "kicker": "Module 169 - Cookbook handbook Gemini",
+   "titel": "Cookbook handbook Gemini: eight practical recipes",
+   "unter": "Chat, prompts, documents, structured answers, tools, search, links and embeddings, explained in your own words.",
+   "pills": [
+    "Chat",
+    "Documents",
+    "Tools",
+    "Search"
+   ],
+   "merke": "",
+   "bild": true
+  },
+  {
+   "n": 2,
+   "layout": "statement",
+   "kicker": "Overview",
+   "titel": "Where the recipes come from",
+   "items": [
+    {
+     "kopf": "Source",
+     "text": "Google's public notebook collection for Gemini, licensed under Apache-2.0."
+    },
+    {
+     "kopf": "Our version",
+     "text": "We explain the idea in our own words; we do not copy the notebooks."
+    },
+    {
+     "kopf": "Left out",
+     "text": "Cloud project setup and billing; check the current documentation for both."
+    }
+   ],
+   "merke": "Eight recipes, one idea each, and no cloud setup needed to follow along.",
+   "bild": false
+  },
+  {
+   "n": 3,
+   "layout": "kacheln",
+   "kicker": "How to read a recipe",
+   "titel": "Every recipe has the same four parts",
+   "items": [
+    {
+     "kopf": "Goal",
+     "text": "What you want the model to do for you."
+    },
+    {
+     "kopf": "Idea",
+     "text": "The one technique that makes it work."
+    },
+    {
+     "kopf": "Mini example",
+     "text": "A short sketch of the call, not a full program."
+    },
+    {
+     "kopf": "Check",
+     "text": "How you tell whether the result is good enough."
+    }
+   ],
+   "merke": "Read the goal first, then the check; the code is only the middle.",
+   "bild": false
+  },
+  {
+   "n": 4,
+   "layout": "schritte",
+   "kicker": "Recipe 1 - Chat",
+   "titel": "A chat keeps the thread",
+   "items": [
+    {
+     "kopf": "Start a session",
+     "text": "Create one chat object and reuse it for the whole conversation."
+    },
+    {
+     "kopf": "Set a role",
+     "text": "A system instruction tells the model who it is for this chat."
+    },
+    {
+     "kopf": "Send turns",
+     "text": "Each message is added to the history, so follow-up questions make sense."
+    },
+    {
+     "kopf": "Read the history",
+     "text": "You can look back at what was said, for checks and debugging."
+    }
+   ],
+   "merke": "One chat object, many turns, one clear role.",
+   "bild": false
+  },
+  {
+   "n": 5,
+   "layout": "kacheln",
+   "kicker": "Recipe 1 - Chat",
+   "titel": "Roles and history in practice",
+   "items": [
+    {
+     "kopf": "Role instruction",
+     "text": "It sets tone and expertise for the whole conversation."
+    },
+    {
+     "kopf": "Earlier messages",
+     "text": "You can start a chat with old messages already in it."
+    },
+    {
+     "kopf": "User and model",
+     "text": "Turns alternate between the user and the model."
+    },
+    {
+     "kopf": "Code chat",
+     "text": "The same method works for code, for example to write tests for a function."
+    }
+   ],
+   "merke": "The history is what makes a chat feel like a conversation.",
+   "bild": false
+  },
+  {
+   "n": 6,
+   "layout": "kacheln",
+   "kicker": "Recipe 2 - Prompt design",
+   "titel": "Four habits for better prompts",
+   "items": [
+    {
+     "kopf": "Be concise",
+     "text": "Cut words that add noise; a short prompt is often clearer."
+    },
+    {
+     "kopf": "Be specific",
+     "text": "Name the form of answer you want, such as a list."
+    },
+    {
+     "kopf": "One task at a time",
+     "text": "Two questions in one prompt often get a muddled answer."
+    },
+    {
+     "kopf": "Watch hallucinations",
+     "text": "A model can state false facts; ask for sources and verify them."
+    }
+   ],
+   "merke": "Clear prompts beat long prompts.",
+   "bild": false
+  },
+  {
+   "n": 7,
+   "layout": "tabelle",
+   "kicker": "Recipe 2 - Prompt design",
+   "titel": "Vague versus clear, side by side",
+   "spalten": [
+    "Prompt type",
+    "Example"
+   ],
+   "items": [
+    {
+     "kopf": "Vague",
+     "text": "Tell me about Earth."
+    },
+    {
+     "kopf": "Specific",
+     "text": "Generate a list of ways that makes Earth unique compared to other planets."
+    },
+    {
+     "kopf": "Concise",
+     "text": "Suggest a name for a flower shop that sells bouquets of dried flowers."
+    },
+    {
+     "kopf": "Single task",
+     "text": "Ask one question per prompt, then ask the next one separately."
+    }
+   ],
+   "merke": "A vague prompt gets a vague answer; a specific one gets something you can use.",
+   "bild": false
+  },
+  {
+   "n": 8,
+   "layout": "schritte",
+   "kicker": "Recipe 3 - Documents",
+   "titel": "Reading a PDF step by step",
+   "items": [
+    {
+     "kopf": "Load the file",
+     "text": "The notebook reads the PDF's content with a small Python library."
+    },
+    {
+     "kopf": "Describe the target",
+     "text": "Give the model the fields or summary you need, in plain words."
+    },
+    {
+     "kopf": "Ask for a shape",
+     "text": "Request the answer in a fixed structure, so your program can use it."
+    },
+    {
+     "kopf": "Check the result",
+     "text": "Compare a few fields with the original page by hand."
+    }
+   ],
+   "merke": "Good documents in, clear questions asked, fields checked.",
+   "bild": false
+  },
+  {
+   "n": 9,
+   "layout": "tabelle",
+   "kicker": "Recipe 3 - Documents",
+   "titel": "Tasks the document notebook covers",
+   "spalten": [
+    "Task",
+    "What you get back"
+   ],
+   "items": [
+    {
+     "kopf": "Entity extraction",
+     "text": "Key-value pairs, for example from an invoice or a payslip."
+    },
+    {
+     "kopf": "Classification",
+     "text": "A label for the document type, optionally chained with extraction."
+    },
+    {
+     "kopf": "Question answering",
+     "text": "An answer taken from the document text you provide."
+    },
+    {
+     "kopf": "Summary and translation",
+     "text": "A short summary or a translated version of the document."
+    }
+   ],
+   "merke": "One PDF can feed several tasks in a row.",
+   "bild": false
+  },
+  {
+   "n": 10,
+   "layout": "statement",
+   "kicker": "Recipe 4 - Structured output",
+   "titel": "Ask for a shape, not just a sentence",
+   "items": [
+    {
+     "kopf": "Schema",
+     "text": "You define the fields and their types before the call."
+    },
+    {
+     "kopf": "Parsed result",
+     "text": "The answer arrives as data your program can read directly."
+    },
+    {
+     "kopf": "Enum",
+     "text": "For a closed set of answers, the model must pick one of your options."
+    }
+   ],
+   "merke": "A defined shape makes answers reliable to process.",
+   "bild": false
+  },
+  {
+   "n": 11,
+   "layout": "tabelle",
+   "kicker": "Recipe 4 - Structured output",
+   "titel": "Three ways to define the shape",
+   "spalten": [
+    "Way",
+    "How it works"
+   ],
+   "items": [
+    {
+     "kopf": "Pydantic model",
+     "text": "A Python class describes the fields; the result comes back as an object."
+    },
+    {
+     "kopf": "OpenAPI-style schema",
+     "text": "A subset of the OpenAPI schema lists fields, types and required fields."
+    },
+    {
+     "kopf": "Enum",
+     "text": "A list of allowed values for a single answer."
+    }
+   ],
+   "merke": "Pick the simplest form that covers your data.",
+   "bild": false
+  },
+  {
+   "n": 12,
+   "layout": "schritte",
+   "kicker": "Recipe 5 - Function calling",
+   "titel": "Four steps of a tool call",
+   "items": [
+    {
+     "kopf": "Describe the function",
+     "text": "Write its name, purpose and parameters in a declaration."
+    },
+    {
+     "kopf": "Send the request",
+     "text": "Pass the declaration together with your question."
+    },
+    {
+     "kopf": "Model proposes a call",
+     "text": "The answer names a function and the arguments it wants."
+    },
+    {
+     "kopf": "Your code decides",
+     "text": "Your program runs the function and sends the result back to the model."
+    }
+   ],
+   "merke": "The model proposes; your code executes.",
+   "bild": false
+  },
+  {
+   "n": 13,
+   "layout": "kacheln",
+   "kicker": "Recipe 5 - Function calling",
+   "titel": "Pitfalls and parallel calls",
+   "items": [
+    {
+     "kopf": "Clear names",
+     "text": "Good function names and descriptions help the model choose the right tool."
+    },
+    {
+     "kopf": "Typed parameters",
+     "text": "Declare each parameter with a type so the arguments stay usable."
+    },
+    {
+     "kopf": "Parallel calls",
+     "text": "The model can ask for several functions at once; return every result."
+    },
+    {
+     "kopf": "Temperature",
+     "text": "Lower values suit exact parameters; higher values suit creative ones."
+    }
+   ],
+   "merke": "Good declarations are the cheapest way to better tool use.",
+   "bild": false
+  },
+  {
+   "n": 14,
+   "layout": "schritte",
+   "kicker": "Recipe 6 - Grounding",
+   "titel": "Answers with a search behind them",
+   "items": [
+    {
+     "kopf": "Ask without grounding",
+     "text": "First see what the model says from its own knowledge."
+    },
+    {
+     "kopf": "Add the search tool",
+     "text": "Attach a Google Search tool to the same question."
+    },
+    {
+     "kopf": "Read the queries",
+     "text": "The response shows which search queries the model ran."
+    },
+    {
+     "kopf": "Follow the citations",
+     "text": "Sources in the metadata let you open the pages yourself."
+    }
+   ],
+   "merke": "Compare both answers before you trust the grounded one.",
+   "bild": false
+  },
+  {
+   "n": 15,
+   "layout": "tabelle",
+   "kicker": "Recipe 6 - Grounding",
+   "titel": "When grounding helps most",
+   "spalten": [
+    "Question type",
+    "Grounding useful?"
+   ],
+   "items": [
+    {
+     "kopf": "Today's date or recent events",
+     "text": "Yes, because the answer needs current web results."
+    },
+    {
+     "kopf": "Your own documents",
+     "text": "Yes, with a search app over your own data; this needs cloud setup."
+    },
+    {
+     "kopf": "Map and place facts",
+     "text": "Yes, the notebook also shows grounding with Google Maps data."
+    },
+    {
+     "kopf": "Stable general knowledge",
+     "text": "Often not needed; a plain answer may be enough."
+    }
+   ],
+   "merke": "Use search where facts change; skip it where they do not.",
+   "bild": false
+  },
+  {
+   "n": 16,
+   "layout": "statement",
+   "kicker": "Recipe 7 - URL context",
+   "titel": "Give the model a link as context",
+   "items": [
+    {
+     "kopf": "One URL",
+     "text": "Put the address in the prompt and ask for a summary."
+    },
+    {
+     "kopf": "Several URLs",
+     "text": "Ask the model to compare what the pages say."
+    },
+    {
+     "kopf": "Metadata",
+     "text": "The response lists which URLs were read and whether each retrieval worked."
+    }
+   ],
+   "merke": "A link is only useful if you check which pages were actually read.",
+   "bild": false
+  },
+  {
+   "n": 17,
+   "layout": "kacheln",
+   "kicker": "Recipe 7 - URL context",
+   "titel": "Good uses for URL context",
+   "items": [
+    {
+     "kopf": "Extracting data",
+     "text": "Pull key points or figures straight from an article."
+    },
+    {
+     "kopf": "Comparing sources",
+     "text": "Set two or more pages side by side and list the differences."
+    },
+    {
+     "kopf": "Synthesis",
+     "text": "Combine several links into one short overview."
+    },
+    {
+     "kopf": "Checking",
+     "text": "Confirm each claim against the page metadata and the page itself."
+    }
+   ],
+   "merke": "Use URL context for reading tasks; verify anything you publish.",
+   "bild": false
+  },
+  {
+   "n": 18,
+   "layout": "schritte",
+   "kicker": "Recipe 8 - Embeddings",
+   "titel": "Search by meaning, not by words",
+   "items": [
+    {
+     "kopf": "Embed the items",
+     "text": "Turn texts, images, audio, video or PDFs into lists of numbers."
+    },
+    {
+     "kopf": "Embed the query",
+     "text": "Turn your search question into the same kind of numbers."
+    },
+    {
+     "kopf": "Compare",
+     "text": "Closeness between the numbers stands for similar meaning."
+    },
+    {
+     "kopf": "Rank",
+     "text": "The closest items are the best matches for your query."
+    }
+   ],
+   "merke": "Embeddings put different media into one comparable space.",
+   "bild": false
+  },
+  {
+   "n": 19,
+   "layout": "tabelle",
+   "kicker": "Recipe 8 - Embeddings",
+   "titel": "Use cases the notebook shows",
+   "spalten": [
+    "Use case",
+    "Input"
+   ],
+   "items": [
+    {
+     "kopf": "Product search",
+     "text": "Find product images from a text query."
+    },
+    {
+     "kopf": "Semantic similarity",
+     "text": "Compare texts by meaning, not by shared words."
+    },
+    {
+     "kopf": "Document similarity",
+     "text": "Compare PDFs with each other."
+    },
+    {
+     "kopf": "Shorter vectors",
+     "text": "Setting the dimension (truncation) changes size; test the quality afterwards."
+    }
+   ],
+   "merke": "Test every embedding setup on your own examples before you rely on it.",
+   "bild": false
+  },
+  {
+   "n": 20,
+   "layout": "kacheln",
+   "kicker": "Your next step",
+   "titel": "Pick one recipe and build the small version",
+   "items": [
+    {
+     "kopf": "Pick one",
+     "text": "Choose the recipe closest to a task you do every week."
+    },
+    {
+     "kopf": "Run it once",
+     "text": "Use your own example and note what the answer gets right."
+    },
+    {
+     "kopf": "Check the claims",
+     "text": "Read the source notebook and the current documentation before you rely on it."
+    },
+    {
+     "kopf": "Write it down",
+     "text": "Keep a short note of the prompt, the result and the check."
+    }
+   ],
+   "merke": "Small, checked steps beat a large unfinished project.",
+   "bild": false
+  }
+ ]
+}

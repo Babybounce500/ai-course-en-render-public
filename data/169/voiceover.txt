@@ -1,0 +1,59 @@
+[Folie 1]
+This is the cookbook handbook for Gemini. Google publishes a large collection of notebooks that show how to use the Gemini models. We picked eight recipes that are useful for everyday work. You will learn about chat, prompt design, documents, structured answers, tools, search, links and embeddings. We explain each idea in our own words.
+
+[Folie 2]
+Where do the recipes come from? They come from Google's public notebook collection, which is licensed under Apache-2.0. We do not copy the notebooks. We describe the idea and what to check. We leave out the cloud project setup and the billing, because those steps change often. Please check the current documentation for them before you start.
+
+[Folie 3]
+Every recipe follows the same four parts. First, the goal: what you want the model to do. Second, the idea: the one technique that makes it work. Third, a mini example, which is only a short sketch of a call. Fourth, the check: how you can tell that the result is good enough. Read the goal and the check first. The code in the middle is just the means.
+
+[Folie 4]
+Recipe one is chat. A chat keeps the thread of a conversation. You create one chat object and reuse it for all turns. Each message you send is added to the history, so follow-up questions make sense. A system instruction tells the model which role it plays in this chat. You can also read the history later, which helps when you check or debug an answer.
+
+[Folie 5]
+Roles and history work together in practice. The role instruction sets the tone and the expertise for the whole conversation. You can even start a chat with older messages already in it. Turns alternate between the user and the model. The same method works for code. For example, you can ask the model to write tests for a function you have already generated in the same chat.
+
+[Folie 6]
+Recipe two is prompt design, and it starts with four habits. Be concise: remove words that only add noise. Be specific: name the form of answer you want, such as a list. Ask one task at a time, because two questions in one prompt often lead to a muddled answer. Finally, watch for hallucinations. A model can state false facts with confidence, so ask for sources and check them yourself.
+
+[Folie 7]
+Here is the difference in a small table. A vague prompt asks: tell me about Earth. A specific prompt asks for a list of ways that make Earth unique compared to other planets. A concise prompt asks for one name for a flower shop that sells dried flowers. The third column shows the rule: ask one task per prompt. A vague prompt gets a vague answer; a specific one gets something you can use.
+
+[Folie 8]
+Recipe three is about documents, and the example is a PDF. The notebook reads the content of the file with a small Python library. Then you describe the target, meaning the fields or the summary you need, in plain words. Ask for a fixed structure, so that your program can use the answer. At the end, compare a few fields with the original page by hand. This check takes two minutes and catches most errors.
+
+[Folie 9]
+The document notebook covers several tasks. Entity extraction gives you key-value pairs, for example from an invoice or a payslip. Classification gives a label for the type of document, and it can be chained with extraction. Question answering takes its answer from the text you provide. Summaries and translations are also shown. One PDF can feed several of these tasks in a row, one after the other.
+
+[Folie 10]
+Recipe four is structured output. Instead of asking for a sentence, you ask for a shape. You define the fields and their types before the call. The answer then arrives as data that your program can read directly, without guessing. For a closed set of answers, you can use an enum, so the model has to pick one of your options. A defined shape makes answers reliable to process further.
+
+[Folie 11]
+There are three common ways to define the shape. A Pydantic model is a Python class that describes the fields, and the result comes back as an object. An OpenAPI-style schema is a subset of the OpenAPI standard, which lists the fields, their types and the required ones. An enum is a list of allowed values for one answer. Choose the simplest form that covers your data, and keep the field names clear.
+
+[Folie 12]
+Recipe five is function calling, and it has four steps. First, you describe a function with its name, its purpose and its parameters. Second, you send this declaration together with your question. Third, the model proposes a call: it names a function and the arguments it wants. Fourth, your own code decides whether to run the function and sends the result back. The model proposes; your code executes.
+
+[Folie 13]
+A few pitfalls are worth knowing. Good function names and clear descriptions help the model choose the right tool. Declare each parameter with a type, so the arguments stay usable. The model can ask for several functions at once, which is called parallel calling; then you must return every result. The temperature setting matters too: lower values suit exact parameters, higher values suit creative ones.
+
+[Folie 14]
+Recipe six is grounding, which means answers with a search behind them. Start by asking without grounding, so you see what the model says from its own knowledge. Then add a Google Search tool to the same question. The response shows which search queries the model ran. The sources in the metadata let you open the pages yourself. Compare both answers before you trust the grounded one.
+
+[Folie 15]
+Grounding helps most where facts change. Today's date and recent events need current web results, so grounding is useful there. Your own documents can be searched too, but that needs a search app and some cloud setup. The notebook also shows grounding with Google Maps data for place facts. For stable general knowledge, grounding is often not needed. Use search where facts change, and skip it where they do not.
+
+[Folie 16]
+Recipe seven is URL context. You give the model a link as context. With one URL, you put the address in the prompt and ask for a summary. With several URLs, you ask the model to compare what the pages say. The response also contains metadata that lists which URLs were read and whether each retrieval worked. A link is only useful if you check which pages were actually read.
+
+[Folie 17]
+URL context has good uses for reading tasks. You can extract key points or figures straight from an article. You can set two or more pages side by side and list their differences. You can combine several links into one short overview. And you can check each claim against the page metadata and the page itself. Use this recipe for reading work, and verify anything you publish afterwards.
+
+[Folie 18]
+Recipe eight is about embeddings, which means searching by meaning rather than by words. An embedding turns a text, an image, audio, a video or a PDF into a list of numbers. Your search question becomes the same kind of numbers. The closeness between these numbers stands for similar meaning. The closest items are the best matches. Embeddings put different media into one space that you can compare.
+
+[Folie 19]
+The notebook shows several use cases. Product search finds product images from a text query. Semantic similarity compares texts by meaning, not by shared words. Document similarity compares PDFs with each other. The notebook also shows how to set the dimension of the vectors, which is called truncation. Shorter vectors change the size, so test the quality afterwards. Always test an embedding setup on your own examples before you rely on it.
+
+[Folie 20]
+Here is your next step. Pick the recipe closest to a task you do every week. Run it once with your own example, and note what the answer gets right. Before you rely on it, read the source notebook and the current documentation. Finally, keep a short note with the prompt, the result and the check. Small, checked steps beat a large unfinished project.
