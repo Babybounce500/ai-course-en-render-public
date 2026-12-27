@@ -1,0 +1,496 @@
+{
+ "modul": 172,
+ "titel": "Frameworks cookbooks: RAG and agents with LlamaIndex, LangGraph and LangChain",
+ "theme": "blau",
+ "slides": [
+  {
+   "n": 1,
+   "layout": "titel",
+   "kicker": "Module 172 - Cookbook handbook Frameworks",
+   "titel": "Frameworks cookbooks: RAG and agents",
+   "unter": "LlamaIndex, LangGraph and LangChain, explained without code.",
+   "pills": [
+    "Retrieval",
+    "Agents",
+    "Limits"
+   ],
+   "merke": "",
+   "bild": true
+  },
+  {
+   "n": 2,
+   "layout": "statement",
+   "kicker": "Overview",
+   "titel": "Three frameworks, three jobs",
+   "items": [
+    {
+     "kopf": "LlamaIndex",
+     "text": "Connects your documents to a model so it can answer from them."
+    },
+    {
+     "kopf": "LangGraph",
+     "text": "Runs agent workflows with a shared state, loops and pauses."
+    },
+    {
+     "kopf": "LangChain",
+     "text": "Links models, tools and data sources through one common interface."
+    }
+   ],
+   "merke": "Read each recipe as: problem, idea, four steps, one pitfall.",
+   "bild": false
+  },
+  {
+   "n": 3,
+   "layout": "kacheln",
+   "kicker": "LlamaIndex recipe 1: documents",
+   "titel": "Answer questions from your own documents",
+   "items": [
+    {
+     "kopf": "Problem",
+     "text": "A model knows nothing about your private files."
+    },
+    {
+     "kopf": "Idea",
+     "text": "Find the matching passages first, then let the model answer from them."
+    },
+    {
+     "kopf": "Result",
+     "text": "An answer that points back to the passages it used."
+    },
+    {
+     "kopf": "Pitfall",
+     "text": "If the right passage is not found, the answer will be weak."
+    }
+   ],
+   "merke": "Retrieval first, answer second.",
+   "bild": false
+  },
+  {
+   "n": 4,
+   "layout": "schritte",
+   "kicker": "LlamaIndex recipe 1: steps",
+   "titel": "Four steps from files to answers",
+   "items": [
+    {
+     "kopf": "Load",
+     "text": "Read your files with a data connector."
+    },
+    {
+     "kopf": "Split",
+     "text": "Cut the text into passages of a sensible size."
+    },
+    {
+     "kopf": "Index",
+     "text": "Store the passages so they can be searched by meaning."
+    },
+    {
+     "kopf": "Query",
+     "text": "Ask a question and show the passages that were used."
+    }
+   ],
+   "merke": "Always show the passages next to the answer.",
+   "bild": false
+  },
+  {
+   "n": 5,
+   "layout": "statement",
+   "kicker": "LlamaIndex recipe 2: retrieval",
+   "titel": "Improve the passages you retrieve",
+   "items": [
+    {
+     "kopf": "Problem",
+     "text": "The first search returns many passages, and some are off topic."
+    },
+    {
+     "kopf": "Idea",
+     "text": "Fetch extra passages, rerank them, and keep only the best few."
+    },
+    {
+     "kopf": "Pitfall",
+     "text": "A reranker adds time and cost to every question."
+    }
+   ],
+   "merke": "Keep a reranker only if it wins on your own questions.",
+   "bild": false
+  },
+  {
+   "n": 6,
+   "layout": "schritte",
+   "kicker": "LlamaIndex recipe 2: steps",
+   "titel": "Rerank in four steps",
+   "items": [
+    {
+     "kopf": "Fetch wide",
+     "text": "Retrieve a larger set of candidate passages."
+    },
+    {
+     "kopf": "Rerank",
+     "text": "Let a second model sort them by relevance."
+    },
+    {
+     "kopf": "Keep few",
+     "text": "Pass only the top passages to the answer step."
+    },
+    {
+     "kopf": "Compare",
+     "text": "Check whether the answers improved on your test questions."
+    }
+   ],
+   "merke": "Compare with and without the reranker on the same questions.",
+   "bild": false
+  },
+  {
+   "n": 7,
+   "layout": "tabelle",
+   "kicker": "LlamaIndex recipe 3: measuring",
+   "titel": "Measure retrieval before you judge answers",
+   "spalten": [
+    "Element",
+    "Role in the recipe"
+   ],
+   "items": [
+    {
+     "kopf": "Test questions",
+     "text": "Questions where you know the correct source passage."
+    },
+    {
+     "kopf": "Hit rate",
+     "text": "The share of questions where the right passage is among the results."
+    },
+    {
+     "kopf": "Ranking",
+     "text": "How high the right passage appears in the result list."
+    },
+    {
+     "kopf": "Review",
+     "text": "A person reads every miss and finds the cause."
+    }
+   ],
+   "merke": "Measure retrieval and answers separately.",
+   "bild": false
+  },
+  {
+   "n": 8,
+   "layout": "schritte",
+   "kicker": "LlamaIndex recipe 3: steps",
+   "titel": "Evaluate in four steps",
+   "items": [
+    {
+     "kopf": "Collect",
+     "text": "Write realistic questions and note the right source for each."
+    },
+    {
+     "kopf": "Run",
+     "text": "Run the retriever on every question."
+    },
+    {
+     "kopf": "Score",
+     "text": "Count how often the right passage is found."
+    },
+    {
+     "kopf": "Fix",
+     "text": "Read the misses and change one thing, such as the passage size."
+    }
+   ],
+   "merke": "Invented questions can be too easy, so mix in real ones.",
+   "bild": false
+  },
+  {
+   "n": 9,
+   "layout": "kacheln",
+   "kicker": "LangGraph recipe 4: loops",
+   "titel": "A workflow that can repeat a step",
+   "items": [
+    {
+     "kopf": "Problem",
+     "text": "One model call cannot draft, check and improve its own work."
+    },
+    {
+     "kopf": "Idea",
+     "text": "Model the work as a graph: steps are nodes, and a shared state is passed along."
+    },
+    {
+     "kopf": "Result",
+     "text": "A workflow that repeats a step until a check passes."
+    },
+    {
+     "kopf": "Pitfall",
+     "text": "A loop without an exit can run, and cost money, for ever."
+    }
+   ],
+   "merke": "Every loop needs a round limit.",
+   "bild": false
+  },
+  {
+   "n": 10,
+   "layout": "schritte",
+   "kicker": "LangGraph recipe 4: steps",
+   "titel": "Build a draft and review loop",
+   "items": [
+    {
+     "kopf": "Define state",
+     "text": "Decide what the shared state holds, such as draft and feedback."
+    },
+    {
+     "kopf": "Add nodes",
+     "text": "One step writes the draft, another step reviews it."
+    },
+    {
+     "kopf": "Add a rule",
+     "text": "If the review fails, go back; if it passes, stop."
+    },
+    {
+     "kopf": "Set a limit",
+     "text": "Stop after a fixed number of rounds."
+    }
+   ],
+   "merke": "Test the loop with a case that can never pass.",
+   "bild": false
+  },
+  {
+   "n": 11,
+   "layout": "statement",
+   "kicker": "LangGraph recipe 5: self-checking retrieval",
+   "titel": "Let the workflow check its own sources",
+   "items": [
+    {
+     "kopf": "Problem",
+     "text": "Retrieval sometimes returns passages that do not help."
+    },
+    {
+     "kopf": "Idea",
+     "text": "Add a grading step: if the passages are weak, rewrite the question before answering."
+    },
+    {
+     "kopf": "Pitfall",
+     "text": "Each extra check is another model call, so cost and delay grow."
+    }
+   ],
+   "merke": "A clear I do not know beats a confident guess.",
+   "bild": false
+  },
+  {
+   "n": 12,
+   "layout": "schritte",
+   "kicker": "LangGraph recipe 5: steps",
+   "titel": "Add a check inside retrieval",
+   "items": [
+    {
+     "kopf": "Retrieve",
+     "text": "Fetch passages for the question."
+    },
+    {
+     "kopf": "Grade",
+     "text": "Ask a model whether each passage is relevant."
+    },
+    {
+     "kopf": "Branch",
+     "text": "If most passages fail, rewrite the question and try again once."
+    },
+    {
+     "kopf": "Answer or decline",
+     "text": "Answer from good passages, or say that nothing was found."
+    }
+   ],
+   "merke": "Allow only a few retries, then stop.",
+   "bild": false
+  },
+  {
+   "n": 13,
+   "layout": "kacheln",
+   "kicker": "LangGraph recipe 6: approval",
+   "titel": "Pause for a human decision",
+   "items": [
+    {
+     "kopf": "Problem",
+     "text": "Some actions, like sending a message, should not run unchecked."
+    },
+    {
+     "kopf": "Idea",
+     "text": "The workflow pauses before the action and waits for a person."
+    },
+    {
+     "kopf": "Result",
+     "text": "The state is saved, so the run continues after approval."
+    },
+    {
+     "kopf": "Pitfall",
+     "text": "If nobody answers, the run waits, so name an owner and a deadline."
+    }
+   ],
+   "merke": "Pause before actions that cannot be undone.",
+   "bild": false
+  },
+  {
+   "n": 14,
+   "layout": "schritte",
+   "kicker": "LangGraph recipe 6: steps",
+   "titel": "Add an approval step",
+   "items": [
+    {
+     "kopf": "Mark",
+     "text": "Choose which steps need approval."
+    },
+    {
+     "kopf": "Pause",
+     "text": "Stop the run and show the proposed action."
+    },
+    {
+     "kopf": "Decide",
+     "text": "A person approves, edits or rejects it."
+    },
+    {
+     "kopf": "Resume",
+     "text": "The workflow continues from the saved state."
+    }
+   ],
+   "merke": "Show what will happen, not only a yes or no button.",
+   "bild": false
+  },
+  {
+   "n": 15,
+   "layout": "statement",
+   "kicker": "LangChain recipe 7: tools",
+   "titel": "Give a model a few safe tools",
+   "items": [
+    {
+     "kopf": "Problem",
+     "text": "You want a model to use a calculator or your own function, and to switch models later."
+    },
+    {
+     "kopf": "Idea",
+     "text": "Use the common interface: a model, a prompt and a few tools in a short chain."
+    },
+    {
+     "kopf": "Pitfall",
+     "text": "More tools mean more ways to go wrong, and a model may pick the wrong one."
+    }
+   ],
+   "merke": "Start with read-only tools.",
+   "bild": false
+  },
+  {
+   "n": 16,
+   "layout": "schritte",
+   "kicker": "LangChain recipe 7: steps",
+   "titel": "Build a small tool chain",
+   "items": [
+    {
+     "kopf": "Pick one task",
+     "text": "Start with a single job, such as looking up an order status."
+    },
+    {
+     "kopf": "Define the tool",
+     "text": "Give it a clear name, a description and fixed inputs."
+    },
+    {
+     "kopf": "Connect",
+     "text": "Give the model the tool and a clear instruction."
+    },
+    {
+     "kopf": "Test",
+     "text": "Run cases where the tool should be used, and cases where it should not."
+    }
+   ],
+   "merke": "Test the wrong cases as carefully as the right ones.",
+   "bild": false
+  },
+  {
+   "n": 17,
+   "layout": "tabelle",
+   "kicker": "Compare",
+   "titel": "Which framework when?",
+   "spalten": [
+    "Framework",
+    "Choose it when"
+   ],
+   "items": [
+    {
+     "kopf": "LlamaIndex",
+     "text": "Your main task is searching and answering from documents."
+    },
+    {
+     "kopf": "LangGraph",
+     "text": "Your task has steps, loops, memory or human approval."
+    },
+    {
+     "kopf": "LangChain",
+     "text": "You need a standard link between models, tools and data."
+    },
+    {
+     "kopf": "Together",
+     "text": "They can be combined, but start with the simplest one that works."
+    }
+   ],
+   "merke": "Pick the simplest tool that solves your problem.",
+   "bild": false
+  },
+  {
+   "n": 18,
+   "layout": "statement",
+   "kicker": "Safety and limits",
+   "titel": "Set limits before you run anything",
+   "items": [
+    {
+     "kopf": "Cost cap",
+     "text": "Set a spending limit for each run and for each day."
+    },
+    {
+     "kopf": "Round limit",
+     "text": "Cap loops and tool calls so that every run must stop."
+    },
+    {
+     "kopf": "Human check",
+     "text": "A person approves actions with real consequences."
+    }
+   ],
+   "merke": "Limits are part of the design, not an afterthought.",
+   "bild": false
+  },
+  {
+   "n": 19,
+   "layout": "statement",
+   "kicker": "Summary",
+   "titel": "Seven recipes, one method",
+   "items": [
+    {
+     "kopf": "Retrieve",
+     "text": "Find the right material before the model answers."
+    },
+    {
+     "kopf": "Control",
+     "text": "Use state, checks and limits to steer an agent."
+    },
+    {
+     "kopf": "Test",
+     "text": "Measure on your own cases before you trust a result."
+    }
+   ],
+   "merke": "The method matters more than the framework.",
+   "bild": false
+  },
+  {
+   "n": 20,
+   "layout": "schritte",
+   "kicker": "Next step",
+   "titel": "Try one recipe on a small case this week",
+   "items": [
+    {
+     "kopf": "Choose",
+     "text": "Pick one recipe that matches your work."
+    },
+    {
+     "kopf": "Limit",
+     "text": "Set a cost cap and a round limit, then use invented or permitted data."
+    },
+    {
+     "kopf": "Share",
+     "text": "Show the result to a colleague before you rely on it."
+    }
+   ],
+   "merke": "Start small, check, then widen the use.",
+   "bild": false,
+   "notizen": "Based on the public LlamaIndex/LangGraph/LangChain cookbooks (MIT licence)."
+  }
+ ]
+}

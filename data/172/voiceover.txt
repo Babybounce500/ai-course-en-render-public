@@ -1,0 +1,59 @@
+[Folie 1]
+This module presents seven practical recipes from the public cookbooks of three popular frameworks. They are LlamaIndex, LangGraph and LangChain. The recipes cover retrieval, agents and limits. We explain each one in plain words, without code. You do not need to be a programmer. The goal is to show you how to test an idea before you rely on it in your work.
+
+[Folie 2]
+Let us start with an overview. Three frameworks do three different jobs. LlamaIndex connects your documents to a model, so that it can answer from them. LangGraph runs agent workflows with a shared state, loops and pauses. LangChain links models, tools and data sources through one common interface. Read each recipe in the same way. First the problem, then the idea, then four steps, and finally one pitfall.
+
+[Folie 3]
+Recipe one comes from LlamaIndex. The problem is simple. A model knows nothing about your private files. The idea is to find the matching passages first, and then let the model answer from them. The result is an answer that points back to the passages it used. The pitfall is just as clear. If the right passage is not found, the answer will be weak. So remember: retrieval first, answer second.
+
+[Folie 4]
+Here are the four steps. First, load your files with a data connector. Second, split the text into passages of a sensible size. Third, index the passages, so that they can be searched by meaning. Fourth, ask a question, and show the passages that were used. Always show those passages next to the answer, because they let a reader check the claim.
+
+[Folie 5]
+Recipe two is about better retrieval. The problem is that the first search returns many passages, and some of them are off topic. The idea is to fetch a few extra passages, rerank them, and keep only the best few. The pitfall is cost. A reranker adds time and cost to every question. Keep it only if it wins on your own questions.
+
+[Folie 6]
+Rerank in four steps. First, fetch wide, which means you retrieve a larger set of candidate passages. Second, rerank, which means a second model sorts them by relevance. Third, keep few, and pass only the top passages to the answer step. Fourth, compare. Check whether the answers improved on your test questions. Always compare with and without the reranker, on the same questions.
+
+[Folie 7]
+Recipe three is about measuring. Measure retrieval before you judge answers. The table shows the parts. Test questions are questions where you know the correct source passage. The hit rate is the share of questions where the right passage is among the results. Ranking shows how high the right passage appears in the list. And in the review, a person reads every miss and finds the cause. Measure retrieval and answers separately.
+
+[Folie 8]
+Evaluate in four steps. First, collect realistic questions, and note the right source for each. Second, run the retriever on every question. Third, score the results, and count how often the right passage is found. Fourth, fix. Read the misses and change one thing, such as the passage size. One warning. Invented questions can be too easy, so mix in real ones.
+
+[Folie 9]
+Recipe four comes from LangGraph. The problem is that one model call cannot draft, check and improve its own work. The idea is to model the work as a graph. Steps are nodes, and a shared state is passed along. The result is a workflow that repeats a step until a check passes. The pitfall is a loop without an exit, because it can run, and cost money, for ever. Every loop needs a round limit.
+
+[Folie 10]
+Build a draft and review loop in four steps. First, define the state. Decide what the shared state holds, such as the draft and the feedback. Second, add nodes. One step writes the draft, and another step reviews it. Third, add a rule. If the review fails, go back. If it passes, stop. Fourth, set a limit, and stop after a fixed number of rounds. Test the loop with a case that can never pass.
+
+[Folie 11]
+Recipe five lets the workflow check its own sources. The problem is that retrieval sometimes returns passages that do not help. The idea is to add a grading step. If the passages are weak, the workflow rewrites the question before it answers. The pitfall is that each extra check is another model call, so cost and delay grow. A clear statement that the system does not know beats a confident guess.
+
+[Folie 12]
+Add a check inside retrieval in four steps. First, retrieve passages for the question. Second, grade them. Ask a model whether each passage is relevant. Third, branch. If most passages fail, rewrite the question and try again once. Fourth, answer or decline. Answer from the good passages, or say that nothing was found. Allow only a few retries, and then stop.
+
+[Folie 13]
+Recipe six is about approval. The problem is that some actions, like sending a message, should not run unchecked. The idea is that the workflow pauses before the action and waits for a person. The state is saved, so the run continues after approval. The pitfall is waiting. If nobody answers, the run waits, so name an owner and a deadline. Pause before every action that cannot be undone.
+
+[Folie 14]
+Add an approval step in four steps. First, mark the steps that need approval. Second, pause. Stop the run and show the proposed action. Third, decide. A person approves, edits or rejects it. Fourth, resume. The workflow continues from the saved state. Show the person what will happen, not only a yes or no button.
+
+[Folie 15]
+Recipe seven comes from LangChain. The problem is that you want a model to use a calculator or your own function, and to switch models later. The idea is to use the common interface. You combine a model, a prompt and a few tools in a short chain. The pitfall is that more tools mean more ways to go wrong, and a model may pick the wrong one. Start with read-only tools.
+
+[Folie 16]
+Build a small tool chain in four steps. First, pick one task, such as looking up an order status. Second, define the tool. Give it a clear name, a description and fixed inputs. Third, connect it. Give the model the tool and a clear instruction. Fourth, test. Run cases where the tool should be used, and cases where it should not. Test the wrong cases as carefully as the right ones.
+
+[Folie 17]
+Which framework should you choose, and when? Choose LlamaIndex when your main task is searching and answering from documents. Choose LangGraph when your task has steps, loops, memory or human approval. Choose LangChain when you need a standard link between models, tools and data. They can also be combined, but start with the simplest one that works. Pick the simplest tool that solves your problem.
+
+[Folie 18]
+Now the safety rules. Set limits before you run anything. First, a cost cap. Set a spending limit for each run and for each day. Second, a round limit. Cap loops and tool calls, so that every run must stop. Third, a human check. A person approves actions with real consequences. Limits are part of the design, not an afterthought.
+
+[Folie 19]
+Let us summarize. Seven recipes, one method. Retrieve means you find the right material before the model answers. Control means you use state, checks and limits to steer an agent. Test means you measure on your own cases before you trust a result. The method matters more than the framework.
+
+[Folie 20]
+Here is your next step for this week. Choose one recipe that matches your work. Set a cost cap and a round limit, and use invented or permitted data. Then share the result with a colleague before you rely on it. Start small, check, then widen the use. This module is based on the public LlamaIndex, LangGraph and LangChain cookbooks, which are released under the MIT licence. Thank you for watching.
